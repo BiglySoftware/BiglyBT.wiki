@@ -8,7 +8,7 @@ Tags are a more flexible replacement for categories (downloads can have at most 
 
 There are a number of automatically assigned tags that denote a download's state (e.g. queued for seeding), or something directly related (active, inactive, paused).
 
-Since 5701 it is possible to assign a script to be run when a download is added to a download state tag. However, note that these are non-persistent states and as such downloads will be re-assigned to tags when BiglyBT is restarted. For example, a 'complete' download will be assigned to the 'Complete' tag (and associated script run) whenever BiglyBT  is started.
+It is possible to assign a script to be run when a download is added to a download state tag. However, note that these are non-persistent states and as such downloads will be re-assigned to tags when BiglyBT is restarted. For example, a 'complete' download will be assigned to the 'Complete' tag (and associated script run) whenever BiglyBT  is started.
 
 ===Download Category===
 
@@ -33,11 +33,11 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 * Action On Assign
 
-:: Allows the tag to be set to either start or stop downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. Since 5701 a 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
+:: Allows the tag to be set to either start or stop downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. A 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
 
 * Limits
 
-::Controls how many downloads can be assigned to a Tag - older ones are automatically removed. How removal occurs can be specified (e.g. archive the download, move it to another tag) along with the ordering used to identify old ones for removal. Also, since 5751_B3 a special limit of 999999 (yes, 6 nines) can be used to denote an actual limit of 0 (0 is already defined to mean 'unlimited') - hacktastic but there you go.
+::Controls how many downloads can be assigned to a Tag - older ones are automatically removed. How removal occurs can be specified (e.g. archive the download, move it to another tag) along with the ordering used to identify old ones for removal. Also a special limit of 999999 (yes, 6 nines) can be used to denote an actual limit of 0 (0 is already defined to mean 'unlimited') - hacktastic but there you go.
 
 * Notifications
 
@@ -65,7 +65,7 @@ This is a special case that denotes the tag as holding downloads that have no ot
 
 === Constraints ===
 
-Simple constraints were added in 5301_B10 to allow the content of a tag to be automatically derived from assignment of other tags and download state.
+Simple constraints allow the content of a tag to be automatically derived from assignment of other tags and download state.
 
 Various functions can be combined with "not" (!), "and" (&&), "or" (||) and "xor" (^). Brackets can also be used to specify operator precedence.
 
@@ -125,7 +125,7 @@ day_of_week: numeric - day of the week: 1=Sunday, 2=Monday etc.
 seed_count: numeric - number of seeds
 peer_count: numeric - number of peers
 seed_peer_ratio: numeric - ratio of seeds to peers
-tag_age: numeric - seconds since download was assigned to the tag (5751_B3+)
+tag_age: numeric - seconds since download was assigned to the tag
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
@@ -148,7 +148,7 @@ See [[JavaScript|JavaScript Tag Constraints]] for more information.
 
 ====Constraint Scope====
 
-Since 5730 the scope of a constraint can be set. By default the constraint is applied to determine whether or not a download should be added to or removed from the tag. The new feature allows you to specify whether only half of this process should be applied - either only to determine if a download is to be added (with manual removal) or vice-versa (manual addition, automatic removal). Of course, if you manually remove a download from a tag while the constraint is still active then it will be re-added to it.
+The scope of a constraint can be set. By default the constraint is applied to determine whether or not a download should be added to or removed from the tag. The new feature allows you to specify whether only half of this process should be applied - either only to determine if a download is to be added (with manual removal) or vice-versa (manual addition, automatic removal). Of course, if you manually remove a download from a tag while the constraint is still active then it will be re-added to it.
 
 Consider a tag, say 'priority_downloads', that has no rate limits - you manually assign downloads as you see fit. Once the download is complete though it would be nice if they automatically removed themselves from it. This can be achieved by setting the tag with a constraint of "!isComplete()" and a scope of 'removal only'
 
@@ -234,7 +234,7 @@ isGT( last_active, 2592000 ) && isLT( last_active, 3153600000 )
 
 === Re-archive files after a time period ===
 
-When an archived file is restored it is automatically assigned to the 'Restored' tag. In order to automatically re-archive files after a number T of seconds, with 5751_B3+ you can achieve this by doing the following:
+When an archived file is restored it is automatically assigned to the 'Restored' tag. In order to automatically re-archive files after a number T of seconds you can achieve this by doing the following:
 
 1) create a tag, 'Restored_Recently' (say) and set its constraint to be
 
