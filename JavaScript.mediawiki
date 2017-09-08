@@ -2,7 +2,7 @@ Java has supported an integrated JavaScript runtime since version 1.8 (See https
 
 The intent is to add the ability to script operations within BiglyBT by using JavaScript directly - previously separate plugins had to be developed in Java to implement complex functionality.
 
-As an initial integration point [[Tags#Constraints|Tag Constraints]] have been extended to allow their specification in JavaScript.
+As an initial integration point [[Tags|Tag Constraints]] have been extended to allow their specification in JavaScript.
 
 ==Writing JavaScript==
 
