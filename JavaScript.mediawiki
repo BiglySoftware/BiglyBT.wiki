@@ -1,10 +1,8 @@
 Java has supported an integrated JavaScript runtime since version 1.8 (See https://en.wikipedia.org/wiki/Nashorn_(JavaScript_engine) and https://docs.oracle.com/javase/8/docs/technotes/guides/scripting/nashorn/)
 
-From Vuze 5701 onward the intent is to add the ability to script operations within Vuze by using JavaScript directly - previously separate plugins had to be developed in Java to implement complex functionality.
+The intent is to add the ability to script operations within BiglyBT by using JavaScript directly - previously separate plugins had to be developed in Java to implement complex functionality.
 
 As an initial integration point [[Tags#Constraints|Tag Constraints]] have been extended to allow their specification in JavaScript.
-
-As the JavaScript run time is not available for earlier Java versions (currently Vuze supports Java version 1.5 and higher) a plugin is used to deliver the integration (obviously the plugin is only available if your Java run time is 1.8+)
 
 ==Writing JavaScript==
 
@@ -24,7 +22,7 @@ Within the plugin configuration there is a field where script can be entered and
 
 * Invocation Points
 
-Whenever there is an opportunity to enter JavaScript within Vuze at an 'invocation point' (e.g. within a Tag constraint) arbitrary JavaScript can also be entered. However, in general it is suggested that for anything other than fairly trivial script this is not used, rather call a function defined within either the plugin configuration script or in an external file.
+Whenever there is an opportunity to enter JavaScript within BiglyBT at an 'invocation point' (e.g. within a Tag constraint) arbitrary JavaScript can also be entered. However, in general it is suggested that for anything other than fairly trivial script this is not used, rather call a function defined within either the plugin configuration script or in an external file.
 
 ===How===
 
@@ -32,9 +30,9 @@ There is a global variable available called 'pi' which is a reference to a Plugi
 
 ==Evaluation Contexts==
 
-Scripts can be executed from various contexts within Vuze, for example when evaluating a tag constraint. The script will generally need access to various context-relative variables and these are provided to the script by associated bindings to global variables. 
+Scripts can be executed from various contexts within BiglyBT, for example when evaluating a tag constraint. The script will generally need access to various context-relative variables and these are provided to the script by associated bindings to global variables. 
 
-One such binding that is always available is the <code>pi</code> variable - this is a reference to a PluginInterface object within Vuze - this is the base object used by plugins to navigate through Vuze features and data model.
+One such binding that is always available is the <code>pi</code> variable - this is a reference to a PluginInterface object within BiglyBT - this is the base object used by plugins to navigate through BiglyBT features and data model.
 
 ===Tag Constraints===
 
@@ -309,7 +307,7 @@ with( vuzeimports ){
 
 ===Adding a Delay to Auto-Shutdown===
 
-This shows how to add a delay before executing, say, a 'downloading is complete' Vuze shutdown (e.g. you want to leave Vuze running for a couple of hours after this event)
+This shows how to add a delay before executing, say, a 'downloading is complete' BiglyBT shutdown (e.g. you want to leave BiglyBT running for a couple of hours after this event)
 
 Set the 'shutdown' action in <code>Tools->Options->Startup & Shutdown: shutdown</code> to be a script and enter (say) the following as the script to execute:
 
@@ -460,8 +458,6 @@ with( vuzeimports ){
 ===Assigning to a Tag based on Last Active===
 
 This demonstrates how to assign downloads to a Tag based on when they were last active (since June 2016 in the example). It uses access to some core (non-plugin) interfaces that are not guaranteed to be stable over time, so be aware that things may break in the future.
-
-The logic to extract a download's last-active time has been copied from [https://svn.vuze.com/public/client/trunk/azureus2/src/org/gudy/azureus2/ui/swt/views/tableitems/mytorrents/DateLastActiveItem.java DateLastActiveItem]
 
 Insert this function into the JavaScript area of the plugin's configuration page (or load from an external file there)
 
