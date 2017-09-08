@@ -144,7 +144,7 @@ The script should return a boolean indicating whether or not the download should
 
 The script can call existing functions defined within the JavaScript Provider plugin 'general script' area or loaded from other .js files if required.
 
-See [[Java_Script#Tag_Constraints|JavaScript Tag Constraints]] for more information.
+See [[JavaScript|JavaScript Tag Constraints]] for more information.
 
 ====Constraint Scope====
 
