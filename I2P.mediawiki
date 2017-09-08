@@ -12,7 +12,7 @@ The default bandwidth available for I2P to use is limited - you will probably wa
 
 The bandwidth controls configurable via the plugin configuration page affect the overall I2P bandwidth usage, not that for uploading and downloading torrents (I2P has network overheads as discussed above and also to participate in the I2P network you must donate some of your bandwidth to other peer's tunnels.)
 
-If you want to control torrent downloading/uploading limits then you can use the [[Speed_Limit_Scheduler|Speed Limit Scheduler]] to define 'Peer Sets' specific to I2P Peers (and non-I2P peers), and then rate limit them as required. For example, the following schedule will define two Peer Sets, one for I2P peers and one for the rest:
+If you want to control torrent downloading/uploading limits then you can use the [[Speed-Limit-Scheduler|Speed Limit Scheduler]] to define 'Peer Sets' specific to I2P Peers (and non-I2P peers), and then rate limit them as required. For example, the following schedule will define two Peer Sets, one for I2P peers and one for the rest:
 
 <pre>
 enabled=yes
@@ -91,7 +91,7 @@ NOTE: mixed torrents and I2P only torrents are handled separately within BiglyBT
 
 ==Message Encryption==
 
-BiglyBT doesn't use [[Message_Stream_Encryption|Message Stream Encryption]] when connecting over non-public networks such as I2P although your settings will of course be respected for public network connections on a mixed network download. The reason is that the streams are already encrypted/obfuscated so another layer of encryption on top of this wastes resources to no benefit.
+BiglyBT doesn't use Message Stream Encryption when connecting over non-public networks such as I2P although your settings will of course be respected for public network connections on a mixed network download. The reason is that the streams are already encrypted/obfuscated so another layer of encryption on top of this wastes resources to no benefit.
 
 ==Using a full I2P installation==
 
@@ -99,17 +99,15 @@ Rather than using the minimal I2P runtime bundled with this plugin you can confi
 
 The default port used by your I2P installation is 7654 so, unless you have changed this, no further configuration within BiglyBT is required.
 
-If you are running I2P on a different host to BiglyBT then you can also configure the host address (since version 0.2.5)
+If you are running I2P on a different host to BiglyBT then you can also configure the host address.
 
 You will need to configure I2P bandwidth limits directly via the I2P configuration web pages.
 
 ==BiglyBT Updates==
 
-Even if you configure BiglyBT to only use the I2P network by default (under Tools->Options->Connection: Networks) BiglyBT 
- will automatically enable the public network on all update downloads (this includes BiglyBT core updates and plugin installations/updates). It is possible that in the future I2P based updates will be supported but until that time don't be surprised if you see this. Updates can be disabled if required via 
+Even if you configure BiglyBT to only use the I2P network by default (under Tools->Options->Connection: Networks) BiglyBT will automatically enable the public network on all update downloads (this includes BiglyBT core updates and plugin installations/updates). It is possible that in the future I2P based updates will be supported but until that time don't be surprised if you see this. Updates can be disabled if required via 
 
 * Tools->Options->Interface->Start: options towards the top used to disable core update checks
 * Tools->Options->Plugins->Plugin Update: disable this to disable plugin updates
 
-although this isn't recommended as maintaining an up-to-date BiglyBT is good for your overall privacy and general BiglyBT 
- wellness.
+although this isn't recommended as maintaining an up-to-date BiglyBT is good for your overall privacy and general BiglyBT wellness.
