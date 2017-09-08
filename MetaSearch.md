@@ -1,0 +1,1 @@
+MetaSearch within BiglyBT allows the use of a number of 'search templates' to produce a consolidated set of search results.
