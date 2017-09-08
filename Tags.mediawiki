@@ -45,7 +45,7 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 ===IP Sets===
 
-The [[Speed_Limit_Scheduler|Speed Limit Scheduler]] can be used to configure mappings from peer connections to IP Set tags, either via IP range or country code. These tags can then be configured with upload/download limits if required to apply limits to the peers.
+The [[Speed-Limit-Scheduler|Speed Limit Scheduler]] can be used to configure mappings from peer connections to IP Set tags, either via IP range or country code. These tags can then be configured with upload/download limits if required to apply limits to the peers.
 
 ==Properties==
 
