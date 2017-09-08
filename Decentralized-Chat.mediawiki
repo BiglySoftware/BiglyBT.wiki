@@ -80,7 +80,7 @@ With public chat your messages are sent over the public internet and are therefo
 
 == Anonymous Chat ==
 
-With the [[I2PHelper HowTo|I2P Helper plugin]] installed you can send (and receive) messages anonymously. Latency is higher when running over I2P so expect more message delays.
+With the [[I2P|I2P Helper plugin]] installed you can send (and receive) messages anonymously. Latency is higher when running over I2P so expect more message delays.
 
 I2P uses 'destinations' to route traffic between users - these do not reveal anything about your public internet address, however all messages sent from a given destination necessarily originate from the same anonymous identity.
 
