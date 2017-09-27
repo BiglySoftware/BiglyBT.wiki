@@ -26,4 +26,6 @@ You can also add your favourite websites to the dashboard by right-clicking on t
 
 There is also an option there to reset the view to 'start of day'.
 
+To add the 'Options' view to the Dashboard it is necessary to first switch to using a Sidebar based options view (as opposed to the default pop-out version) by going to Tools->Options->Interface->Display and checking the 'Show the Options view as a sidebar entry' option. Then close and re-open the Options - you can now right-click on it in the sidebar and select 'Add To Dashboard'
+
 Future versions of this will allow you to customize the layout of the views that you have added to the dashboard - currently the 'configure' icon in the sidebar doesn't do anything...
