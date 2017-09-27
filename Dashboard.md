@@ -15,10 +15,14 @@ Some tab views can also be added, for example the 'General' tab from a download:
 Dashboard entries can be removed by right-clicking on the view title in the Dashboard and selecting 'remove':
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/db_remove_add.png">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/db_remove.png">
 </p>
 
 You can also add your favourite websites to the dashboard by right-clicking on the sidebar entry and selecting from the menu:
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/db_website_add.png">
+</p>
 
 There is also an option there to reset the view to 'start of day'.
 
