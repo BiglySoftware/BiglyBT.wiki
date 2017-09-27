@@ -1,0 +1,1 @@
+The 'Dashboard' view was introduced into BiglyBT in version 1.0.2.1_B04
