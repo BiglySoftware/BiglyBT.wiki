@@ -28,6 +28,15 @@ There is also an option there to reset the view to 'start of day'.
 
 To add the 'Options' view to the Dashboard it is necessary to first switch to using a Sidebar based options view (as opposed to the default pop-out version) by going to Tools->Options->Interface->Display and checking the 'Show the Options view as a sidebar entry' option. Then close and re-open the Options - you can now right-click on it in the sidebar and select 'Add To Dashboard'
 
-Future versions of this will allow you to customize the layout of the views that you have added to the dashboard - currently the 'configure' icon in the sidebar doesn't do anything...
+Since 1.0.2.1_B05 you can configure the layout of the dashboard components by hitting the cog icon in the sidebar. You are presented with a dialog similar to the following:
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/db_config.png">
+</p>
+
+The items are listed on the left, prefixed by a number. To configure the location of an item first select it on the left. Then click on the squares where you logically want that item to appear. You need to select a single rectangular area for each item, weird/split shapes won't work out well!
+By default new items will be placed on the right of the dashboard - you can change this to being at the bottom by deselecting the check box. The 'reset' button will place all components back into their default positions.
+
+Back in the dashboard view you can drag the various sashes to resize items as desired.
 
 Remember that the Sidebar can be hidden/restored at any time by using the F7 shortcut - this allows the Dashboard to take the full width of BiglyBT.
