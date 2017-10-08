@@ -1,5 +1,7 @@
 The 'Dashboard' view was introduced into BiglyBT in version 1.0.2.1_B04
 
+# Overview
+
 The Dashboard allows you to select various existing views within BiglyBT and add them to a single custom view - right-click on the desired view in the Sidebar and select the 'Add To Dashboard' option (if it currently doesn't exist for a view you want then please raise it as an issue and we'll get it added):
 
 <p align="center">
@@ -28,6 +30,8 @@ There is also an option there to reset the view to 'start of day'.
 
 To add the 'Options' view to the Dashboard it is necessary to first switch to using a Sidebar based options view (as opposed to the default pop-out version) by going to Tools->Options->Interface->Display and checking the 'Show the Options view as a sidebar entry' option. Then close and re-open the Options - you can now right-click on it in the sidebar and select 'Add To Dashboard'
 
+# Layout
+
 Since 1.0.2.1_B05 you can configure the layout of the dashboard components by hitting the cog icon in the sidebar. You are presented with a dialog similar to the following:
 
 <p align="center">
@@ -40,3 +44,5 @@ By default new items will be placed on the right of the dashboard - you can chan
 Back in the dashboard view you can drag the various sashes to resize items as desired.
 
 Remember that the Sidebar can be hidden/restored at any time by using the F7 shortcut - this allows the Dashboard to take the full width of BiglyBT.
+
+# Examples
