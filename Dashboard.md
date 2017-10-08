@@ -52,3 +52,11 @@ Check out some example dashboards via the menu:
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/db_examples.png">
 </p>
+
+## Library, Activity and Swarm View
+
+This view combines three elements to allow you to see overall transfer activity and a 3D view of the most active download in your Library at the same time
+
+## Anonymous Sharing
+
+This shows an example of how you could set up a simple means of anonymously sharing either things in your BiglyBT library, or files on your computer, anonymously with other people using the same view. It is based on an anonymous chat channel (this supports the 'drag-and-drop' view for automatically sending a message containing the download/file details to other users) and an RSS view that is driven from the same chat channel and shows items added there. You can of course set up your own chat channels to share things with more restricted audiences such as friends and family.
