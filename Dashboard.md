@@ -46,3 +46,9 @@ Back in the dashboard view you can drag the various sashes to resize items as de
 Remember that the Sidebar can be hidden/restored at any time by using the F7 shortcut - this allows the Dashboard to take the full width of BiglyBT.
 
 # Examples
+
+Check out some example dashboards via the menu:
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/db_examples.png">
+</p>
