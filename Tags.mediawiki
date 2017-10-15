@@ -96,6 +96,10 @@ isForceStart() - is the download force start
 
 canArchive() - can the download be archived
 
+isMagnet() - is the download a magnet download (1021_B13+)
+
+isLowNoise() - is a low noise download (1021_B13+)
+
 isGE,isGT,isLE,isLT,isEQ,isNEQ - numeric comparison functions taking 2 arguments
  e.g. isGE( shareratio, 0.5 )
 
