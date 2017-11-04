@@ -1,4 +1,4 @@
-The 'Dashboard' view was introduced into BiglyBT in version 1.0.2.1_B04
+The 'Dashboard' view was introduced into BiglyBT in version 1.2
 
 # Overview
 
@@ -32,7 +32,7 @@ To add the 'Options' view to the Dashboard it is necessary to first switch to us
 
 # Layout
 
-Since 1.0.2.1_B05 you can configure the layout of the dashboard components by hitting the cog icon in the sidebar. You are presented with a dialog similar to the following:
+You can configure the layout of the dashboard components by hitting the cog icon in the sidebar. You are presented with a dialog similar to the following:
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/db_config.png">
