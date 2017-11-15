@@ -1,1 +1,1 @@
-TBD
+Friends, unlike [Decentralized Chat](../Decentralized%20Chat), allow you to establish **persistent** relationships with other BiglyBT users.
