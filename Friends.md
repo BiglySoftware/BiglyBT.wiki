@@ -8,3 +8,9 @@ When you and a friend are connected to the same download you can boost each othe
 <p align="center">
 <img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_boosting.png">
 </p>
+
+### Backup
+
+As your identity is important to preserve (other friends will have this in their configuration) you should regularly backup your BiglyBT data (See Tools->Options->Backup & Restore). You can also separately export your public/private keys under Tools->Options->Security.
+
+If you lose your keys and you have no backup then you will need to go through the process of re-establishing relationship with all of your friends.
