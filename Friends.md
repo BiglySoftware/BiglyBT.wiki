@@ -13,4 +13,4 @@ When you and a friend are connected to the same download you can boost each othe
 
 As your identity is important to preserve (other friends will have this in their configuration) you should regularly backup your BiglyBT data (See Tools->Options->Backup & Restore). You can also separately export your public/private keys under Tools->Options->Security.
 
-If you lose your keys and you have no backup then you will need to go through the process of re-establishing relationship with all of your friends.
+If you lose your keys, and you have no backup, then you will need to go through the annoying process of re-establishing relationships with all of your friends.
