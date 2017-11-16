@@ -9,6 +9,14 @@ When you and a friend are connected to the same download you can boost each othe
 <img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_boosting.png">
 </p>
 
+### Sharing Torrents
+
+You can send a torrent for an existing download to a connected friend via the context menu in the library:
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_sendtorrent.png">
+</p>
+
 ### Backup
 
 As your identity is important to preserve (other friends will have this in their configuration) you should regularly backup your BiglyBT data (See Tools->Options->Backup & Restore). You can also separately export your public/private keys under Tools->Options->Security.
