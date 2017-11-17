@@ -17,6 +17,26 @@ You can send a torrent for an existing download to a connected friend via the co
 <img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_sendtorrent.png">
 </p>
 
+### Sharing Feeds
+
+If you have more things to share with friends then a convenient way to do this is to set up a Tag. Assign the things you want to share to that Tag and share that Tag with either all your friends or selected ones by right-clicking on the Tag in the sidebar:
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_sharetag.png">
+</p>
+
+Your friends will then see the tag as being shared with them in their Friends view - they can right click to subscribe.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_subscribetag.png">
+</p>
+
+This creates a Subscription for them - they can then set this up as desired (e.g. enable auto-download to automatically download everything assigned to that Tag). Of course the Friend Boost will kick in to prioritize the download.
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_subscription.png">
+</p>
+
 ### Backup
 
 As your identity is important to preserve (other friends will have this in their configuration) you should regularly backup your BiglyBT data (See Tools->Options->Backup & Restore). You can also separately export your public/private keys under Tools->Options->Security.
