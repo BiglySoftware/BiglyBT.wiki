@@ -86,6 +86,8 @@ Defined functions:
 <pre>
 hasTag( "<tag_name>") - does the download have tag <tag_name> assigned
 
+countTag( "<tag_name>") - returns the number of items assigned to the Tag (since 1201_B14)
+
 hasNet( "<net_name>" ) - does the download have the network <net_name> enabled
 
 isPrivate() - is a private torrent
