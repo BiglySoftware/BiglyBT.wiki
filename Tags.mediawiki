@@ -132,6 +132,12 @@ seed_count: numeric - number of seeds
 peer_count: numeric - number of peers
 seed_peer_ratio: numeric - ratio of seeds to peers
 tag_age: numeric - seconds since download was assigned to the tag
+
+Since BiglyBT 1201_B15:
+
+completed_age: numeric - seconds since download completed
+peer_max_completion: float - maximum completion of connected peers
+peer_average_completion: float - average completion of connected peers and ourselves 
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
