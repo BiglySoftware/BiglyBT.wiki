@@ -1,6 +1,6 @@
 ==Introduction==
 
-The BiglyBT Distributed Database, or DHT as it is also known, it used for many features in the client. It provides a relatively resilient way to store small amounts of information about things like torrents in a distributed manner. Here are some of its uses:
+The BiglyBT Distributed Database, or DHT as it is also known, is used for many features in the client. It provides a relatively resilient way to store small amounts of information about things like torrents in a distributed manner. Here are some of its uses:
 
 * Decentralized tracking - for non-private torrents that you are downloading the seeds and peers in the swarm locate each other without the need for a centralized tracker by registering their presence in the DHT against the torrent.
 
