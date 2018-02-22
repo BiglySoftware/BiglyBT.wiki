@@ -170,7 +170,7 @@ Consider a tag, say 'priority_downloads', that has no rate limits - you manually
 
 ==Tracker Templates==
 
-A manual tag can have one or more tracker templates and operations applied to it so that when a download is assigned to the tag trackers are set/merged/removed
+A manual tag can have one or more tracker templates (see [[Tracker-Templates-and-Lists|Tracker Templates and Lists]] ) and operations applied to it so that when a download is assigned to the tag trackers are set/merged/removed
 
 ===Examples===
 
