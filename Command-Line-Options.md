@@ -8,7 +8,7 @@ Some of the more useful ones are
 * `azureus.instance.port`: integer - port used to communicate between instances
 * `MULTI_INSTANCE`: boolean - allows multiple instances of BiglyBT to run when set to true
 
-# Running Multiple BiglyBT instances
+# Running Multiple BiglyBT Instances
 
 On Windows copy everything from wherever BiglyBT is installed (e.g. C:\Program Files\BiglyBT) into a separate folder - say "C:\BiglyBT2"
 
