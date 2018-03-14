@@ -142,6 +142,11 @@ peer_average_completion: float - average completion of connected peers and ourse
 size, size_mb, size_gb: numeric - size of torrent file in bytes/MB/GB
 file_count: numeric - number of files in the download
 file_names: String[] - file names in torrent - for use with 'matches' and 'contains' functions
+
+Since BiglyBT 1401_B28:
+
+availability: float - availability of the download
+
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
