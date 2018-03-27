@@ -31,9 +31,10 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 * Auto-transcoding for a particular device profile
 
-* Action On Assign
+* Execute On Assign
 
 :: Allows the tag to be set to either start or stop downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. A 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
+:: Since 1401_B34 this also supports 'option templates'' These can be used to set download options (e.g. connection limits) when a download is assigned to the Tag.
 
 * Limits
 
@@ -225,7 +226,7 @@ Use View->Tag Discoveries to show the view, and click the Scan button to start t
 
 === Stop Seeding After Time Limit ===
 
-Create a Tag and set its 'action on assign' to 'Stop'
+Create a Tag and set its 'execute on assign' to 'Stop'
 
 Set the Tag's constraint to auto-assign downloads after they have been seeding for a time with 
 
@@ -278,3 +279,7 @@ hasTag( "Restored_Temp") && !hasTag( "Restored_Recently" )
 </pre>
 
 Also set its 'execute on assign' action to 'Stop' and configure its 'limits' to have a count of 999999 (see above, hack to denote 0) and removal policy of 'Archive'
+
+=== Assign download connection limits based on Tracker ===
+
+Use 'Tracker Properties' to automatically assign the desired downloads to a Tag. Then also set that Tag's 'Execute On Assign' value via right-clicking on it - select the 'Apply Options Template' item and then configure the settings as desired.
