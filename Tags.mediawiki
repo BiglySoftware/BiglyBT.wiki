@@ -40,6 +40,14 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 ::Controls how many downloads can be assigned to a Tag - older ones are automatically removed. How removal occurs can be specified (e.g. archive the download, move it to another tag) along with the ordering used to identify old ones for removal. Also a special limit of 999999 (yes, 6 nines) can be used to denote an actual limit of 0 (0 is already defined to mean 'unlimited') - hacktastic but there you go.
 
+* Upload Priority
+
+::Gives assigned downloads upload bandwidth priority over other non-upload-priority upload
+
+* First Priority Seeding
+
+::Forces any assigned download to be considered as a 'first-priority-seed' for seeding rule purposes.
+
 * Notifications
 
 :: These options allow a [[Notifications|Notification]] to be generated when an item is added to/removed from a Tag
