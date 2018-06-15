@@ -10,19 +10,19 @@ As an initial integration point [[Tags|Tag Constraints]] have been extended to a
 
 Java script can be written in three places:
 
-* Files
+* '''Files'''
 
-External files can be loaded by using the <code>loadScript( absolute_path )</code> or <code>loadPluginScript( relative_path )</code> functions. 
+:: External files can be loaded by using the <code>loadScript( absolute_path )</code> or <code>loadPluginScript( relative_path )</code> functions. 
 
-By default the 'init.js' script located in the plugin installation directory is loaded, this contains useful functions for use by other scripts. Do not be tempted to edit this file as it will be overwritten on plugin update.
+:: By default the 'init.js' script located in the plugin installation directory is loaded, this contains useful functions for use by other scripts. Do not be tempted to edit this file as it will be overwritten on plugin update.
 
-* Plugin Configuration
+* '''Plugin Configuration'''
 
-Within the plugin configuration there is a field where script can be entered and evaluated. This is useful for debugging as errors are shown in the log window. Any code entered here is also automatically loaded and can therefore be used by other scripts.
+:: Within the plugin configuration there is a field where script can be entered and evaluated. This is useful for debugging as errors are shown in the log window. Any code entered here is also automatically loaded and can therefore be used by other scripts.
 
-* Invocation Points
+* '''Invocation Points'''
 
-Whenever there is an opportunity to enter JavaScript within BiglyBT at an 'invocation point' (e.g. within a Tag constraint) arbitrary JavaScript can also be entered. However, in general it is suggested that for anything other than fairly trivial script this is not used, rather call a function defined within either the plugin configuration script or in an external file.
+:: Whenever there is an opportunity to enter JavaScript within BiglyBT at an 'invocation point' (e.g. within a Tag constraint) arbitrary JavaScript can also be entered. However, in general it is suggested that for anything other than fairly trivial script this is not used, rather call a function defined within either the plugin configuration script or in an external file.
 
 ===How===
 
@@ -38,10 +38,15 @@ One such binding that is always available is the <code>pi</code> variable - this
 
 Two bindings are available within a tag constraint script:
 
-<pre>
-download    - the Download object being tested for tag membershipt
-tag         - the Tag object
-</pre>
+{|
+! Binding !! Contents
+|-
+|<code>download</code>
+|The Download object being tested for tag membership
+|-
+|<code>tag</code>
+|The Tag object
+|}
 
 ===Tag Action-On-Assign===
 
@@ -57,7 +62,7 @@ One binding is available, <code>is_downloading_complete</code>, a boolean indica
 
 ===Imports, Getting Downloads, Adding a Listener===
 
-<pre>
+```javascript
 var imports = new JavaImporter( 
     org.gudy.azureus2.plugins, 
     org.gudy.azureus2.plugins.download );
@@ -81,13 +86,13 @@ with( imports ){
              }
         }));
 }
-</pre>
+```
 
 ===Prompt User===
 
 The following code will prompt the user and block until they respond:
 
-<pre>
+```javascript
     var uis = pi.getUIManager().getUIInstances();
 
     var options =  ["one","two","three"];
@@ -95,13 +100,13 @@ The following code will prompt the user and block until they respond:
     var result = uis[0].promptUser( "Decide!", "Pick your poison", options, 0 );
 
     print( result );
-</pre>
+```
 
 ===Writing a Plugin in JavaScript===
 
 With a small amount of wrapper code it is straight forward to write a plugin itself in JavaScript. The code below shows how to evaluate a print statement that accesses the plugin interface of the wrapper plugin. A more realistic scenario would have the plugin code in a separate file distributed with the plugin and loaded via a <code>loadPluginScript</code> call.
 
-<pre>
+```javascript
 public class 
 JSPlugin
 	implements Plugin
@@ -138,7 +143,7 @@ JSPlugin
 		}
 	}
 }
-</pre>
+```
 
 ===Apply Queue Limits to a Tag===
 
@@ -146,7 +151,7 @@ This example shows how to attach a listener to a Tag and act on associated Tag e
 
 At the bottom of the script there is a test case that assigns a maximum active value of 1 to a Tag named 'maxtest' - change this and add additional calls as required.
 
-<pre>
+```javascript
 var tag_data = (  typeof tag_data === 'undefined' )?new Array():tag_data;
 
 for ( var i in tag_data ){
@@ -303,7 +308,7 @@ with( vuzeimports ){
     
     tagMaxActive( "maxtest", 1 )
 }
-</pre>
+```
 
 ===Adding a Delay to Auto-Shutdown===
 
@@ -311,13 +316,13 @@ This shows how to add a delay before executing, say, a 'downloading is complete'
 
 Set the 'shutdown' action in <code>Tools->Options->Startup & Shutdown: shutdown</code> to be a script and enter (say) the following as the script to execute:
 
-<pre>
+```
 javascript( downloadingComplete())
-</pre>
+```
 
 Next define the function that will be called in the JavaScript plugin's 'General Script' area (note that the schedule period is in milliseconds)
 
-<pre>
+```javascript
 with( vuzeimports ){
 
 	function downloadingComplete()
@@ -330,13 +335,13 @@ with( vuzeimports ){
 			}, 2*60*60*1000 );
 	}
 }
-</pre>
+```
 
 ===Auto-Accepting Torrent Options Dialogs===
 
 Sometimes it can take a while to download magnet links and if the operation completes when you are away from the computer it might be nice to auto-accept the options and start downloading, rather than have it sitting there waiting for your input for hours. The script below shows how to hook into the options process, starts a timer (10 seconds for testing) which then assigns a tag 'kimchi' to the torrent and auto-accepts it.
 
-<pre>
+```javascript
 with( vuzeimports ){
 
 	var timer = new java.util.Timer();
@@ -372,13 +377,13 @@ with( vuzeimports ){
 				}
 			}));
 }
-</pre>
+```
 
 ===Disconnecting Peers Based on Client Name===
 
 This script disconnects clients with the word "Torrent" in their name when they connect.
 
-<pre>
+```javascript
 with( vuzeimports ){
 
     var dm_listener
@@ -453,7 +458,7 @@ with( vuzeimports ){
 
     download_manager.addListener( dm_listener )
 }
-</pre>
+```
 
 ===Assigning to a Tag based on Last Active===
 
@@ -461,7 +466,7 @@ This demonstrates how to assign downloads to a Tag based on when they were last 
 
 Insert this function into the JavaScript area of the plugin's configuration page (or load from an external file there)
 
-<pre>
+```javascript
 function testLastActive()
 {
     var dm_state = org.gudy.azureus2.pluginsimpl.local.PluginCoreUtils.unwrap( download ).getDownloadState();
@@ -482,7 +487,7 @@ function testLastActive()
 
     return( timestamp >= time );
 }
-</pre>
+```
 
 Set the tag's constraint to be <code>javascript( "testLastActive()" )</code>
 
@@ -492,7 +497,7 @@ This code will restart downloads in an error state (8), initially after 1 minute
 
 Insert this function into the JavaScript area of the plugin's configuration page (or load from an external file there)
 
-<pre>
+```javascript
 with( vuzeimports ){
 
     var timer = new java.util.Timer();
@@ -514,4 +519,4 @@ with( vuzeimports ){
             }); 
         }, 60*1000, 5*60*1000 );
 }
-</pre>
+```
