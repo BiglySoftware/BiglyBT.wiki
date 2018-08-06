@@ -156,6 +156,11 @@ Since BiglyBT 1401_B28:
 
 availability: float - availability of the download
 
+Since BiglyBT 1601_B02:
+
+up_idle: numeric - seconds since data last uploaded (Long.MAX_VALUE if never uploaded)
+down_idle: numeric - seconds since data last downloaded (Long.MAX_VALUE if never downloaded)
+
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
