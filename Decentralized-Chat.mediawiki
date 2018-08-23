@@ -32,9 +32,37 @@ The large area on the left contains the chat messages, the narrow section on the
 
 Chat windows are linked from various places, one being the Community menu in the main window:
 
-::[[File:ChatCommunityLink.png|RTENOTITLE]]
+::<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/chat_links.png">
 
 Others are for Tag-specific chats (right-click on the Tag in the sidebar) and for Download-specific chats (check the right-click context menu in the Library views)
+
+There are channels for your detected language and country. If you want to explicitly visit a channel for a different language/country then you need to manually create the required chat key. For languages this is
+
+::<nowiki>BiglyBT: Language: <language-code></nowiki>
+
+Note that this is case sensitive and that there are single space characters after the ':'s
+
+For example:
+
+*BiglyBT: Language: en
+*BiglyBT: Language: pt_BR
+
+For countries this is similar:
+
+::<nowiki>BiglyBT: Country: <country-code></nowiki>
+
+For example
+
+*BiglyBT: Country: US
+*BiglyBT: Country: NZ
+
+Once you have figured out the channel key then open the chat by, for example, typing
+
+::<nowiki>/join "<channel-key>"</nowiki>
+
+Note that the quotes are required. For example
+
+::<nowiki>/join "BiglyBT: Country: US"</nowiki>
 
 === Embedding ===
 
