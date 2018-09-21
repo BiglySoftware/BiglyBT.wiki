@@ -301,7 +301,7 @@ Use 'Tracker Properties' to automatically assign the desired downloads to a Tag.
 
 Decentralized chat channels can be used to communicate with other users and are used in this example. Say you want to automatically post a magnet link for a download to chat channel 'CoolStuff' when a download is assigned to Tag 'Cool':
 
-* Create the Tag 'Cool'
+* Create the Tag 'Cool' and enable the 'save messages across restart' option
 * Enable 'Local RSS etc.' in Tools->Options->Local RSS etc. and configure as required
 * Right-click on the 'Cool' Tag in the sidebar and enable 'Create local RSS feed'
 * Go back to Tools->Options->Local RSS etc. and click the 'Click to view the local home page' link at the top
