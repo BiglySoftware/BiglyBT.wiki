@@ -296,3 +296,17 @@ Also set its 'execute on assign' action to 'Stop' and configure its 'limits' to 
 === Assign download connection limits based on Tracker ===
 
 Use 'Tracker Properties' to automatically assign the desired downloads to a Tag. Then also set that Tag's 'Execute On Assign' value via right-clicking on it - select the 'Apply Options Template' item and then configure the settings as desired.
+
+=== Tell other users when a download is assigned to a Tag ===
+
+Decentralized chat channels can be used to communicate with other users and are used in this example. Say you want to automatically post a magnet link for a download to chat channel 'CoolStuff' when a download is assigned to Tag 'Cool':
+
+* Create the Tag 'Cool'
+* Enable 'Local RSS etc.' in Tools->Options->Local RSS etc. and configure as required
+* Right-click on the 'Cool' Tag in the sidebar and enable 'Create local RSS feed'
+* Go back to Tools->Options->Local RSS etc. and click the 'Click to view the local home page' link at the top
+* When the browser opens navigate to the 'Cool' Tag RSS link (something like http://127.0.0.1:6905/tags/3-nnn) - this will show an RSS feed generated from the Tag's contents
+* Add the RSS URL as a new Subscription in BiglyBT via the sidebar Subscriptions entry
+* Install the 'RSSToChat' plugin and configure it to post messages from the Subscription to the 'CoolStuff' chat
+* Job done!
+
