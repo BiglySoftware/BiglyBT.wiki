@@ -35,6 +35,7 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 :: Allows the tag to be set to either start or stop downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. A 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
 :: Since 1401_B34 this also supports 'option templates'' These can be used to set download options (e.g. connection limits) when a download is assigned to the Tag.
+:: Since 1601 there is also an option to post a download's magnet URI to a chat channel. This can be used to automate the publishing of downloads to other people, or other BiglyBT instances that, say, have setup an RSS feed from a chat channel and enabled auto-download to mirror downloads.
 
 * Limits
 
@@ -310,3 +311,4 @@ Decentralized chat channels can be used to communicate with other users and are 
 * Install the 'RSSToChat' plugin and configure it to post messages from the Subscription to the 'CoolStuff' chat
 * Job done!
 
+Since 1601 an 'execute on assign' option has been introduced to give an alternative and simpler way of achieving this.
