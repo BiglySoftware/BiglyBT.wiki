@@ -1,12 +1,25 @@
+# Overview
+
 Each download uses one or more trackers to obtain information about other peers that are downloading/seeding the same torrent. These trackers have varying stability and often go offline permanently. Over time these dead trackers can accumulate and waste BiglyBT resources as attempts are made to communicate with them.
 
 Each download has a 'Sources' tab that shows the current state of the download's trackers (and alternative peer sources). However it can be hard to get a global view of the trackers being used by BiglyBT - hence the introduction of the 'All Trackers' view accessible from the 'View' menu.
 
+# Existing Controls
 
+BiglyBT has some existing features for managing trackers based on [Tags](Tags). [Tracker Properties](Tags#trackers) can be used to automatically assign downloads containing given trackers to the Tag. [Tracker Templates](Tags#tracker-templates) can be used to automate the addition and removal of trackers to downloads when they are assigned to a Tag.
+
+# Actions
+
+Within the All Trackers view you can select one or more trackers and use the right-click context menu to perform actions on them:
+
+* Add Downloads to Tag
+This allows you to quickly create a new Tag/use a compatible existing Tag and assign tracker properties to it consisting of the selected tracker(s). This then shows which of your current downloads are using the given tracker(s)
+
+***
 
 ### Notes
 
-Not all of a download's trackers will be consulted for peers, especially if the download has 'enough' peers from other sources. This is why you will see some trackers in a 'Queued' state. When a tracker is queued there are no online/offline statistics available which is why some trackers will not have data available. This does not mean they are dead - they may well be required in the future. A strict definition of how multiple trackers should be handled is available [here](http://www.bittorrent.org/beps/bep_0012.html).
+Not all of a download's trackers will be consulted for peers, especially if the download has 'enough' peers from other sources. This is why you will see some trackers in a 'Queued' state. When a tracker is queued there are no online/offline statistics available which is why some trackers will not have data available. This does not mean they are dead - they may well be required in the future. A strict definition of how multiple trackers should be handled is available [here](http://www.bittorrent.org/beps/bep_0012.html although few clients, if any, rigidly adhere to this.
 
 If you find that trackers re-appear after being removed then this might be due to [DNS Tracker Preferences](http://www.bittorrent.org/beps/bep_0034.html) - make sure that you remove all trackers for the given domain.
 
