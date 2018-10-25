@@ -12,8 +12,14 @@ BiglyBT has some existing features for managing trackers based on [Tags](Tags). 
 
 Within the All Trackers view you can select one or more trackers and use the right-click context menu to perform actions on them:
 
-* Add Downloads to Tag
+* **Add downloads to tag:**
 This allows you to quickly create a new Tag/use a compatible existing Tag and assign tracker properties to it consisting of the selected tracker(s). This then shows which of your current downloads are using the given tracker(s)
+
+* **Remove from current downloads:**
+This creates or re-uses a compatible tag and tracker template and configures the tag to use the template for 'removal' purposes. It then assigns all your existing downloads to that tag which will result in the selected trackers being removed.
+
+* **Remove from current and future downloads:**
+This is the same as the above 'remove from current' except that it assigns a tag constraint of 'true' to the tag rather than assigning the existing downloads. This will result in all current and future downloads being automatically assigned to the tag and having the selected trackers removed.
 
 ***
 
