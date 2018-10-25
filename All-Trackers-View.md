@@ -29,4 +29,4 @@ Not all of a download's trackers will be consulted for peers, especially if the 
 
 If you find that trackers re-appear after being removed then this might be due to [DNS Tracker Preferences](http://www.bittorrent.org/beps/bep_0034.html) - make sure that you remove all trackers for the given domain.
 
-
+Trackers will automatically be removed from the All Trackers view when they haven't been in use by any torrents for a while.
