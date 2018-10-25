@@ -34,8 +34,8 @@ Manual tags are managed directly by the user for managing downloads. They can be
 * Execute On Assign
 
 :: Allows the tag to be set to either start or stop downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. A 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
-:: Since 1401_B34 this also supports 'option templates'' These can be used to set download options (e.g. connection limits) when a download is assigned to the Tag.
-:: Since 1601 there is also an option to post a download's magnet URI to a chat channel. This can be used to automate the publishing of downloads to other people, or other BiglyBT instances that, say, have setup an RSS feed from a chat channel and enabled auto-download to mirror downloads.
+:: This also supports 'option templates'' These can be used to set download options (e.g. connection limits) when a download is assigned to the Tag.
+:: There is also an option to post a download's magnet URI to a chat channel. This can be used to automate the publishing of downloads to other people, or other BiglyBT instances that, say, have setup an RSS feed from a chat channel and enabled auto-download to mirror downloads.
 
 * Limits
 
@@ -96,7 +96,9 @@ Defined functions:
 <pre>
 hasTag( "<tag_name>") - does the download have tag <tag_name> assigned
 
-countTag( "<tag_name>") - returns the number of items assigned to the Tag (since 1201_B14)
+hasTagGroup( "<group_name>") - does the download have tag with a group of <group_name> assigned   since 1701_B04
+
+countTag( "<tag_name>") - returns the number of items assigned to the Tag
 
 hasNet( "<net_name>" ) - does the download have the network <net_name> enabled
 
@@ -108,9 +110,9 @@ isForceStart() - is the download force start
 
 canArchive() - can the download be archived
 
-isMagnet() - is the download a magnet download (1021_B13+)
+isMagnet() - is the download a magnet download
 
-isLowNoise() - is a low noise download (1021_B13+)
+isLowNoise() - is a low noise download
 
 isGE,isGT,isLE,isLT,isEQ,isNEQ - numeric comparison functions taking 2 arguments
  e.g. isGE( shareratio, 0.5 )
@@ -142,9 +144,6 @@ seed_count: numeric - number of seeds
 peer_count: numeric - number of peers
 seed_peer_ratio: numeric - ratio of seeds to peers
 tag_age: numeric - seconds since download was assigned to the tag
-
-Since BiglyBT 1201_B25:
-
 completed_age: numeric - seconds since download completed
 peer_max_completion: float - maximum completion of connected peers
 leech_max_completion : float - maximum completion of connected leechers (i.e. seeds are ignored)
@@ -152,13 +151,7 @@ peer_average_completion: float - average completion of connected peers and ourse
 size, size_mb, size_gb: numeric - size of torrent file in bytes/MB/GB
 file_count: numeric - number of files in the download
 file_names: String[] - file names in torrent - for use with 'matches' and 'contains' functions
-
-Since BiglyBT 1401_B28:
-
 availability: float - availability of the download
-
-Since BiglyBT 1601_B02:
-
 up_idle: numeric - seconds since data last uploaded (Long.MAX_VALUE if never uploaded)
 down_idle: numeric - seconds since data last downloaded (Long.MAX_VALUE if never downloaded)
 
