@@ -27,6 +27,6 @@ This is the same as the above 'remove from current' except that it assigns a tag
 
 Not all of a download's trackers will be consulted for peers, especially if the download has 'enough' peers from other sources. This is why you will see some trackers in a 'Queued' state. When a tracker is queued there are no online/offline statistics available which is why some trackers will not have data available. This does not mean they are dead - they may well be required in the future. A strict definition of how multiple trackers should be handled is available [here](http://www.bittorrent.org/beps/bep_0012.html although few clients, if any, rigidly adhere to this.
 
-If you find that trackers re-appear after being removed then this might be due to [DNS Tracker Preferences](http://www.bittorrent.org/beps/bep_0034.html) - make sure that you remove all trackers for the given domain.
+If you find that trackers re-appear after being removed then this might be due to [DNS Tracker Preferences](http://www.bittorrent.org/beps/bep_0034.html) - make sure that you remove all trackers for the given domain. This can result in tracker entries in the view that have no associated downloads as they have been redirected to an alternative.
 
 Trackers will automatically be removed from the All Trackers view when they haven't been in use by any torrents for a while.
