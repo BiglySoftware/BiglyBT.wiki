@@ -117,11 +117,24 @@ isLowNoise() - is a low noise download
 isGE,isGT,isLE,isLT,isEQ,isNEQ - numeric comparison functions taking 2 arguments
  e.g. isGE( shareratio, 0.5 )
 
+Since 1701_B12:
+The above can be more naturally denoted using
+>=, >, <=, <, ==, !=
+ e.g. shareratio >= 0.5
+
 contains( s1, s2 ) - does string s1 contain s2
  e.g. contains( name, "TED" ) 
 
 matches( s, regexp ) - does string s match regular expression 
  e.g. matches( name, "^[a-f]" ) - download name starts with a, b, c, d, e or f
+
+Since 1701_B12:
+hoursToSeconds/htos/h2s( numeric) - convert hours to seconds
+daysToSeconds/dtos/d2s( numeric) - convert hours to seconds
+weeksToSeconds/wtos/w2s( numeric) - convert hours to seconds
+
+getConfig( c ) can be used to access configuration variables. Currently the following are supported:
+  queue.seeding.ignore.share.ratio - Queue->Seeding->Ignore Rules: Ignore torrents that have a share ratio of
 </pre>
 
 Defined variables:
