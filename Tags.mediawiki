@@ -134,7 +134,9 @@ daysToSeconds/dtos/d2s( numeric) - convert hours to seconds
 weeksToSeconds/wtos/w2s( numeric) - convert hours to seconds
 
 getConfig( c ) can be used to access configuration variables. Currently the following are supported:
-  queue.seeding.ignore.share.ratio - Queue->Seeding->Ignore Rules: Ignore torrents that have a share ratio of
+  queue.seeding.ignore.share.ratio - Queue->Seeding->Ignore Rules: Ignore torrents that have a share ratio of ...
+
+hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. NOT persistent; IS reset on removal from tag (c.f. tag_age)
 </pre>
 
 Defined variables:
@@ -156,7 +158,7 @@ day_of_week: numeric - day of the week: 1=Sunday, 2=Monday etc.
 seed_count: numeric - number of seeds
 peer_count: numeric - number of peers
 seed_peer_ratio: float - ratio of seeds to peers (Integer.MAX_VALUE or ∞ if no peers)
-tag_age: numeric - seconds since download was assigned to the tag
+tag_age: numeric - seconds since download was assigned to the tag (NOT persisted across restart, NOT reset on removal from the tag)
 completed_age: numeric - seconds since download completed
 peer_max_completion: float - maximum completion of connected peers
 leech_max_completion : float - maximum completion of connected leechers (i.e. seeds are ignored)
