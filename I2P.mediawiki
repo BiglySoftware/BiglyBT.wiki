@@ -103,6 +103,22 @@ If you are running I2P on a different host to BiglyBT then you can also configur
 
 You will need to configure I2P bandwidth limits directly via the I2P configuration web pages.
 
+==I2P Console App==
+
+If you run an external I2P service (i.e. select the 'external router' option in the BiglyBT plugin configuration and install and manage I2P separately) then you will probably be familiar with the I2P Router Console. This gives you access to all sorts of interesting information about the I2P system and the ability to configure it etc.
+
+It is also possible to run the Router Console interface with the built-in BiglyBT I2P router, although you should only use this for observing the status of I2P in general. Trying to change configuration values by the interface is unsupported - some changes may possibly work but you're on your own...
+
+To do this you need to manually download the latest Router Console bundle: 
+
+[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_0.9.20.1.zip i2prouterconsole_0.9.20.1.zip]
+
+Although this is from an older I2P version it works with more recent releases.
+
+Manually UNZIP this into the plugin installation folder (i.e. inside the folder named .../plugins/azneti2phelper).
+
+By default the Router Console will be available at http://127.0.0.1:17657/ - you can change this by editing the 'clients.config' file that you unzipped.
+
 ==BiglyBT Updates==
 
 Even if you configure BiglyBT to only use the I2P network by default (under Tools->Options->Connection: Networks) BiglyBT will automatically enable the public network on all update downloads (this includes BiglyBT core updates and plugin installations/updates). It is possible that in the future I2P based updates will be supported but until that time don't be surprised if you see this. Updates can be disabled if required via 
