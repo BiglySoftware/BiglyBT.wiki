@@ -31,3 +31,6 @@ The components updates are announced via BiglyBT chat channels:
 
 ## Anonymous Updates
 
+When 'Update anonymously' is selected communication with the update server is done via Tor (Tor Helper plugin required) and the components are downloaded anonymously via I2P (I2P Helper plugin required)
+
+If you encounter issues with this process completing then refer to the Anonymous update chat channels and download/install them manually.
