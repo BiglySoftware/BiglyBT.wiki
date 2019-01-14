@@ -175,6 +175,11 @@ Since 1701_B08:
 
 downloaded: numeric - number of verified data bytes downloaded
 uploaded: numeric - number of data bytes uploaded
+
+Since 1701_B38:
+
+save_path: String - download's save location
+
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
