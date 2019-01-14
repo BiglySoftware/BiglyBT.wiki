@@ -128,6 +128,7 @@ contains( s1, s2 ) - does string s1 contain s2
 
 matches( s, regexp ) - does string s match regular expression 
  e.g. matches( name, "^[a-f]" ) - download name starts with a, b, c, d, e or f
+ See https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html for more details
 
 Since 1701_B12:
 hoursToSeconds/htos/h2s( numeric) - convert hours to seconds
