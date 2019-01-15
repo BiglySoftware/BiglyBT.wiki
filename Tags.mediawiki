@@ -139,6 +139,9 @@ getConfig( c ) can be used to access configuration variables. Currently the foll
   queue.seeding.ignore.share.ratio - Queue->Seeding->Ignore Rules: Ignore torrents that have a share ratio of ...
 
 hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS reset on removal from tag (c.f. tag_age)
+
+Since 1701_B39:
+lowercase( string ) - convert a string to lower case
 </pre>
 
 Defined variables:
@@ -177,10 +180,10 @@ Since 1701_B08:
 downloaded: numeric - number of verified data bytes downloaded
 uploaded: numeric - number of data bytes uploaded
 
-Since 1701_B38:
+Since 1701_B39:
 
 save_path: String - download's save location
-
+save_folder: String - parent folder of save_path
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
