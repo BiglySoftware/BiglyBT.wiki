@@ -132,8 +132,8 @@ matches( s, regexp[, flags] ) - does string s match regular expression. Default 
 
 Since 1701_B12:
 hoursToSeconds/htos/h2s( numeric) - convert hours to seconds
-daysToSeconds/dtos/d2s( numeric) - convert hours to seconds
-weeksToSeconds/wtos/w2s( numeric) - convert hours to seconds
+daysToSeconds/dtos/d2s( numeric) - convert days to seconds
+weeksToSeconds/wtos/w2s( numeric) - convert weeks to seconds
 
 getConfig( c ) can be used to access configuration variables. Currently the following are supported:
   queue.seeding.ignore.share.ratio - Queue->Seeding->Ignore Rules: Ignore torrents that have a share ratio of ...
