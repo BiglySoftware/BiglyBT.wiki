@@ -24,3 +24,4 @@ To use this copy it into a text editor and replace the apikey entry with your Ja
 
 Then copy this to your clipboard and add it to BiglyBT by right-clicking on the search icon to the left of the address bar to show the menu and selecting Templates->Import JSON from Clipboard
 
+![image](https://user-images.githubusercontent.com/395293/51553145-0cb3fe00-1e6a-11e9-84f7-befc62f6fefb.png)
