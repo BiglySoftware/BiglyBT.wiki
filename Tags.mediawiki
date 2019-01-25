@@ -36,7 +36,7 @@ Manual tags are managed directly by the user for managing downloads. They can be
 :: Allows the tag to be set to either start or stop downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. A 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
 :: This also supports 'option templates'' These can be used to set download options (e.g. connection limits) when a download is assigned to the Tag.
 :: There is also an option to post a download's magnet URI to a chat channel. This can be used to automate the publishing of downloads to other people, or other BiglyBT instances that, say, have setup an RSS feed from a chat channel and enabled auto-download to mirror downloads.
-:: Since 1701_B37 there is the ability to assign other tags to a download. This originally came from a user request to support multiple tag assignments for downloads from a Subscription. Rather than modify the Subscription to directly support more than one tag it seemed more flexible to go this route - the Subscription assigns to tag 'A' and then tag 'A' can be configured to trigger assignment to 'B', 'C'... if needed.
+:: Assign other tags to a download. This originally came from a user request to support multiple tag assignments for downloads from a Subscription. Rather than modify the Subscription to directly support more than one tag it seemed more flexible to go this route - the Subscription assigns to tag 'A' and then tag 'A' can be configured to trigger assignment to 'B', 'C'... if needed.
 
 * Limits
 
@@ -97,7 +97,7 @@ Defined functions:
 <pre>
 hasTag( "<tag_name>") - does the download have tag <tag_name> assigned
 
-hasTagGroup( "<group_name>") - does the download have tag with a group of <group_name> assigned   since 1701_B04
+hasTagGroup( "<group_name>") - does the download have tag with a group of <group_name> assigned
 
 countTag( "<tag_name>") - returns the number of items assigned to the Tag
 
@@ -118,19 +118,17 @@ isLowNoise() - is a low noise download
 isGE,isGT,isLE,isLT,isEQ,isNEQ - numeric comparison functions taking 2 arguments
  e.g. isGE( shareratio, 0.5 )
 
-Since 1701_B12:
 The above can be more naturally denoted using
 >=, >, <=, <, ==, !=
  e.g. shareratio >= 0.5
 
-contains( s1, s2 [,flags] ) - does string s1 contain s2. Default is case-sensitive - supply a flag value of 1 for case-insensitive matching (since 1701)
+contains( s1, s2 [,flags] ) - does string s1 contain s2. Default is case-sensitive - supply a flag value of 1 for case-insensitive matching
  e.g. contains( name, "TED" ) 
 
-matches( s, regexp[, flags] ) - does string s match regular expression. Default is case-insensitive - supply a flag value of 0 for case-sensitive matching (since 1701)
+matches( s, regexp[, flags] ) - does string s match regular expression. Default is case-insensitive - supply a flag value of 0 for case-sensitive matching
  e.g. matches( name, "^[a-f]" ) - download name starts with a, b, c, d, e or f
  See https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html for more details
 
-Since 1701_B12:
 hoursToSeconds/htos/h2s( numeric) - convert hours to seconds
 daysToSeconds/dtos/d2s( numeric) - convert days to seconds
 weeksToSeconds/wtos/w2s( numeric) - convert weeks to seconds
@@ -140,7 +138,6 @@ getConfig( c ) can be used to access configuration variables. Currently the foll
 
 hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS reset on removal from tag (c.f. tag_age)
 
-Since 1701_B39:
 lowercase( string ) - convert a string to lower case
 </pre>
 
@@ -168,22 +165,19 @@ completed_age: numeric - seconds since download completed
 peer_max_completion: float - maximum completion of connected peers
 leech_max_completion : float - maximum completion of connected leechers (i.e. seeds are ignored)
 peer_average_completion: float - average completion of connected peers and ourselves 
-size, size_mb, size_gb: numeric - size of torrent file in bytes/MB/GB
+size, size_mb, size_gb: numeric - size of torrent file in bytes/MiB/GiB (binary - use suffixes for more control)
 file_count: numeric - number of files in the download
 file_names: String[] - file names in torrent - for use with 'matches' and 'contains' functions
 availability: float - availability of the download
 up_idle: numeric - seconds since data last uploaded (Long.MAX_VALUE if never uploaded)
 down_idle: numeric - seconds since data last downloaded (Long.MAX_VALUE if never downloaded)
-
-Since 1701_B08:
-
 downloaded: numeric - number of verified data bytes downloaded
 uploaded: numeric - number of data bytes uploaded
-
-Since 1701_B39:
-
 save_path: String - download's save location
 save_folder: String - parent folder of save_path
+
+since 1801_B03:
+Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
