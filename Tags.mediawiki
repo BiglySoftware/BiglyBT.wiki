@@ -139,6 +139,13 @@ getConfig( c ) can be used to access configuration variables. Currently the foll
 hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS reset on removal from tag (c.f. tag_age)
 
 lowercase( string ) - convert a string to lower case
+
+Since 1801_B3:
+setColors( foreground [,background] [,priority]) - Set downloads assigned to the Tag's row colors in Library views:
+    colors are specified as #rrggbb or 0xrrggbb with rr, bb, gg in base 16. e.g. #ffffff = white, #ff0000 - red
+    Use -1 for a color if you don't want to set it
+    priority is used to resolve issues when more than one color applies to a row - the highest priority on will be selected.
+    NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
 </pre>
 
 Defined variables:
@@ -178,6 +185,8 @@ save_folder: String - parent folder of save_path
 
 since 1801_B03:
 Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
+max_up : numeric - download's maximum upload limit. -1: disabled, 0: unlimited, >0: speed in bytes-per-second
+max_down: numeric - download's maximum download limit - see max_up for details.
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
