@@ -145,6 +145,7 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     colors are specified as #rrggbb or 0xrrggbb with rr, bb, gg in base 16. e.g. #ffffff = white, #ff0000 - red
     Use -1 for a color if you don't want to set it
     priority is used to resolve issues when more than one color applies to a row - the highest priority on will be selected.
+    If you want a tag you can manually add/remove downloads from then set its constraint to the setColors you desire and then set its scope to 'removal only'
     NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
 </pre>
 
