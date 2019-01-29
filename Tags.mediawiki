@@ -339,4 +339,12 @@ Decentralized chat channels can be used to communicate with other users and are 
 * Install the 'RSSToChat' plugin and configure it to post messages from the Subscription to the 'CoolStuff' chat
 * Job done!
 
-Since 1601 an 'execute on assign' option has been introduced to give an alternative and simpler way of achieving this.
+Since this example was created an 'execute on assign' option has been introduced to give an alternative and simpler way of achieving this.
+
+=== Change download's row color when it contains certain file types ===
+
+Since 1801_B06 you can use the following constraint expression to change the foreground text colour in the Library views for downloads that contain either .zip or .jar files:
+
+<pre>matches( file_names_selected, "(\.zip|\.jar)$") && setColors( #00a0a0 )</pre>
+
+See the description of setColors for details on how to change background color and prioritize things.
