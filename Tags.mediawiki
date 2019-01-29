@@ -184,10 +184,12 @@ uploaded: numeric - number of data bytes uploaded
 save_path: String - download's save location
 save_folder: String - parent folder of save_path
 
-since 1801_B03:
+since 1801_B06:
 Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
 max_up : numeric - download's maximum upload limit. -1: disabled, 0: unlimited, >0: speed in bytes-per-second
 max_down: numeric - download's maximum download limit - see max_up for details.
+file_names_selected: String[] - file names in torrent selected for download - for use with 'matches' and 'contains' functions
+
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
