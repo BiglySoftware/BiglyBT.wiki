@@ -122,8 +122,8 @@ The above can be more naturally denoted using
 >=, >, <=, <, ==, !=
  e.g. shareratio >= 0.5
 
-contains( s1, s2 [,flags] ) - does string s1 contain s2. Default is case-sensitive - supply a flag value of 1 for case-insensitive matching
- e.g. contains( name, "TED" ) 
+contains( s1, s2 [,flags] ) - does string s1 contain s2. Default is case-sensitive - supply a flag value of 1 for case-insensitive matching. Since 1801_B09 the 's2' string can consist of multiple match strings separated by '|'.
+ e.g. contains( name, "TED" )    contains( file_exts, "jpg|png" )
 
 matches( s, regexp[, flags] ) - does string s match regular expression. Default is case-insensitive - supply a flag value of 0 for case-sensitive matching
  e.g. matches( name, "^[a-f]" ) - download name starts with a, b, c, d, e or f
@@ -184,12 +184,13 @@ uploaded: numeric - number of data bytes uploaded
 save_path: String - download's save location
 save_folder: String - parent folder of save_path
 
-since 1801_B06:
+since 1801_B09:
 Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
 max_up : numeric - download's maximum upload limit. -1: disabled, 0: unlimited, >0: speed in bytes-per-second
 max_down: numeric - download's maximum download limit - see max_up for details.
 file_names_selected: String[] - file names in torrent selected for download - for use with 'matches' and 'contains' functions
-
+file_exts: String[] - file name extensions in torrent - for use with 'matches' and 'contains' functions
+file_exts_selected: String[] - file name extensions in torrent selected for download - for use with 'matches' and 'contains' functions
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
