@@ -217,6 +217,8 @@ The scope of a constraint can be set. By default the constraint is applied to de
 
 Consider a tag, say 'priority_downloads', that has no rate limits - you manually assign downloads as you see fit. Once the download is complete though it would be nice if they automatically removed themselves from it. This can be achieved by setting the tag with a constraint of "!isComplete()" and a scope of 'removal only'
 
+Since 1801_B09 a further scope of 'new downloads' is available. Selecting this will cause the constraint to be evaluated when a new download is added but not at any other time. This is useful for setting up a download's initial tag assignments that can manually be changed later.
+
 ==Tracker Templates==
 
 A manual tag can have one or more tracker templates (see [[Tracker-Templates-and-Lists|Tracker Templates and Lists]] ) and operations applied to it so that when a download is assigned to the tag trackers are set/merged/removed
