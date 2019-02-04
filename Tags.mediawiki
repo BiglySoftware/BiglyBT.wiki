@@ -267,6 +267,12 @@ There are also some UI options under Tools->Options->Interface->Tables
 The Tag Discoveries view allows you to see tags that other people have publicly assigned to the torrents you have.
 Use View->Tag Discoveries to show the view, and click the Scan button to start the tag lookup.
 
+== Auto-Tagging (since 1801) ==
+
+This allows initial tags to automatically be assigned to downloads when added. The configuration settings for this are under Tools->Options->Files and can also be reached via the right-click menu in the files area of the 'add torrent options' dialog.
+
+Tags are selected based on file extension matching, with an optional tag assignment if no extensions match. An additional option allows assignment of the 'best' matching tag rather than all matching tags. 'Best' is defined as the largest cumulative matching file size for an extension.
+
 == Examples ==
 
 === Stop Seeding After Time Limit ===
