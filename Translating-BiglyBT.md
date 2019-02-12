@@ -4,3 +4,7 @@ Although the 'Internationalization plugin' has been deprecated some translators 
 
 https://files.biglybt.com/plugins/i18nAZ_1.5.8.biglybt
 
+Pierre (pvandec) kindly made a guide regarding plugin translation while working on the Flemish translation - it is full of useful information and tips so please refer to it!
+
+[English PDF](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/How_to_translate_a_BiglyBT_plug-in_via_Internationalization.pdf)<br>
+[Flemish PDF](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/Hoe_een_BiglyBT_plug-in_vertalen.pdf)
