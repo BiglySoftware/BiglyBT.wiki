@@ -23,4 +23,5 @@ There are some pages listed on the right and below, for example [Getting Started
 [Updating BiglyBT](Updating-BiglyBT)<br>
 [Version Check Data Retention](Version-Check-Data-Retention)<br>
 [WebTorrent](WebTorrent)<br>
-[Tags](Tags)
+[Tags](Tags)<br>
+[Translations](Translating-BiglyBT)<br>
