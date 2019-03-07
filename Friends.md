@@ -58,5 +58,6 @@ Here is an example profile:
 email=test@example.com
 www=https://www.example.com/stuff
 facebook=example.me.1903
+```
 
 You are free to add arbitrary entries as well. Entries can also be repeated if required.
