@@ -44,3 +44,19 @@ This creates a Subscription for them - they can then set this up as desired (e.g
 As your identity is important to preserve (other friends will have this in their configuration) you should regularly backup your BiglyBT data (See Tools->Options->Backup & Restore). You can also separately export your public/private keys under Tools->Options->Security.
 
 If you lose your keys, and you have no backup, then you will need to go through the annoying process of re-establishing relationships with all of your friends.
+
+### Public Profile
+
+Your public profile contains a list of properties that you want to be made generally available. They can be seen, for example, in decentralized chat, when the option is enabled to post your friend key to public chats.
+
+Each line should consist of a single 'name=value' pair. Some pre-defined properties are
+
+* email - primary email address
+
+Here is an example profile:
+```
+email=test@example.com
+www=https://www.example.com/stuff
+facebook=example.me.1903
+
+You are free to add arbitrary entries as well. Entries can also be repeated if required.
