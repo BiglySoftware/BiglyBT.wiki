@@ -53,11 +53,13 @@ Each line should consist of a single 'name=value' pair. Some pre-defined propert
 
 * email - primary email address
 
+Occurrences of '${ip}' in values will be replaced by the current IP address of the buddy
+
 Here is an example profile:
 ```
 email=test@example.com
 www=https://www.example.com/stuff
-facebook=example.me.1903
+icecast=http://${ip}:8000/MyMusic
 ```
 
 You are free to add arbitrary entries as well. Entries can also be repeated if required.
