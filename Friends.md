@@ -52,6 +52,12 @@ Your public profile contains a list of properties that you want to be made gener
 Each line should consist of a single 'name=value' pair. Some pre-defined properties are
 
 * email - primary email address
+* www - your web site
+* facebook - facebook link  (e.g. https://www.facebook.com/BiglyBT)
+* twitter - twitter link (e.g. https://twitter.com/BiglyBT)
+* instagram - instagram link 
+
+Values can contain anything, however http(s) urls, BiglyBT chat, subscription and magnet URIs will be treated specially when displayed.
 
 Occurrences of '${ip}' in values will be replaced by the current IP address of the buddy
 
@@ -60,6 +66,7 @@ Here is an example profile:
 email=test@example.com
 www=https://www.example.com/stuff
 icecast=http://${ip}:8000/MyMusic
+cat chat=chat:?My%20Cat%20Chat
 ```
 
 You are free to add arbitrary entries as well. Entries can also be repeated if required.
