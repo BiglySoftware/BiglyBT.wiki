@@ -332,6 +332,10 @@ It can take a small amount of time for decentralized downloads to start due to D
 
 ::This message can appear in the chat channel after submitting a message. It is triggered when a message you have sent has not been successfully delivered to one or more other people in the chat. One cause for this is if you are the only person on the channel - in this case there isn't anyone else to deliver it to. Another may be that you are firewalled and using a public chat. In this case it can take some time for the message to propagate - try and fix your firewalling issue.
 
+== Friends Integration ==
+
+If you want to associate your Friend identity with decentralized chats then enable the setting under 'Integration'. This will result in your friend key being made available within chats and, if configured, your friend profile.
+
 == Dependencies ==
 
 This functionality is available, but optional - it requires the 'Message Sync Support' plugin to be installed. See Tools->Plugins->Installation Wizard to install it.
