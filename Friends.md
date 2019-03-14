@@ -59,7 +59,7 @@ Each line should consist of a single 'name=value' pair. Some pre-defined propert
 
 Values can contain anything, however http(s) urls, BiglyBT chat, subscription and magnet URIs will be treated specially when displayed.
 
-Occurrences of '${ip}' in values will be replaced by the current IP address of the buddy
+Occurrences of '${ip}' in values will be replaced by your public/external IP address.
 
 Here is an example profile:
 ```
