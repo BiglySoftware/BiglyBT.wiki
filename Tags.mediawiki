@@ -140,7 +140,7 @@ hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS re
 
 lowercase( string ) - convert a string to lower case
 
-Since 1801_B3:
+Since 1801_B31:
 setColors( foreground [,background] [,priority]) - Set downloads assigned to the Tag's row colors in Library views:
     colors are specified as #rrggbb or 0xrrggbb with rr, bb, gg in base 16. e.g. #ffffff = white, #ff0000 - red
     Use -1 for a color if you don't want to set it
@@ -148,6 +148,8 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     If you want a tag you can manually add/remove downloads from then set its constraint to the setColors you desire and then set its scope to 'removal only'
     NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
 </pre>
+
+isNew() - is the download new (completed and not opened)
 
 Defined variables:
 
