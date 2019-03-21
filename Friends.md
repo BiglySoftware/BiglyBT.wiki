@@ -70,3 +70,7 @@ cat chat=chat:?My%20Cat%20Chat
 ```
 
 You are free to add arbitrary entries as well. Entries can also be repeated if required.
+
+### Anonymous Friends
+
+Since 1801_B35 there is support for a separate friend identity for use when the I2P Helper plugin is installed. You can specify a separate nick, online status and profile in the configuration. There is also integration with decentralized anonymous chats to parallel that for the public friend identity.
