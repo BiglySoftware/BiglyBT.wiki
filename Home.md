@@ -15,6 +15,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [MetaSearch](MetaSearch)<br>
 [Migration](Migration)<br>
 [Other OS Support](Other-OS-Support)<br>
+[Performance Tweaks](Performance-Tweaks)<br>
 [Search Templates](Search-Templates)<br>
 [Speed Limit Scheduler](Speed-Limit-Scheduler)<br>
 [Swarm Discoveries](Swarm-Discoveries)<br>
