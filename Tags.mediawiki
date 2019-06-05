@@ -60,7 +60,7 @@ The [[Speed-Limit-Scheduler|Speed Limit Scheduler]] can be used to configure map
 
 These tags can then be configured with upload/download limits if required to apply limits to the peers.
 
-Additionally upload priority can be set on the tag and an 'execute on action' of 'Delete can be used to disconnect any peers when they are assigned to the tag.
+Additionally upload priority can be set on the tag and an 'execute on assign' action of 'Delete' can be used to disconnect any peers when they are assigned to the tag.
 
 ==Properties==
 
