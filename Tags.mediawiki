@@ -54,9 +54,13 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 :: These options allow a [[Notifications|Notification]] to be generated when an item is added to/removed from a Tag
 
-===IP Sets===
+===Peer Sets===
 
-The [[Speed-Limit-Scheduler|Speed Limit Scheduler]] can be used to configure mappings from peer connections to IP Set tags, either via IP range or country code. These tags can then be configured with upload/download limits if required to apply limits to the peers.
+The [[Speed-Limit-Scheduler|Speed Limit Scheduler]] can be used to configure mappings from peer connections to Peer Set tags, via IP range, country code, network type or client id (via regular expression). Optionally this can be constrained by peers connected to downloads with specified Tags.
+
+These tags can then be configured with upload/download limits if required to apply limits to the peers.
+
+Additionally upload priority can be set on the tag and an 'execute on action' of 'Delete can be used to disconnect any peers when they are assigned to the tag.
 
 ==Properties==
 
