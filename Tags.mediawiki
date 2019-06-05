@@ -126,7 +126,7 @@ The above can be more naturally denoted using
 >=, >, <=, <, ==, !=
  e.g. shareratio >= 0.5
 
-contains( s1, s2 [,flags] ) - does string s1 contain s2. Default is case-sensitive - supply a flag value of 1 for case-insensitive matching. Since 1801_B09 the 's2' string can consist of multiple match strings separated by '|'.
+contains( s1, s2 [,flags] ) - does string s1 contain s2. Default is case-sensitive - supply a flag value of 1 for case-insensitive matching. The 's2' string can consist of multiple match strings separated by '|'.
  e.g. contains( name, "TED" )    contains( file_exts, "jpg|png" )
 
 matches( s, regexp[, flags] ) - does string s match regular expression. Default is case-insensitive - supply a flag value of 0 for case-sensitive matching
@@ -144,7 +144,6 @@ hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS re
 
 lowercase( string ) - convert a string to lower case
 
-Since 1801_B31:
 setColors( foreground [,background] [,priority]) - Set downloads assigned to the Tag's row colors in Library views:
     colors are specified as #rrggbb or 0xrrggbb with rr, bb, gg in base 16. e.g. #ffffff = white, #ff0000 - red
     Use -1 for a color if you don't want to set it
@@ -158,6 +157,8 @@ isNew() - is the download new (completed and not opened)
 Defined variables:
 
 <pre>
+Note - Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
+
 share_ratio: float - download's share ratio (Integer.MAX_VALUE or ∞ if no download)
 name: string - download's name
 age: numeric - seconds since download was added
@@ -189,9 +190,6 @@ downloaded: numeric - number of verified data bytes downloaded
 uploaded: numeric - number of data bytes uploaded
 save_path: String - download's save location
 save_folder: String - parent folder of save_path
-
-since 1801_B09:
-Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
 max_up : numeric - download's maximum upload limit. -1: disabled, 0: unlimited, >0: speed in bytes-per-second
 max_down: numeric - download's maximum download limit - see max_up for details.
 file_names_selected: String[] - file names in torrent selected for download - for use with 'matches' and 'contains' functions
@@ -223,7 +221,7 @@ The scope of a constraint can be set. By default the constraint is applied to de
 
 Consider a tag, say 'priority_downloads', that has no rate limits - you manually assign downloads as you see fit. Once the download is complete though it would be nice if they automatically removed themselves from it. This can be achieved by setting the tag with a constraint of "!isComplete()" and a scope of 'removal only'
 
-Since 1801_B09 a further scope of 'new downloads' is available. Selecting this will cause the constraint to be evaluated when a new download is added but not at any other time. This is useful for setting up a download's initial tag assignments that can manually be changed later.
+A further scope of 'new downloads' is available. Selecting this will cause the constraint to be evaluated when a new download is added but not at any other time. This is useful for setting up a download's initial tag assignments that can manually be changed later.
 
 ==Tracker Templates==
 
@@ -273,7 +271,7 @@ There are also some UI options under Tools->Options->Interface->Tables
 The Tag Discoveries view allows you to see tags that other people have publicly assigned to the torrents you have.
 Use View->Tag Discoveries to show the view, and click the Scan button to start the tag lookup.
 
-== Auto-Tagging (since 1801) ==
+== Auto-Tagging ==
 
 This allows initial tags to automatically be assigned to downloads when added. The configuration settings for this are under Tools->Options->Files and can also be reached via the right-click menu in the files area of the 'add torrent options' dialog.
 
@@ -358,7 +356,7 @@ Since this example was created an 'execute on assign' option has been introduced
 
 === Change download's row color when it contains certain file types ===
 
-Since 1801_B06 you can use the following constraint expression to change the foreground text colour in the Library views for downloads that contain either .zip or .jar files:
+You can use the following constraint expression to change the foreground text colour in the Library views for downloads that contain either .zip or .jar files:
 
 <pre>matches( file_names_selected, "(\.zip|\.jar)$") && setColors( #00a0a0 )</pre>
 
