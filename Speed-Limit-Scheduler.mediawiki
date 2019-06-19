@@ -44,6 +44,14 @@ You can see which, if any, profiles are currently being applied by checking the 
 
 Note that the rules are periodically checked to select the currently active rule, so there may be a small delay between a rule's specified start/end times and the actual times a rule is observed to be activated/deactivated. 
 
+By default when no rules are applicable all limits are removed. If you want to reinstate the limits that were in place before a rule became active instead then use the
+
+<pre>
+preserve_inactive_limits=yes
+</pre>
+
+option. (Since 2001_B10)
+
 ====Extensions====
 
 These consist of zero or more extensions to be applied when the rule is active. The following are defined
