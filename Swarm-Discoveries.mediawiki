@@ -18,21 +18,21 @@ The BiglyBT Distributed Database, or DHT as it is also known, is used for many f
 
 Swarm Discoveries adds to this by extending the existing subscriptions feature to allow the relationship between torrents to be recorded. Instead of storing the relationship between a torrent and a subscription in the DHT the BiglyBT client stores the relationship between one torrent and another. Statistical analysis is then automatically used by other BiglyBT clients to extract the significant relationships from the millions of torrent hash links to provide you with a list of things that may be of interest.
 
-[[File:Sd_sidebar.png]]
+[[https://wiki.vuze.com/mediawiki/images/6/6f/Sd_sidebar.png]]
 
 'Cloud Discoveries' might be a more accurate word for this, as it is the super-imposition of all the swarms from which this data is aggregated. However, everything is 'Cloud' something these days so 'Swarm' was chosen.
 
 Once you are in the Swarm Discoveries view you can dive into deeper relationships by selecting an entry and right-clicking to obtain the 'Discover Related' menu option. This will open a subview that shows things explicitly related to your selection. When you do this the ranking of the results will be low (i.e. less correlated).
 
-[[File:Sd_recurse.png]]
+[[https://wiki.vuze.com/mediawiki/images/d/d0/Sd_recurse.png]]
 
 A similar menu option is available in the Library views to do the same for content in your Library:
 
-[[File:Sd_library.png]]
+[[https://wiki.vuze.com/mediawiki/images/b/b5/Sd_library.png]]
 
 The sidebar has a context menu that gives you a few options:
 
-[[File:Sd_browseopts.png‎]]
+[[https://wiki.vuze.com/mediawiki/images/9/93/Sd_browseopts.png‎]]
 
 * Lookup Subscriptions - this performs an exhaustive look-up for subscriptions related to content in the Swarm Discoveries view
 * Discover By Hash... - searches for content related to the torrent hash (a Magnet URI can also be used to search)
@@ -46,7 +46,7 @@ The sidebar has a context menu that gives you a few options:
 
 Swarm Search integrates with the existing meta-search (we ''strongly'' encourage your to review [[MetaSearch | Meta Search ]]) function within BiglyBT to automatically bring you results from the various data-sets created by 'Swarm Discoveries'. It is not an exhaustive or deterministic search and in general different results will be returned each time a search is attempted. In particular it takes a while to 'warm up' after BiglyBT is started.
 
-[[File:Sd_search.png]]
+[[https://wiki.vuze.com/mediawiki/images/a/ab/Sd_search.png]]
 
 ==Subscriptions==
 
