@@ -152,7 +152,11 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
 </pre>
 
-isNew() - is the download new (completed and not opened)
+isNew() - is the download new (completed and not opened)?
+
+Since 2.1.0.1_B05
+
+isSuperSeeding() - is the download super-seeding?
 
 Defined variables:
 
