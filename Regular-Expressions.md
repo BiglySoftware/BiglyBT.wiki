@@ -5,3 +5,6 @@ There are a number of places within BiglyBT where 'regular expressions' can be u
 * Bind IPs (for matching against network interface descriptions)
 
 In all cases the regular expression syntax is that used within Java.
+
+
+There are many online resource to help you. There are many tutorials (e.g. [Rex Egg](https://www.rexegg.com/)) and testers (e.g. [freeformatter.com](https://www.freeformatter.com/java-regex-tester.html))
