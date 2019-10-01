@@ -6,7 +6,7 @@ This behaviour can be over-ridden for all columns via `Options->Interface->Table
 
 Date formats use the Java data format conventions, see [docs.oracle.com](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) for reference.
 
-**Since 2100_B10**
+**Since 2101_B10**
 The column-specific date format is capable of supporting multiple formats based on the age of the item. This is done by separating the formats with a `;` and prefix age related formats with `> number unit` - unit can be `d`, `w`, `m` or `y` to select day, week, month or year. An entry with no age prefix will be used as the default, if present, otherwise the table format applies. This is best explained with an example:
 
 `>3m yyyy; >4w MM/yy; dd/MM/yy`
