@@ -11,4 +11,4 @@ The column-specific date format is capable of supporting multiple formats based 
 
 `>3m yyyy; >4w MM/yy; dd/MM/yy`
 
-If the date is older than 3 months then only the year is shown, if older than 4 weeks (and less than 3 months) then month/year otherwise date/month/year.
+If the date is older than 3 months then only the year is shown, if older than 4 weeks (and less than 3 months) then month/year otherwise day/month/year.
