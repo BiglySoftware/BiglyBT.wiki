@@ -17,6 +17,8 @@ If the date is older than 3 months then only the year is shown, if older than 4 
 
 ## View Filters
 
+The various filter boxes in BiglyBT can be switched into and out-of '[regular expression](Regular-Expressions) mode' with the use of CTRL+x
+
 ## <a name=searching-swarm-discoveries>Swarm Discoveries</a>
 
 Swarm Discoveries has a 'discover by search' menu item and a 'search icon' in the header area that both result in a popup dialog to enter a search expression. This expression can consist of one or more components separated by spaces, results must match all of the components (i.e. the combination logic is 'and', not 'or') in any order. Each of these components can be one of the following:
@@ -25,5 +27,5 @@ Swarm Discoveries has a 'discover by search' menu item and a 'search icon' in th
 * A basic string prefixed with a `+` - same as the above
 * A basic string prefixed with a `-` - the string must NOT appear in the result
 * A prefix of `tag:` - the following string is used for a tag search. For example `tag:linux`
-* A regular expression contained in round brackets, for example `(\d{1,3})` which means "1 to 3 consecutive digits"
+* A [regular expression](Regular-Expressions) contained in round brackets, for example `(\d{1,3})` which means "1 to 3 consecutive digits"
 
