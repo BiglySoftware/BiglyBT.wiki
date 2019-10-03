@@ -23,6 +23,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Swarm Merging](Swarm-Merging)<br>
 [Tracker Templates and Lists](Tracker-Templates-and-Lists)<br>
 [Updating BiglyBT](Updating-BiglyBT)<br>
+[User Interface](User-Interface)<br>
 [Version Check Data Retention](Version-Check-Data-Retention)<br>
 [WebTorrent](WebTorrent)<br>
 [Tags](Tags)<br>
