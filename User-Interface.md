@@ -28,4 +28,6 @@ Swarm Discoveries has a 'discover by search' menu item and a 'search icon' in th
 * A basic string prefixed with a `-` - the string must NOT appear in the result
 * A prefix of `tag:` - the following string is used for a tag search. For example `tag:linux`
 * A [regular expression](Regular-Expressions) contained in round brackets, for example `(\d{1,3})` which means "1 to 3 consecutive digits"
+* If the string includes `|` characters then it is compiled into a regular expression to obtain 'or' semantics. For example `big|bunny` matches against 'big' or 'bunny'
 
+Remember not to include extra spaces in the expression unless you want to split it into multiple components!
