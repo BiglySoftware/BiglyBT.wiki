@@ -12,3 +12,12 @@ The column-specific date format is capable of supporting multiple formats based 
 `>3m yyyy; >4w MM/yy; dd/MM/yy`
 
 If the date is older than 3 months then only the year is shown, if older than 4 weeks (and less than 3 months) then month/year otherwise day/month/year.
+
+# Searching
+
+## View Filters
+
+## Swarm Discoveries
+
+Swarm Discoveries has a 'discover by search' menu item and a 'search icon' in the header area that both result in a popup dialog to enter a search expression.
+
