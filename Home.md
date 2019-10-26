@@ -14,6 +14,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [JavaScript](JavaScript)<br>
 [MetaSearch](MetaSearch)<br>
 [Migration](Migration)<br>
+[Networking](Networking)<br>
 [Other OS Support](Other-OS-Support)<br>
 [Performance Tweaks](Performance-Tweaks)<br>
 [Regular Expressions](Regular-Expressions)<br>
