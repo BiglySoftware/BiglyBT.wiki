@@ -260,15 +260,17 @@ Tag-based RSS feeds are useful if you want to share a set of downloads with othe
 
 ==User Interface==
 
-Tags can be displayed in the sidebar in the same way that categories can. Right-click on the 'My Torrents' sidebar entry to show a menu that has options controlling visibility.
+Check the UI options under Tools->Options->Interface->Tags for general settings.
+
+Tags can be displayed in the sidebar in the same way that categories can. Right-click on the 'My Torrents' sidebar entry to show a menu that has options controlling visibility. 
 
 In a similar vein, tag buttons can be enabled in Library views to filter on tag - right-click on the Library view header area for a menu.
+
+By default the visibility of Tags in the sidebar also controls whether or not individual Tags are shown as Library filter buttons (the classic UI ignores this and shows them all). Since 2101_B25 a separate Tag setting 'Is Filter' is available to explicitly indicate which Tags should be considered as acting as filters. For backwards compatibility a general option has also been added to enable this behaviour.
 
 To see all the details of all your Tag use the 'Tags Overview' view - look at the main 'View' menu in the client to show this.
 
 By default the order of the tags in the sidebar, and tag button order in Library views, is alphanumeric. This can be further refined by using 'groups' to group sets of tags into similar sets. Groups are sorted first and then the tags within them. The use of a numeric prefix can be used with groups if desired to force a particular order.
-
-There are also some UI options under Tools->Options->Interface->Tables
 
 == Tag Discoveries ==
 
