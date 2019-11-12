@@ -22,10 +22,10 @@ There are some pages listed on the right and below, for example [Getting Started
 [Speed Limit Scheduler](Speed-Limit-Scheduler)<br>
 [Swarm Discoveries](Swarm-Discoveries)<br>
 [Swarm Merging](Swarm-Merging)<br>
+[Tags](Tags)<br>
 [Tracker Templates and Lists](Tracker-Templates-and-Lists)<br>
+[Translations](Translating-BiglyBT)<br>
 [Updating BiglyBT](Updating-BiglyBT)<br>
 [User Interface](User-Interface)<br>
 [Version Check Data Retention](Version-Check-Data-Retention)<br>
 [WebTorrent](WebTorrent)<br>
-[Tags](Tags)<br>
-[Translations](Translating-BiglyBT)<br>
