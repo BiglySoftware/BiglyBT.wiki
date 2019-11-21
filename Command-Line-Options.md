@@ -36,6 +36,13 @@ Some of the more useful ones are
 * `azureus.instance.port`: integer - port used to communicate between instances
 * `MULTI_INSTANCE`: boolean - allows multiple instances of BiglyBT to run when set to true
 
+
+## Making system properties permanent
+### Windows
+If you want to continue to launch BiglyBT via BiglyBT.exe but supply some properties then you need to create and edit a file in %APPDATA%\BiglyBT called 'java.vmoptions'. Add a line for each property you want to set, for example
+
+`-DMULTI_INSTANCE=true`
+
 # Running Multiple BiglyBT Instances
 
 On Windows copy everything from wherever BiglyBT is installed (e.g. C:\Program Files\BiglyBT) into a separate folder - say "C:\BiglyBT2"
