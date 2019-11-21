@@ -2,7 +2,7 @@
 
 ## Windows
 
-Start a 'command prompt' by searching for and running 'cmd.exe.
+Start a 'command prompt' by searching for and running 'cmd.exe'.
 
 Change directory into wherever you have installed BiglyBT, usually
 
