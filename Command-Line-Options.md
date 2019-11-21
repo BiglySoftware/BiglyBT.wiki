@@ -1,3 +1,31 @@
+# Running BiglyBT from the command line
+
+## Windows
+
+Start a 'command prompt' by searching for and running 'cmd.exe.
+
+Change directory into wherever you have installed BiglyBT, usually
+
+`cd "C:\Program Files\BiglyBT"`
+
+or
+
+`cd "C:\Program Files (x86)\BiglyBT"`
+
+Type in the following to try and run BiglyBT:
+
+`java -cp "BiglyBT.jar;commons-cli.jar;swt.jar" com.biglybt.ui.Main`
+
+If that reports an error regarding finding java then see if you have a Java runtime installed in either `C:\Program Files\Java` or `C:\Program Files (x86)\Java`, for example `C:\Program Files\Java\jre1.8.0_231`
+
+If so then replace 'java' with a full path, in this example
+
+`"C:\Program Files\Java\jre1.8.0_231"\bin\java -cp "BiglyBT.jar;commons-cli.jar;swt.jar" com.biglybt.ui.Main`
+
+If you can't find a Java installation then you can go to http://java.com/ and install Java. Then repeat the above steps to locate the runtime and set the correct path.
+
+Once you have that working you can save the command line into a batch file, say `run.bat`, and use that to start BiglyBT.
+
 # System Properties
 
 System Properties are set by using the `-D<name>=<value>` JVM command line parameters. You can use 'biglybt.<remainder>' in place of 'azureus.<remainder>' in property names.
