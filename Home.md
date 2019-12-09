@@ -8,6 +8,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Command Line Options](Command-Line-Options)<br>
 [Dashboard](Dashboard)<br>
 [Decentralized Chat](Decentralized-Chat)<br>
+[Diagnostics](Diagnostics)<br>
 [Friends](Friends)<br>
 [Getting Started](Getting-Started)<br>
 [I2P](I2P)<br>
