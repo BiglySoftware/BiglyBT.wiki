@@ -11,3 +11,9 @@ If this 'page' loads then check the debug_1.log / debug_2.log as oen of these sh
 # High CPU usage
 
 Refer to [[Performance-Tweaks]] for information on diagosing CPU issues.
+
+# Reporting Problems
+
+Issues can be reported by going to https://github.com/BiglySoftware/BiglyBT/issues - please search for existing information about your problem before raising a new issue.
+
+To help diagnose issues you can attach a 'debug.zip' file to your report, go to the Help menu in BiglyBT and select the menu option to generate debug information.
