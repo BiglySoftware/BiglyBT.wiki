@@ -1,5 +1,3 @@
-The 'Dashboard' view was introduced into BiglyBT in version 1.2
-
 # Overview
 
 The Dashboard allows you to select various existing views within BiglyBT and add them to a single custom view - right-click on the desired view in the Sidebar and select the 'Add To Dashboard' option (if it currently doesn't exist for a view you want then please raise it as an issue and we'll get it added):
@@ -60,3 +58,11 @@ This view combines three elements to allow you to see overall transfer activity 
 ## Anonymous Sharing
 
 This shows an example of how you could set up a simple means of anonymously sharing either things in your BiglyBT library, or files on your computer, with other people using the same view. It is based on an anonymous chat channel (this supports the 'drag-and-drop' view for automatically sending a message containing the download/file details to other users, you can change the way it is displayed via the chat's Advanced menu) and an RSS view that is driven from the same chat channel and shows items added there. You can of course set up your own chat channels to share things with more restricted audiences such as friends and family.
+
+# Sidebar Dashboard View
+
+In version 2.2 the ability to add views to both the main dashboard and also one in the Sidebar was introduced. As space is limited this is a Tab based dashboard. To add a view to it right-click on the view and select 'Add To' and then 'Sidebar'. The size of the area can be controlled by moving the sash. To remove items right-click on the Tab header area and select 'Remove.
+
+A good example is to add the '3D View Most Active' view - install the '3D View' plugin, show the view by going to the View menu and selecting '3D View (Most Active)' and then right-click on this in the Sidebar and select Add To->Sidebar.
+
+There is an occasional bug whereby the Tab header isn't drawn, making it impossible to remove a view. To work around this add another random view to the Sidebar and then remove them both.
