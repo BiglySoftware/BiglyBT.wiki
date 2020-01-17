@@ -56,8 +56,11 @@ Each line should consist of a single 'name=value' pair. Some pre-defined propert
 * facebook - facebook link  (e.g. https://www.facebook.com/BiglyBT)
 * twitter - twitter link (e.g. https://twitter.com/BiglyBT)
 * instagram - instagram link 
+* country - 2 character country code, e.g. US (since 2203_B14)
 
 Values can contain anything, however http(s) urls, BiglyBT chat, subscription and magnet URIs will be treated specially when displayed.
+
+Since 2203_B14 the 'country' property will cuase that country's flag displayed against your nickname in decentralized chat.
 
 Occurrences of '${ip}' in values will be replaced by your public/external IP address.
 
