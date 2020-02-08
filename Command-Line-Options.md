@@ -49,8 +49,8 @@ On Windows copy everything from wherever BiglyBT is installed (e.g. C:\Program F
 
 Then create a .bat file in this folder (say run.bat) with contents
 
-`java -cp "BiglyBT.jar;commons-cli.jar;swt.jar" -Djava.library.path=C:\BiglyBT2 -Duser.dir=C:\BiglyBT2 -Dazureus.config.path=C:\BiglyBT2 -DMULTI_INSTANCE=true com.biglybt.ui.Main`
+`java -cp "BiglyBT.jar;commons-cli.jar;swt.jar" -Djava.library.path="C:\BiglyBT2" -Duser.dir="C:\BiglyBT2" -Dazureus.config.path="C:\BiglyBT2" -DMULTI_INSTANCE=true com.biglybt.ui.Main`
 
 and run this. 
 
-If this doesn't work then open up a command prompt (run cmd.exe from the start menu), use the 'cd' command to switch into the folder where you've set things up (cd C:\BiglyBT2 in this example) and then run the .bat file directly. You should get some diagnostics indicating what went wrong. One thing to watch out for is spaces in the folder name - if you decided to name the folder "C:\BiglyBT 2" then you will need to put quotes around that wherever it appears in the command line.
+If this doesn't work then open up a command prompt (run cmd.exe from the start menu), use the 'cd' command to switch into the folder where you've set things up (cd C:\BiglyBT2 in this example) and then run the .bat file directly. You should get some diagnostics indicating what went wrong. One thing to watch out for is spaces in the folder name - if you decided to name the folder "C:\BiglyBT 2" then you will need to ensure you have quotes around that wherever it appears in the command line.
