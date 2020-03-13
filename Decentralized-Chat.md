@@ -447,6 +447,9 @@ example
 
     magnet:?....&dn=....[[$dn]]
 
+### Emphasis
+- bold - enclose words in ```<b>```...```</b>``` or use ```**```...```**```
+  
 ### Commands
 
 A few commands are supported and consist of a forward-slash followed by
