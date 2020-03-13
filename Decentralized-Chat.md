@@ -451,6 +451,7 @@ example
 
 - bold - enclose words in ```<b>```...```</b>``` or use ```**```...```**```
 - italic - enclose words in ```<i>```...```</i>``` or use ```*```...```*```
+- normal - enclose words in ```<n>```...```</n>``` to prevent emphasis from being applied within words
   
 ### Commands
 
