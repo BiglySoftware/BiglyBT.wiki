@@ -1,4 +1,4 @@
-# BiglyBT stops responding
+# BiglyBT hangs or is slow to respond/react
 
 If the user-interface stops responding it is sometimes possible to grab some diagnostics to help debug the issue. Open a browser and navigate to
 
