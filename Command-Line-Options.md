@@ -43,6 +43,12 @@ If you want to continue to launch BiglyBT via BiglyBT.exe but supply some proper
 
 `-DMULTI_INSTANCE=true`
 
+# Java Options
+
+These can be added to the command line as well to specify such things as maximum JVM memory size. Here's an example that set the maximum memory to 800MB:
+
+`java -Xmx800m -cp "BiglyBT.jar;...`
+
 # Running Multiple BiglyBT Instances
 
 On Windows copy everything from wherever BiglyBT is installed (e.g. C:\Program Files\BiglyBT) into a separate folder - say "C:\BiglyBT2"
