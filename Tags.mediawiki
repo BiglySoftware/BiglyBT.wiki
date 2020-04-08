@@ -150,15 +150,17 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     priority is used to resolve issues when more than one color applies to a row - the highest priority on will be selected.
     If you want a tag you can manually add/remove downloads from then set its constraint to the setColors you desire and then set its scope to 'removal only'
     NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
-</pre>
 
 isNew() - is the download new (completed and not opened)?
 
 isSuperSeeding() - is the download super-seeding?
 
-Since 2203_B9:
-
 isSequential() - has the download been marked as sequential (overall ascending, not  at the file/block level)
+
+Since 2301_B20:
+
+tagPosition( "<tag_name>" ) - position of the download in the named tag, starting from 0 and ordered by the download 'order'. -1 if the download isn't a member of the tag.
+</pre>
 
 Defined variables:
 
