@@ -20,7 +20,7 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 * File Locations
 
-::Manual tags allow the specification of an initial-save location, move-on-complete and copy-on-complete. Note that to assign a tag to a download when adding the download you need to ensure that the 'torrent options dialog' is shown (See Tools->Options->Files: when opening a torrent, show torrent options dialog)
+::Manual tags allow the specification of an initial-save location, move-on-complete, copy-on-complete, move-on-remove and move-on-assign. Note that to assign a tag to a download when adding the download you need to ensure that the 'torrent options dialog' is shown (See Tools->Options->Files: when opening a torrent, show torrent options dialog)
 
 * Share Ratio
 
@@ -53,6 +53,14 @@ Manual tags are managed directly by the user for managing downloads. They can be
 * Notifications
 
 :: These options allow a [[Notifications|Notification]] to be generated when an item is added to/removed from a Tag
+
+* Tag Groups
+
+A Tag can be assigned to a group via right-click menu. Groups themselves support a few features:
+
+** Exclusive - A download can only be a member of one Tag in an exclusive group at a time.
+
+** Since 2301_B24: A group can be assigned a 'move on assign' root folder. When this is done all current and future tags assigned to the group will automatically be allocated a 'move on assign' file location derived from the root location and the Tag's name.
 
 ===Peer Sets===
 
@@ -381,3 +389,7 @@ You can use the following constraint expression to change the foreground text co
 <pre>matches( file_names_selected, "(\.zip|\.jar)$") && setColors( #00a0a0 )</pre>
 
 See the description of setColors for details on how to change background color and prioritize things.
+
+=== Set a download's file location based on Tag name ===
+
+Since 2301_B24 Tag groups support an option to automatically set the 'move-on-assign' location of member Tags based on a root folder and the tag name. For example, if you set the root folder to C:\Downloads\ and the group has a tag named 'Fred' then any downloads assigned to Fred will have their data stored in C:\Downloads\Fred. Creating a Tag named 'Bill' and assigning it to the group will result in Bill's downloads being stored in C:\Downloads\Bill.
