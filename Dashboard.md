@@ -1,3 +1,5 @@
+[Getting Started](Getting-Started)<br>
+
 # Overview
 
 The Dashboard allows you to select various existing views within BiglyBT and add them to a single custom view - right-click on the desired view in the Sidebar and select the 'Add To Dashboard' option (if it currently doesn't exist for a view you want then please raise it as an issue and we'll get it added):
