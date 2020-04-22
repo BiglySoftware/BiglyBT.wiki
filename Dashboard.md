@@ -1,4 +1,4 @@
-[Getting Started](Getting-Started)<br>
+<b>If you are looking for information about using BiglyBT in general, please go to the Help menu and select 'Getting Started'</b>
 
 # Overview
 
