@@ -17,3 +17,7 @@ Do these three things
 1. Reboot your computer
 2. Reboot your router
 3. Unplug your TV from the power, leave it 30 seconds, plug it back in
+
+## My TV no longer shows up in the BiglyBT sidebar but shows on the TV
+
+Check that you haven't 'hidden' the device by right-clicking on the Devices sidebar entry and selecting 'show hidden devices'
