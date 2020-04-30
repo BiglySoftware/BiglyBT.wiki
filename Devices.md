@@ -1,7 +1,12 @@
 # Overview
 
+## UPnP/DLNA
 
+Devices such as TVs interact with BiglyBT via UPnP/DLNA. BiglyBT runs a 'Media Server' that announces itself on the network using 'multicast' messages. TV's announce themselves in a similar fashion. Both listen for multicast messages and discover each other - the TV will show BiglyBT as a 'source' and BiglyBT will show the TV as a 'device' in the sidebar.
 
+Central to this all working is the ability of multicast messages to pass between the two participants. Various things can get in the way of this - your computer's firewall or antivirus software may prevent BiglyBT from sending/receiving the messages, your router may not allow the messages to be routed between the devices.
+
+Generally your computer and the TV will need to be on the same network segment.
 
 # Trouble Shooting
 
