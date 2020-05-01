@@ -21,3 +21,7 @@ Do these three things
 ## My TV no longer shows up in the BiglyBT sidebar but shows on the TV
 
 Check that you haven't 'hidden' the device by right-clicking on the Devices sidebar entry and selecting 'show hidden devices'
+
+## BiglyBT shows on the TV but there is no content
+
+By default you need to explicitly drag-and-drop content from within your BiglyBT library to the TV's device in the sidebar to make it available on the TV. If you want all of your content to appear on the TV by default then you need to right-click on the TV in the sidebar and de-select the 'only show transcoded content on device'
