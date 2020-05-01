@@ -6,7 +6,7 @@ Devices such as TVs interact with BiglyBT via UPnP/DLNA. BiglyBT runs a 'Media S
 
 Central to this all working is the ability of multicast messages to pass between the two participants. Various things can get in the way of this - your computer's firewall or antivirus software may prevent BiglyBT from sending/receiving the messages, your router may not allow the messages to be routed between the devices.
 
-Generally your computer and the TV will need to be on the same network segment.
+Generally your computer and the TV will need to be on the same network segment. If you have a single router allocating addresses to devices then this will usually work - issues are more likely to occur when you have two or more routers, for example, an ADSL router terminating your ISP's connection and a separate wireless router connected to the ADSL router and forming a separate network.
 
 # Trouble Shooting
 
