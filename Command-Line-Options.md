@@ -26,6 +26,19 @@ If you can't find a Java installation then you can go to http://java.com/ and in
 
 Once you have that working you can save the command line into a batch file, say `run.bat`, and use that to start BiglyBT.
 
+## OSX
+You can start BiglyBT from a script using the following:
+
+```
+#! /bin/bash
+
+BIGLYBT=/Applications/BiglyBT/.biglybt
+
+java -XstartOnFirstThread -cp $BIGLYBT/BiglyBT.jar:$BIGLYBT/commons-cli.jar:$BIGLYBT/log4j.jar:$BIGLYBT/swt.jar -Duser.dir=$BIGLYBT com.biglybt.ui.Main
+```
+
+Unfortunately this won't handle a restart correctly, it will restart BiglyBT via BiglyBT.app
+
 # System Properties
 
 System Properties are set by using the `-D<name>=<value>` JVM command line parameters. You can use 'biglybt.<remainder>' in place of 'azureus.<remainder>' in property names.
