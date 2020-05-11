@@ -73,3 +73,11 @@ Then create a .bat file in this folder (say run.bat) with contents
 and run this (obviously you need to replace "C:\BiglyBT2" in that command line with wherever you have selected)
 
 If this doesn't work then open up a command prompt (run cmd.exe from the start menu), use the 'cd' command to switch into the folder where you've set things up (cd C:\BiglyBT2 in this example) and then run the .bat file directly. You should get some diagnostics indicating what went wrong. One thing to watch out for is spaces in the folder name - if you decided to name the folder "C:\BiglyBT 2" then you will need to ensure you have quotes around it wherever it appears in the command line.
+
+# Console UI
+
+By default launching from the command line will enable the SWT graphical user interface. To launch the console user interface append the option
+
+`--ui="console"`
+
+to the end of the command line.
