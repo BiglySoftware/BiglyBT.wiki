@@ -81,3 +81,7 @@ By default launching from the command line will enable the SWT graphical user in
 `--ui="console"`
 
 to the end of the command line.
+
+# Portable BiglyBT
+
+It is possible to install and run BiglyBT from an arbitrary location whilst also permitting a change in drive path - particularly useful for USB based setups. Currently this is only available for Windows. There is documentation elsewhere on the web on how to do this but in particular https://github.com/BiglySoftware/BiglyBT/issues/1649 should be of help.
