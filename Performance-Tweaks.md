@@ -25,7 +25,7 @@ To change the JVM heap memory make sure that your 'mode' is set to advanced (Opt
 
 # CPU Usage
 
-Generally the less active (downloading/seeding) torrents you have running at a given time within BiglyBT, the less the CPU usage. The 'Queue' rules (Options->Queue) have settings to control how many overall active torrents you can have along with various scheduling options.
+Generally the fewer active (downloading/seeding) torrents you have running at a given time within BiglyBT, the less the CPU usage. The 'Queue' rules (Options->Queue) have settings to control how many overall active torrents you can have along with various scheduling options.
 
 ## I2P
 
