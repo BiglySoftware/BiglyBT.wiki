@@ -1,0 +1,1 @@
+Is there a way to set seed ratio limits? I've gone through the Tools and all Options and cannot find a way to do that.
