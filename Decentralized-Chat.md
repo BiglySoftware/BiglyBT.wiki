@@ -55,6 +55,8 @@ section on the right has the nicknames of contributors of messages to
 the chat and the box running along the bottom of the window is where you
 enter your own messages.
 
+The date/time stamp shown for messages is in your local time zone. There is an option to change the format of this in settings, see [User Interface](User-Interfce "wikilink") for formatting details,
+
 ### Links
 
 Chat windows are linked from various places, one being the Community
