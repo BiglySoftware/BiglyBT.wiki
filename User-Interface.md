@@ -1,10 +1,10 @@
-# Date Formats
+# Date and Time Formats
 
-There are various columns within the Library views that show dates, for example 'Date Added' and 'Date Completed'. By default BiglyBT uses a set of predefined formats to show these dates and selects an appropriate one based on the width of the column.
+There are various columns within the Library views that show dates and times, for example 'Date Added' and 'Date Completed'. By default BiglyBT uses a set of predefined formats to show these dates and selects an appropriate one based on the width of the column.
 
 This behaviour can be over-ridden for all columns via `Options->Interface->Tables: Custom Date Format` and for specific columns by right-clicking on the column header and selecting the `Date Format` item.
 
-Date formats use the Java data format conventions, see [docs.oracle.com](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) for reference.
+Date and time formats use the Java data and time format conventions, see [docs.oracle.com](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) for reference.
 
 **Since 2101_B10**
 The column-specific date format is capable of supporting multiple formats based on the age of the item. This is done by separating the formats with a `;` and prefixing age related formats with `> number unit` (unit can be `d`, `w`, `m` or `y` to select day, week, month or year). An entry with no age prefix will be used as the default, if present, otherwise the table format applies. This is best explained with an example:
