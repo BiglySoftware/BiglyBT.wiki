@@ -12,6 +12,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Diagnostics](Diagnostics)<br>
 [Friends](Friends)<br>
 [Getting Started](Getting-Started)<br>
+[Installation](Installation)<br>
 [I2P](I2P)<br>
 [JavaScript](JavaScript)<br>
 [MetaSearch](MetaSearch)<br>
