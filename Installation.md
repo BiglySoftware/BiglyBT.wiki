@@ -7,11 +7,11 @@ See https://www.askvg.com/how-to-disable-smartscreen-filter-in-windows-8/ for so
 
 When SmartScreen complains you will be presented with the following prompt:
 
-<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/SmartScreen1.png">
+<ul><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/SmartScreen1.png"></ul>
 
 If you click the 'More Info' link then an additional 'Run Anyway' button will appear:
 
-<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/SmartScreen2.png">
+<ul><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/SmartScreen2.png"></ul>
 
 Select this to continue installation.
 
