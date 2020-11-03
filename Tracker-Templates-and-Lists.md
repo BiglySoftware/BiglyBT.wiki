@@ -22,5 +22,7 @@ on Windows will result in the list of trackers in the file `C:\temp\tl.txt` bein
 
 * https://github.com/ngosang/trackerslist<br>This page contains references to lists that can be used in BiglyBT such as https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt<br><br>Example Tag to automatically add trackers from this list to all public torrents (1401_B23+) - right-click and save as a '.biglybt' file and then add to BiglyBT: [ngosang_best.biglybt](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/ngosang_best.biglybt)
 
+* https://newtrackon.com/<br>newTrackon is a service to monitor the status and health of existing open and public trackers that anyone can use.<br>Use this link to add trackers with at least 70% uptime: https://newtrackon.com/api/70
+
 * I2P comes with a built-in open tracker list in i2psnark.config (as of 11/01/2019)<br><br>`i2psnark.opentrackers=http://ri5a27ioqd4vkik72fawbcryglkmwyy4726uu5j3eg6zqh2jswfq.b32.i2p/announce,http://s5ikrdyjwbcgxmqetxb3nyheizftms7euacuub2hic7defkh3xhq.b32.i2p/a,http://uajd4nctepxpac4c4bdyrdw7qvja2a5u3x25otfhkptcjgd53ioq.b32.i2p/announce,http://w7tpbzncbcocrqtwwm3nezhnnsw4ozadvi2hmvzdhrqzfxfum7wa.b32.i2p/a`<br><br>Here's a Tag that adds the trackers to a tracker template and then applies it to all downloads that have I2P enabled: [I2POpenTrackers.biglybt](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/I2POpenTrackers.biglybt)
 
