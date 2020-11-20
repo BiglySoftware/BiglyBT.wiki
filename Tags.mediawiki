@@ -211,6 +211,7 @@ max_down: numeric - download's maximum download limit - see max_up for details.
 file_names_selected: String[] - file names in torrent selected for download - for use with 'matches' and 'contains' functions
 file_exts: String[] - file name extensions in torrent - for use with 'matches' and 'contains' functions
 file_exts_selected: String[] - file name extensions in torrent selected for download - for use with 'matches' and 'contains' functions
+torrent_type: numeric - 1=v1; 2=hybrid; 3=v2 - since 2501_B28
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
