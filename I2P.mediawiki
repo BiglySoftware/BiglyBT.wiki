@@ -111,9 +111,9 @@ It is also possible to run the Router Console interface with the built-in BiglyB
 
 To do this you need to manually download the latest Router Console bundle: 
 
-[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_0.9.20.1.zip i2prouterconsole_0.9.20.1.zip]
+[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_0.9.47.1.zip i2prouterconsole_0.9.47.1.zip]
 
-Although this is from an older I2P version it works with more recent releases.
+(If this is from a previous version it is most likely to work with more recent releases.)
 
 Manually UNZIP this into the plugin installation folder (i.e. inside the folder named .../plugins/azneti2phelper).
 
