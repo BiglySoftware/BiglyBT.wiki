@@ -165,10 +165,12 @@ isSuperSeeding() - is the download super-seeding?
 
 isSequential() - has the download been marked as sequential (overall ascending, not  at the file/block level)
 
-Since 2301_B21:
-
 tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag, starting from 0 and ordered by the download 'order'. -1 if the download isn't a member of the tag. The optional sort parameter can be set to 2 to cause downloads to be ordered by the time added to tag.
 </pre>
+
+Since 2501_B33:
+
+isShare() - is the download a share? See MyShares for details
 
 Defined variables:
 
