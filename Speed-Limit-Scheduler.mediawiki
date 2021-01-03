@@ -169,7 +169,7 @@ The schedule can also be used to specify sets of Peers for reporting bandwidth u
 BiglyBT already has the concept of 'LAN peers' built-in, and you can manually specify what is to be considered a 'LAN peer' via Tools->Options->Plugins->LAN Peer Finder. However, if you want to report/limit other Peer sets then you can create a 'Peer Set' for doing so:
 
 <pre>
-peer_set <set_name> <CIDR_specs...>|CC List|Network List|<prior_set_name> [,inverse=[yes|no]] [,up=<limit>] [,down=<limit>] [,peer_up=<limit>] [,peer_down=<limit>] [,cat=<cat names>] [,tag=<tag names>] [,client=<regular expr>|auto] [,intf=<regular expr>|auto] [,asn=<regular expression>]
+peer_set <set_name> <CIDR_specs...>|CC List|Network List|<prior_set_name>|all [,inverse=[yes|no]] [,up=<limit>] [,down=<limit>] [,peer_up=<limit>] [,peer_down=<limit>] [,cat=<cat names>] [,tag=<tag names>] [,client=<regular expr>|auto] [,intf=<regular expr>|auto] [,asn=<regular expression>]
 </pre>
 
 Each set has a name, a peer selection criteria, an optional 'inverse' parameter (if set to 'yes' this inverts the selected peers to select), an optional upload/download limit, an optional per-peer upload/download limit, an 
@@ -179,6 +179,7 @@ optional list of categories/tags and an optional client-id, network-interface or
 * CC List: list of Country codes (2 character country codes)
 * Network List: Networks - Public, I2P or Tor. IPv4, IPv6, LAN and WAN are also supported to segment the Public network further
 * prior_set_name: Includes the peer selection criteria from another Peer set to avoid duplication
+* all: Selects all peers
 
 As an example, consider a set that includes peers from the USA and Canada
 
