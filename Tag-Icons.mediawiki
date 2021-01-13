@@ -4,11 +4,6 @@ Here are some Tag icons that might be of use to you.
 ! style="text-align:left;"| Icon
 ! Description
 |-
-|
+|[[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/test.png|size=20]]
 |10
 |}
-
-[[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_boosting.png]]
-
-<img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/friends_boosting.png" width="20px" height="20px">
-
