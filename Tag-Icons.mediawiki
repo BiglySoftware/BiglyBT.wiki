@@ -1,9 +1,0 @@
-Here are some Tag icons that might be of use to you.
-
-{|
-! style="text-align:left;"| Icon
-! Description
-|-
-|[[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/test.png|size=20]]
-|10
-|}
