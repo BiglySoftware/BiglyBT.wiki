@@ -1,5 +1,17 @@
 Here are some Tag icons that might be of use to you - thanks to ekstasee!
 
+Notes:
+
+* All these icons were sourced from the web and edited using MS Paint and MS Paint 3D, so no special graphic apps such as Adobe Photo Shop/ACDsee are req'd for those ppl with a creative flair. 
+ 
+* The icon names are just suggestions.
+ 
+* The icons were created using a Full High Definition monitor, so be aware that they will not reproduce well at lower resolutions.
+ 
+* When prospecting for icons, keep in mind that smaller or intricate detail in large images will not reproduce satisfactorily when BBT reduces them to icon size.
+ 
+* If colours are not important, select monochrome and/or simple images which are more likely to disply better when resized smaller.
+
 Download all of the icons <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/tagicons.zip">from this link</a>.
 
 # Alphabet
