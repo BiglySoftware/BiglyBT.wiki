@@ -2,7 +2,7 @@ Here are some Tag icons that might be of use to you - thanks to ekstasee!
 
 Notes:
 
-* All these icons were sourced from the web and edited using MS Paint and MS Paint 3D, so no special graphic apps such as Adobe Photo Shop/ACDsee are req'd for those ppl with a creative flair. 
+* All these icons were edited using MS Paint and MS Paint 3D, so no special graphic apps such as Adobe Photo Shop/ACDsee are req'd for those ppl with a creative flair. 
  
 * The icon names are just suggestions.
  
