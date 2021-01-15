@@ -12,6 +12,10 @@ Notes:
  
 * If colours are not important, select monochrome and/or simple images which are more likely to disply better when resized smaller.
 
+Here's an example screenshot of the Tags loaded into the BiglyBT Library view. Note the use of Tag Groups for the different icons types (Content, Genre etc). Each Tag Group creates a Library table column that will show assignments of Tags in that Tag Group to a download.
+
+[[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/TagIconsScreenShot.jpg]]
+
 Download all of the icons <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/tagicons.zip">from this link</a>.
 
 # Content
