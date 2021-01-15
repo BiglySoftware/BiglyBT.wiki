@@ -1,4 +1,4 @@
-Here are some Tag icons that might be of use to you - thanks to ekstasee!
+Here are some Tag icons that might be of use to you - thanks to our most excellent user **ekstasee**!
 
 Notes:
 
