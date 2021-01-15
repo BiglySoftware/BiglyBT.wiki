@@ -1,5 +1,7 @@
 Here are some Tag icons that might be of use to you - thanks to ekstasee!
 
+Download all of the icons <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/tagicons.zip">from this link</a>.
+
 # Alphabet
 
 Icon| Description|
