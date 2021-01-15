@@ -8,7 +8,7 @@ Notes:
  
 * The icons were created using a Full High Definition monitor, so be aware that they will not reproduce well at lower resolutions.
  
-* When prospecting for icons, keep in mind that smaller or intricate detail in large images will not reproduce satisfactorily when BBT reduces them to icon size.
+* When prospecting for icons, keep in mind that smaller or intricate detail in large images will not reproduce satisfactorily when BiglyBT reduces them to icon size.
  
 * If colours are not important, select monochrome and/or simple images which are more likely to disply better when resized smaller.
 
