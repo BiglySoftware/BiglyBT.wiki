@@ -26,6 +26,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Swarm Discoveries](Swarm-Discoveries)<br>
 [Swarm Merging](Swarm-Merging)<br>
 [Tags](Tags)<br>
+[Tag Icons](Tag-Icons)<br>
 [Tracker Templates and Lists](Tracker-Templates-and-Lists)<br>
 [Translations](Translating-BiglyBT)<br>
 [Updating BiglyBT](Updating-BiglyBT)<br>
