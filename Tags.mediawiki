@@ -48,19 +48,25 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 * First Priority Seeding
 
-::Forces any assigned download to be considered as a 'first-priority-seed' for seeding rule purposes.
+:: Forces any assigned download to be considered as a 'first-priority-seed' for seeding rule purposes.
 
 * Notifications
 
 :: These options allow a [[Notifications|Notification]] to be generated when an item is added to/removed from a Tag
 
+* Tag Icons
+
+:: An icon can be assigned to a Tag in the Settings view - See [[Tag-Icons|Tag Icons]] for some examples.
+
 * Tag Groups
 
-A Tag can be assigned to a group via right-click menu. Groups themselves support a few features:
+:: A Tag can be assigned to a group via right-click menu. Groups themselves support a few features:
 
 ** Exclusive - A download can only be a member of one Tag in an exclusive group at a time.
 
-** Since 2301_B24: A group can be assigned a 'move on assign' root folder. When this is done all current and future tags assigned to the group will automatically be allocated a 'move on assign' file location derived from the root location and the Tag's name.
+** A group can be assigned a 'move on assign' root folder. When this is done all current and future tags assigned to the group will automatically be allocated a 'move on assign' file location derived from the root location and the Tag's name.
+
+** Each Tag Group creates two option Library view columns (one for Tag names, one for Tag icons) that will show the tags within the group that a download has assigned.
 
 ===Peer Sets===
 
