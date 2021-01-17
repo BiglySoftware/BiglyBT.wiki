@@ -14,9 +14,22 @@ Notes:
 
 Here's an example screenshot of the Tags loaded into the BiglyBT Library view. Note the use of Tag Groups for the different icons types (Content, Genre etc). Each Tag Group creates a Library table column that will show assignments of Tags in that Tag Group to a download.
 
+Make sure you enable the setting 'Show icons instead of text when available' under Options->Interface->Tags to see the icons in the Library header.
+
 [[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/TagIconsScreenShot.jpg]]
 
 Download all of the icons <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/tagicons.zip">from this link</a>.
+
+Since 5601_B16 Tag icons are included when exported/imported. Here are some .biglybt files for each of the icon groups below that will auto-populate your BiglyBT when imported:
+
+[[Content.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Content.biglybt]], 
+[[Genre.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Genre.biglybt]], 
+[[Origin.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Origin.biglybt]], 
+[[Quality.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Quality.biglybt]], 
+[[Type.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type.biglybt]], 
+[[Alphabet.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Alphabet.biglybt]]
+
+
 
 # Content
 
