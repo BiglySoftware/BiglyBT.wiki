@@ -6,6 +6,10 @@ To access the Tracker Template editor right-click on an existing tracker in the 
 
 You can also go to the 'All Trackers' view (see the View menu) and right-click to select'Edit Tracker Templates'
 
+# Automation
+
+Tags can be used to automate the application of Tracker Templates, when a download is assigned to the Tag the contents of the template can be used to replace, add or remove trackers. See [[Tags#tracker-templates]]
+
 # Tracker List
 
 A Tracker List is a source of (generally) public trackers that are either manually maintained in a file or fetched from a web site (and maintained by a third party). These are supported within Tracker Templates - you can use the 'Add List' button in the template editor to insert one, use the right-click menu or manually insert by prefixing the actual list URI with '`trackerlist:`'
