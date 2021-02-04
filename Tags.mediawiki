@@ -113,7 +113,7 @@ hasTag( "documentary" ) || hasTag( "book" )
 Defined functions:
 
 <pre>
-hasTag( "<tag_name>") - does the download have tag <tag_name> assigned
+hasTag( "<tag_name>") - does the download have tag <tag_name> assigned; since 2601_B27: does the download have peers that are a member of peer-set <tag_name>
 
 hasTagGroup( "<group_name>") - does the download have tag with a group of <group_name> assigned
 
