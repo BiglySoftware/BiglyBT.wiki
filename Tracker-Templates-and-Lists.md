@@ -1,6 +1,10 @@
 # Tracker Template 
 
-A Tracker Template is a named list of trackers created within BiglyBT. Once defined you can manually merge, replace or remove a tracker template's contents from a download. You can also automate this process by using Tags. To access the Tracker Template editor right-click on an existing tracker in the Sources tab of a download and select 'Edit Tracker URL(s)' or right-click on a download and select 'Tracker/Torrent->Edit Tracker URLs' from the menu.
+A Tracker Template is a named list of trackers created within BiglyBT. Once defined you can manually merge, replace or remove a tracker template's contents from a download. You can also automate this process by using Tags. 
+
+To access the Tracker Template editor right-click on an existing tracker in the Sources tab of a download and select 'Edit Tracker URL(s)' or right-click on a download and select 'Tracker/Torrent->Edit Tracker URLs' from the menu.
+
+You can also go to the 'All Trackers' view (see the View menu) and right-click to select'Edit Tracker Templates'
 
 # Tracker List
 
