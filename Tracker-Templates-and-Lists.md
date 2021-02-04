@@ -28,7 +28,10 @@ on Windows will result in the list of trackers in the file `C:\temp\tl.txt` bein
 
 ## Known Lists
 
-* https://github.com/ngosang/trackerslist<br>This page contains references to lists that can be used in BiglyBT such as https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt<br><br>Example Tag to automatically add trackers from this list to all public torrents (1401_B23+) - right-click and save as a '.biglybt' file and then add to BiglyBT: [ngosang_best.biglybt](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/ngosang_best.biglybt)
+* https://github.com/ngosang/trackerslist<br>This page contains references to lists that can be used in BiglyBT such as https://raw.githubusercontent.com/ngosang/trackerslist/master/trackers_best.txt<br><br>Example Tag to <b>automatically add trackers from this list to all public torrents</b> - right-click and save as a '.biglybt' file and then add to BiglyBT: [ngosang_best.biglybt](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/ngosang_best.biglybt)
+
+* https://trackerslist.com/all.txt. 
+Example Tag to add all the trackers from the list to <b>assigned downloads</b> - right-click and save as a '.biglybt' file and then add to BiglyBT: [trackerslist.com-all.biglybt](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/trackerslist.com-all.biglybt)
 
 * https://newtrackon.com/<br>newTrackon is a service to monitor the status and health of existing open and public trackers that anyone can use.<br>Use this link to add trackers with at least 70% uptime: https://newtrackon.com/api/70
 
