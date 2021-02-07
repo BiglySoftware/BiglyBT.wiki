@@ -153,3 +153,7 @@ Icon| Description|
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Alphabet/X.JPG" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Alphabet/X.JPG" width="20" height="14" /></a> | X |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Alphabet/Y.JPG" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Alphabet/Y.JPG" width="20" height="14" /></a> | Y |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Alphabet/Z.JPG" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Alphabet/Z.JPG" width="20" height="14" /></a> | Z |
+
+Here's an example of the use of Tag Icon columns within the Library
+
+[[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/TagIconsLibrary.JPG]]
