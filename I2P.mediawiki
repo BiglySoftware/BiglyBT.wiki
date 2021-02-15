@@ -121,14 +121,12 @@ By default the Router Console will be available at http://127.0.0.1:17657/ - you
 
 ==BiglyBT, I2P, and Android==
 
- 1. BiglyBT for Android has a range of settings and menus. The entrypoint for all the
-  menus is the icon with three vertical dots in the top-right corner.
- 2. Choose the "Settings" item from the menu that appears.
- 3. Open "Mode" from the top of the "Settings" menu and switch to "Advanced" mode which makes the I2P configuration visible. Return to the previous "Settings" menu.
- 4. Choose the "Full Settings" from the bottom of the "Settings" menu
- 5. One more menu deep is the "Connection Settings." Open this menu to enable different
-  kinds of connections.
- 6. Finally, scroll to the bottom of the menu and flip the switch to enable I2P.
+# BiglyBT for Android has a range of settings and menus. The entrypoint for all the menus is the icon with three vertical dots in the top-right corner.
+# Choose the "Settings" item from the menu that appears.
+# Open "Mode" from the top of the "Settings" menu and switch to "Advanced" mode which makes the I2P configuration visible. Return to the previous "Settings" menu.
+# Choose the "Full Settings" from the bottom of the "Settings" menu
+# One more menu deep is the "Connection Settings." Open this menu to enable different kinds of connections.
+# Finally, scroll to the bottom of the menu and flip the switch to enable I2P.
 
 ==BiglyBT Updates==
 
