@@ -119,6 +119,17 @@ Manually UNZIP this into the plugin installation folder (i.e. inside the folder 
 
 By default the Router Console will be available at http://127.0.0.1:17657/ - you can change this by editing the 'clients.config' file that you unzipped.
 
+==BiglyBT, I2P, and Android==
+
+ 1. BiglyBT for Android has a range of settings and menus. The entrypoint for all the
+  menus is the icon with three vertical dots in the top-right corner.
+ 2. Choose the "Settings" item from the menu that appears.
+ 3. Open "Mode" from the top of the "Settings" menu and switch to "Advanced" mode which makes the I2P configuration visible. Return to the previous "Settings" menu.
+ 4. Choose the "Full Settings" from the bottom of the "Settings" menu
+ 5. One more menu deep is the "Connection Settings." Open this menu to enable different
+  kinds of connections.
+ 6. Finally, scroll to the bottom of the menu and flip the switch to enable I2P.
+
 ==BiglyBT Updates==
 
 Even if you configure BiglyBT to only use the I2P network by default (under Tools->Options->Connection: Networks) BiglyBT will automatically enable the public network on all update downloads (this includes BiglyBT core updates and plugin installations/updates). It is possible that in the future I2P based updates will be supported but until that time don't be surprised if you see this. Updates can be disabled if required via 
