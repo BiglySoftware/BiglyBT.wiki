@@ -1,6 +1,14 @@
-BiglyBT's minimum and recommended Java version is 1.8.
+BiglyBT's minimum and recommended Java version is 8 (or 1.8 as it is also known)
 
+While newer versions of Java have exciting bling they also often deprecate features that are used by BiglyBT. Of interest:
 
+* Version 15: The Nashorn JavaScript engine was removed. This prevents the JavaScript automation features of BiglyBT from working. As this feature is pretty much unused (as far as the developers know) it may not be significant. Apparently GraalJS can be used as a replacement but this has not been researched.
+
+* Version 16: Finally enforces module encapsulation, up until this version warnings were logged but the functionality still worked. BiglyBT uses its own 'DNS Service Provider' proxy to prevent the attempted resolution of I2P and Tor addresses via DNS (as this leaks information about the addresses). Back in Java version 8 there was an offical way of doing this. The was removed in a later version at which time a 'hack' was used via reflection to continue supporting the behaviour. Unfortunately this hack involved injecting BiglyBT code into the Java runtime. Version 16 finally causes this to fail as the Java Module system now prevents such cross-module reflection. There is still a work around but it requires changes to the Java command line. Specifically you need to add
+
+`--add-opens java.base/java.net=ALL-UNNAMED`
+
+In the future the BiglyBT launcher will be updated to do this.
 
 ## Vendors
 
