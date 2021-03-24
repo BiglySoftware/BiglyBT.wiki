@@ -15,6 +15,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Installation](Installation)<br>
 [I2P](I2P)<br>
 [JavaScript](JavaScript)<br>
+[Java Versions](Java-Versions)<br>
 [MetaSearch](MetaSearch)<br>
 [Migration](Migration)<br>
 [Networking](Networking)<br>
