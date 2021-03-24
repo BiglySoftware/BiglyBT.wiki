@@ -5,9 +5,13 @@ BiglyBT's minimum and recommended Java version is 1.8.
 ## Vendors
 
 https://www.oracle.com/java/
+
 https://openjdk.java.net/
+
 https://adoptopenjdk.net/index.html
+
 https://www.openlogic.com/openjdk-downloads
+
 https://www.azul.com/downloads/zulu-community/?package=jdk
 
 ## 64 -vs- 32 bit JVMs
