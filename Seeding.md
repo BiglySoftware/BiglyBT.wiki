@@ -14,7 +14,7 @@ The Seeding Rules are configured under Options->Queue and Options->Queue->Seedin
 
 In order to limit the resources consumed by BiglyBT it runs a limited number of active seeds (each active seed is consuming memory, cpu and network resources, even when not uploading). Seeds are ranked according to the various seeding options and sorted by this rank. The highest ranked seeds will be activated in preference to lower ranked ones.
 
-Things considered when ranking a seed are, for example, the number of incomplete peers, the download's the share ratio and how long it has been actively seeding for.
+Things considered when ranking a seed are, for example, the number of incomplete peers, the download's share ratio and how long it has been actively seeding for.
 
 Seeds that are not yet scheduled to become active will be shown as 'Queued'
 
