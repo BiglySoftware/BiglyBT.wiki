@@ -23,6 +23,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Performance Tweaks](Performance-Tweaks)<br>
 [Regular Expressions](Regular-Expressions)<br>
 [Search Templates](Search-Templates)<br>
+[Seeding](Seeding)<br>
 [Speed Limit Scheduler](Speed-Limit-Scheduler)<br>
 [Swarm Discoveries](Swarm-Discoveries)<br>
 [Swarm Merging](Swarm-Merging)<br>
