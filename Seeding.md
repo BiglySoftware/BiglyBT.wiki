@@ -1,0 +1,21 @@
+Seeding is the act of uploading data to other peers from a completed download (of course you can/will upload data while downloading as well but this isn't generally referred to as 'seeding')
+
+In order to upload data to other peers there have to be other incomplete peers in the swarm (pretty obvious when you think about it).
+
+That is, if there are no other incomplete peers then it is impossible to upload.
+
+Likewise if there is one incomplete peer and 1000 seeds all trying to upload data to it you will find it hard to upload any data to it as it has the opportunity to grab data from the other 999 as well as you.
+
+Another thing to note is that as a seeder you can't force your data on another peer, the other peer has to request it. So even if you are connected to an incomplete peer it might well not bother requesting anything from you as it might be getting all it needs from other seeds.
+
+One of the most often heard complaints from users is `'why aren't my seeds uploading?'`. Once you have read and understood the above you also need to understand the 'seeding rules' within BiglyBT.
+
+The Seeding Rules are configured under Options->Queue and Options->Queue->Seeding. 
+
+In order to limit the resources consumed by BiglyBT it runs a limited number of active seeds (each active seed is consuming memory, cpu and network resources, even when not uploading). Seeds are ranked according to the various seeding options and sorted by this rank. The highest ranked seeds will be activated in preference to lower ranked ones.
+
+Things considered when ranking a seed are, for example, the number of incomplete peers, the download's the share ratio and how long it has been actively seeding for.
+
+Seeds that are not yet scheduled to become active will be shown as 'Queued'
+
+You can see the assigned seeding rank by hovering your mouse over the 'Status' column or enabling the 'Seeding Rank' column by right-clicking on the table header and selecting 'column setup'
