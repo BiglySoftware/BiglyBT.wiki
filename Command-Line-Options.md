@@ -7,7 +7,7 @@ Windows systems are highly customizable. As such, the following assumes the most
 Via PowerShell:
 
 ```PowerShell
-Start-Process -FilePath 'javaw.exe' -WorkingDirectory 'C:\Program Files\BiglyBT' -ArgumentList '-cp "BiglyBT.jar;commons-cli.jar;swt.jar" com.biglybt.ui.Main'
+Start-Process -FilePath javaw.exe -WorkingDirectory 'C:\Program Files\BiglyBT' -ArgumentList '-cp "BiglyBT.jar;commons-cli.jar;swt.jar" com.biglybt.ui.Main'
 ```
 
 Via the legacy Command Prompt:
@@ -20,9 +20,13 @@ As for your customizations:
 
 - If you have installed BiglyBT somewhere other than `C:\Program Files\BiglyBT` (e.g., in `D:\My awesome apps\BiglyBT`,) be sure to alter the path above.
 - If you have removed Java from your `Path` environment variable, you must include the full path to `javaw.exe` in the examples above. In other words, instead of `javaw.exe`, write `"C:\Program Files (x86)\Common Files\Oracle\Java\javapath\javaw.exe"`.
-    - **Hint:** In Command Prompt, the sans-path `javaw.exe` must be sans-quotation marks. The fully qualified path, however, needs quotation marks around it. PowerShell, on the other hand, does not have these finicky pitfalls.
+- If you have installed BiglyBT via the `GitHub_BiglyBT_Installer64_WithJava.exe` package, replace `javaw.exe` with `.\jre\bin\javaw.exe`.
+
+Some hints:
+- Command Prompt has weird quotation mark rules. `javaw.exe` and `.\jre\bin\javaw.exe` **must not** be placed between quotation marks, but the double quotation marks in `"C:\Program Files (x86)\Common Files\Oracle\Java\javapath\javaw.exe"` are mandatory. PowerShell does not have these finicky pitfalls. You can put your entire string parameters between quotation marks. PowerShell even accepts curly quotation marks.
 - 3rd-party sources on the Internet may recommend `java.exe` instead of `javaw.exe`. The latter (which we recommend here) doesn't generate a console window. When the app runs smoothly, this window is a redundant (and perhaps scary) frill. When it does not, this window may display diagnostic information that could be helpful.
-- For more information about customizations, see: [#1649, "How to make BiglyBT portable or at least change the installation folder"](https://github.com/BiglySoftware/BiglyBT/issues/1649)
+
+For more information about customizations, see: [#1649, "How to make BiglyBT portable or at least change the installation folder"](https://github.com/BiglySoftware/BiglyBT/issues/1649)
 
 ### macOS
 You can start BiglyBT from a script using the following:
