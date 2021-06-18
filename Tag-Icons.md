@@ -1,3 +1,5 @@
+If you want Tag icons to scale correctly with both the Library tag buttons (along the top of the view when enabled) and Sidebar tag entries then use an icon size ratio compatible with 20x14 (Library icons are scaled to a height of 14 pixels whereas Sidebar icons are scaled to a width of 20 pixels)
+
 Here are some Tag icons that might be of use to you - thanks to our most excellent user **ekstasee**!
 
 Notes:
