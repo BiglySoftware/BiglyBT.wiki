@@ -29,6 +29,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Swarm Merging](Swarm-Merging)<br>
 [Tags](Tags)<br>
 [Tag Icons](Tag-Icons)<br>
+[Torrents and Files](Torrents-and-Files)<br>
 [Tracker Templates and Lists](Tracker-Templates-and-Lists)<br>
 [Translations](Translating-BiglyBT)<br>
 [Updating BiglyBT](Updating-BiglyBT)<br>
