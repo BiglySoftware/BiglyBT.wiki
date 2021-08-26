@@ -109,10 +109,10 @@ If you run an external I2P service (i.e. select the 'external router' option in 
 
 It is also possible to run the Router Console interface with the built-in BiglyBT I2P router, although you should only use this for observing the status of I2P in general. Trying to change configuration values by the interface is unsupported - some changes may possibly work but you're on your own...
 
-To do this you need to manually download the latest Router Console bundle: 
+To do this you need to manually download the Router Console bundle based on your current I2P Helper version: 
 
-[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_0.9.47.1.1.zip i2prouterconsole_0.9.47.1.1.zip]
-[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_1.5.0.1.1.zip i2prouterconsole_1.5.0.1.1.zip]
+* < 1.5:  [https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_0.9.47.1.1.zip i2prouterconsole_0.9.47.1.1.zip]
+* >= 1.5: [https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_1.5.0.1.1.zip i2prouterconsole_1.5.0.1.1.zip]
 
 (If this is from a previous version it is most likely to work with more recent releases.)
 
