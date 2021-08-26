@@ -112,6 +112,7 @@ It is also possible to run the Router Console interface with the built-in BiglyB
 To do this you need to manually download the latest Router Console bundle: 
 
 [https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_0.9.47.1.1.zip i2prouterconsole_0.9.47.1.1.zip]
+[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_1.5.0.1.1.zip i2prouterconsole_1.5.0.1.1.zip]
 
 (If this is from a previous version it is most likely to work with more recent releases.)
 
