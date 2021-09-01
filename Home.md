@@ -21,6 +21,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Networking](Networking)<br>
 [Other OS Support](Other-OS-Support)<br>
 [Performance Tweaks](Performance-Tweaks)<br>
+[Plugins](Plugins)<br>
 [Regular Expressions](Regular-Expressions)<br>
 [Search Templates](Search-Templates)<br>
 [Seeding](Seeding)<br>
