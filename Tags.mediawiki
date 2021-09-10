@@ -113,7 +113,7 @@ hasTag( "documentary" ) || hasTag( "book" )
 Defined functions:
 
 <pre>
-hasTag( "<tag_name>") - does the download have tag <tag_name> assigned; since 2601_B27: does the download have peers that are a member of peer-set <tag_name>
+hasTag( "<tag_name>") - does the download have tag <tag_name> assigned; does the download have peers that are a member of peer-set <tag_name>
 
 hasTagGroup( "<group_name>") - does the download have tag with a group of <group_name> assigned
 
@@ -174,8 +174,6 @@ isSequential() - has the download been marked as sequential (overall ascending, 
 tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag, starting from 0 and ordered by the download 'order'. -1 if the download isn't a member of the tag. The optional sort parameter can be set to 2 to cause downloads to be ordered by the time added to tag.
 </pre>
 
-Since 2501_B33:
-
 isShare() - is the download a share? See MyShares for details
 
 Defined variables:
@@ -184,6 +182,7 @@ Defined variables:
 Note - Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
 
 share_ratio: float - download's share ratio (Integer.MAX_VALUE or ∞ if no download)
+target_ratio: float - download's target share ratio (download specific value if set, default otherwise) - Since 2801_B18
 name: string - download's name
 age: numeric - seconds since download was added
 percent: float - percentage completed
@@ -220,8 +219,8 @@ file_names_selected: String[] - file names in torrent selected for download - fo
 file_exts: String[] - file name extensions in torrent - for use with 'matches' and 'contains' functions
 file_exts_selected: String[] - file name extensions in torrent selected for download - for use with 'matches' and 'contains' functions
 torrent_type: numeric - 1=v1; 2=hybrid; 3=v2
-file_paths: String[] - absolute paths of files in torrent - since 5601_B09
-file_paths_selected: String[] - absolute paths of files in torrent selected for download - since 5601_B09
+file_paths: String[] - absolute paths of files in torrent
+file_paths_selected: String[] - absolute paths of files in torrent selected for download
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
@@ -282,8 +281,6 @@ Once configured you can go to the local webpage, click on the 'tags' link and fi
 Tag-based RSS feeds are useful if you want to share a set of downloads with others. If you make the feeds public, for example, others can add the feed to their client to access the downloads. Alternatively you can use the [[RSS To Chat]] plugin to automatically post details of downloads assigned to a tag to a chat channel of your choice (optionally anonymous) for other users to see.
 
 ==Publishing to Chat==
-
-Available since 2301_B07
 
 For manual Tags there is a right-click option in the Sidebar/Tags Overview that allows you to specify that the Tag's downloads automatically have download links posted to a Chat channel. This gives the ability to share the downloads with other users that open the Chat channel in their client. Download details are gradually posted to the channel and, as the channel has a limit to the number of messages it can hold, the downloads will be cycled through to ensure that all downloads are posted. 
 
