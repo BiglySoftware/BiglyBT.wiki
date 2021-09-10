@@ -325,6 +325,20 @@ Set the Tag's constraint to auto-assign downloads after they have been seeding f
 isGE( seedingfor, <time_in_seconds>)
 </pre>
 
+=== Stop Seeding After Ratio Limit ===
+
+Normally when a download reaches its share ratio limit it will enter a 'Queued' state - inactive but ready to restart seeding should some other criteria requires it to start (e.g. the download has no seeds)
+
+If you want to actually stop seeds that reach their share ratio then (since 2801_B18)
+
+* Create a Tag and set its 'execute on assign' to 'Stop'
+
+* Set the Tag's constraint to auto-assign downloads after they have reached their share ratio with 
+
+::<pre>
+isComplete() && share_ratio >= target_ratio
+</pre>
+
 === Play A Sound When Share Ratio Met ===
 
 Set up a Tag with a constraint that causes downloads to be assigned to it when they meet the required share ratio (e.g. 1.0)
