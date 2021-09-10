@@ -325,7 +325,7 @@ Set the Tag's constraint to auto-assign downloads after they have been seeding f
 isGE( seedingfor, <time_in_seconds>)
 </pre>
 
-=== Stop Seeding After Ratio Limit ===
+=== Stop Seeding After Share Ratio Met ===
 
 Normally when a download reaches its share ratio limit it will enter a 'Queued' state - inactive but ready to restart seeding should some other criteria requires it to start (e.g. the download has no seeds)
 
