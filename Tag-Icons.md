@@ -20,9 +20,11 @@ Make sure you enable the setting 'Show icons instead of text when available' und
 
 [[https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/TagIconsScreenShot.jpg]]
 
-Download all of the icons <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/tagicons.zip">from this link</a>.
+Since the original icons (V1) were provided by **ekstasee** some work has been done by **NaPurHab** to add some transparancy. These are available as version V2 and have been used to update the various resources.
 
-Since 5601_B16 Tag icons are included when exported/imported. Here are some .biglybt files for each of the icon groups below that will auto-populate your BiglyBT when imported:
+Download the icons from <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/tagiconsv2.zip">version V2</a> or <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/tagiconsv1.zip">version V1</a>.
+
+Here are some .biglybt files for each of the icon groups below that will auto-populate your BiglyBT when imported:
 
 [[Content.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Content.biglybt]], 
 [[Genre.biglybt | https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Genre.biglybt]], 
