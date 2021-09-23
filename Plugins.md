@@ -21,5 +21,8 @@ Typically the plugin will accept connections to local host on the (default) port
 To add a tag to a download the remainder of the URL is
 `method=addtag&hash=<download hash>&tag=<tag name>`
 
-To add a category
-`method=addcategory&hash=<download hash>&tag=<tag name>`
+To remove a tag from a download:
+`method=removetag&hash=<download hash>&tag=<tag name>`
+
+To add a category to a download:
+`method=addcategory&hash=<download hash>&category=<tag name>`
