@@ -29,11 +29,11 @@ To remove a tag from a download:
 
 `method=removetag&hash=<download hash>&tag=<tag name>`
 
-#### Add Category
+#### Set Category
 
-To add a category to a download:
+To set a download's category: (Use "" for uncategorized):
 
-`method=addcategory&hash=<download hash>&category=<tag name>`
+`method=setcategory&hash=<download hash>&category=<category name>`
 
 #### Set Networks
 
