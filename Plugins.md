@@ -18,14 +18,25 @@ Typically the plugin will accept connections to local host on the (default) port
 
 `http://127.0.0.1:6906/?apikey=<key>&...`
 
+#### Add Tag
 To add a tag to a download the remainder of the URL is
+
 `method=addtag&hash=<download hash>&tag=<tag name>`
 
+#### Remove Tag
+
 To remove a tag from a download:
+
 `method=removetag&hash=<download hash>&tag=<tag name>`
 
+#### Add Category
+
 To add a category to a download:
+
 `method=addcategory&hash=<download hash>&category=<tag name>`
 
+#### Set Networks
+
 To set a download's networks (valid networks are "Public", "I2P" and "Tor"): (Since 2801_B25)
+
 `method=setnetworks&hash=<download hash>&networks=<comma separated network list>`
