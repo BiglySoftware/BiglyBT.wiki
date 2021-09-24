@@ -26,3 +26,6 @@ To remove a tag from a download:
 
 To add a category to a download:
 `method=addcategory&hash=<download hash>&category=<tag name>`
+
+To set a download's networks (valid networks are "Public", "I2P" and "Tor"): (Since 2801_B25)
+`method=setnetworks&hash=<download hash>&networks=<comma separated network list>`
