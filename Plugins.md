@@ -41,6 +41,12 @@ To set a download's networks (valid networks are "Public", "I2P" and "Tor"): (Si
 
 `method=setnetworks&hash=<download hash>&networks=<comma separated network list>`
 
+#### Raise an Alert
+
+To raise an alert against a download use
+
+`method=alert&caption=<caption>&type=<info|error>&details=<extra information>`
+
 #### Invocation from Tags
 
 Rather than continually extending the 'execute on assign' Tag function with more and more features it made sense to enhance the existing 'script' option to invoke SimpleAPI features directly. Given that this is an internal invocation the 'apikey' is not required. Also as it applies to a specific download the 'hash' is implicit. For example, to invoke the 'setnetworks' method to set the download's networks to 'I2P you would use the following script
