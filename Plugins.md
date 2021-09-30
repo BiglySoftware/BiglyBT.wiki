@@ -43,7 +43,7 @@ To set a download's networks (valid networks are "Public", "I2P" and "Tor"): (Si
 
 #### Raise an Alert
 
-To raise an alert against a download use
+To raise an alert against a download: (details is optional)
 
 `method=alert&caption=<caption>&type=<info|error>&details=<extra information>`
 
