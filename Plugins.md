@@ -41,6 +41,16 @@ To set a download's networks (valid networks are "Public", "I2P" and "Tor"): (Si
 
 `method=setnetworks&hash=<download hash>&networks=<comma separated network list>`
 
+#### Set a Download's Attributes
+
+For simple attributes this method can be used: (Since 2801_B29)
+
+`method=setdownloadattribute&hash=<download hash>&name=<attribute_name>&value=<attribute_value>`
+
+Supported attributes:
+
+* completedon: value=seconds since January 1st 1970
+
 #### Raise an Alert
 
 To raise an alert against a download: (details is optional)
