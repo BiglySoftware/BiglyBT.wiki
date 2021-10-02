@@ -45,11 +45,14 @@ To set a download's networks (valid networks are "Public", "I2P" and "Tor"): (Si
 
 For simple attributes this method can be used: (Since 2801_B29)
 
-`method=setdownloadattribute&hash=<download hash>&name=<attribute_name>&value=<attribute_value>`
+`method=setdownloadattribute&hash=<download hash>&name=<attribute_name>&value=<attribute_value>[&name=<...>&value=<...>]*`
 
 Supported attributes:
 
 * completedon: value=seconds since January 1st 1970
+* displayname: download's display name
+* savepath: download save path - rename the download name/folder only, can't be used to generally move the download location
+* torrentname: name of the torrent
 
 #### Raise an Alert
 
