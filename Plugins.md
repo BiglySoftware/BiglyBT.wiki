@@ -53,6 +53,7 @@ Supported attributes:
 * displayname: download's display name
 * savepath: download save path - rename the download name/folder only, can't be used to generally move the download location
 * torrentname: name of the torrent
+* usercomment: user comment
 
 #### Raise an Alert
 
