@@ -1,20 +1,4 @@
-
-### Release v2.8.0.0
-
-<a href="https://linkify.me/pf335qh"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/pf335qh">BiglyBT for Windows</a>
-
-<a href="https://github.com/BiglySoftware/BiglyBT/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/BiglySoftware/BiglyBT/releases">BiglyBT for Mac</a>
-
-<a href="https://github.com/BiglySoftware/BiglyBT/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/BiglySoftware/BiglyBT/releases">BiglyBT for Linux</a>
-
-
-
-[![Build status](https://ci.appveyor.com/api/projects/status/h3v3ap1kswi1tyyt?svg=true)](https://ci.appveyor.com/project/sdottaka/winmerge/build/artifacts)
-[![CI](https://github.com/WinMerge/winmerge/workflows/CI/badge.svg)](https://github.com/WinMerge/winmerge/actions)
-[![Github Releases All](https://img.shields.io/github/downloads/winmerge/winmerge/total.svg)](https://github.com/WinMerge/winmerge/releases/latest)
-[![Join the chat at https://gitter.im/consensys/truffle](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/consensys/truffle?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Coverage Status](https://coveralls.io/repos/github/trufflesuite/truffle/badge.svg)](https://coveralls.io/github/trufflesuite/truffle)
-
+Welcome to the BiglyBT wiki!
 
 There are some pages listed on the right and below, for example [Getting Started](Getting-Started) - please check them first to see if your subject is covered. If not, or if you need further information, we recommend using a search engine to search for wiki and help sites related to any of the discontinued projects that previously shared the same source, such as Vuze, Azureus, OneSwarm, or BitTyrant.
 
