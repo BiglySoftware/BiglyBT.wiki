@@ -135,6 +135,7 @@ Icon| Description|
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/BBT%20Exclusive.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/BBT%20Exclusive.png" width="20" height="14" /></a> | BBT Exclusive |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Cross-seed%20negative.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Cross-seed%20negative.png" width="20" height="14" /></a> | Cross-seed negative |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Cross-seed%20positive.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Cross-seed%20positive.png" width="20" height="14" /></a> | Cross-seed positive |
+| <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Locked.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Locked.png" width="20" height="14" /></a> | Locked |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Long%20Term%20Seeding.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Long%20Term%20Seeding.png" width="20" height="14" /></a> | Long Term Seeding |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/No-Content.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/No-Content.png" width="20" height="14" /></a> | No-Content |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Ratio%20ok.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Ratio%20ok.png" width="20" height="14" /></a> | Ratio ok |
@@ -142,6 +143,8 @@ Icon| Description|
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Recycling%202.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Recycling%202.png" width="20" height="14" /></a> | Recycling 2 |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Recycling.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Recycling.png" width="20" height="14" /></a> | Recycling |
 | <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Stop%20Seeding.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Stop%20Seeding.png" width="20" height="14" /></a> | Stop Seeding |
+| <a href="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Unassigned.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/images/tagicons/Type/Unassigned.png" width="20" height="14" /></a> | Unassigned |
+
 
 # Alphabet
 
