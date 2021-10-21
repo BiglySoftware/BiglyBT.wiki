@@ -1,7 +1,7 @@
 
 ### Release v2.8.0.0
 
-<a href="https://linkify.me/xHe09Xw"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/xHe09Xw">BiglyBT for Windows</a>
+<a href="https://linkify.me/pf335qh"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/pf335qh">BiglyBT for Windows</a>
 
 <a href="https://github.com/BiglySoftware/BiglyBT/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/BiglySoftware/BiglyBT/releases">BiglyBT for Mac</a>
 
