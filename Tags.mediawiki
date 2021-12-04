@@ -33,7 +33,7 @@ Manual tags are managed directly by the user for managing downloads. They can be
 
 * Execute On Assign
 
-:: Allows the tag to be set to start, stop, queue, pause, resume downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. A 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code> or (since 2801) <code>plugin( "azexec, Notepad.exe %D" )</code> and <code>plugin( "simpleapi, "method=setnetworks&networks=I2P" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
+:: Allows the tag to be set to start, stop, queue, pause, resume downloads when they are assigned to the tag. There are also options to set the 'force start' attribute. A 'script' can also be set to be run on assignment, for example <code>javascript( "print(\"assigned!\")" )</code> or <code>plugin( "azexec, Notepad.exe %D" )</code> and <code>plugin( "simpleapi, "method=setnetworks&networks=I2P" )</code>. See 'JavaScript Constraints' below for more information on evaluation context.
 :: This also supports 'option templates'' These can be used to set download options (e.g. connection limits) when a download is assigned to the Tag.
 :: There is also an option to post a download's magnet URI to a chat channel. This can be used to automate the publishing of downloads to other people, or other BiglyBT instances that, say, have setup an RSS feed from a chat channel and enabled auto-download to mirror downloads.
 :: Assign other tags to a download. This originally came from a user request to support multiple tag assignments for downloads from a Subscription. Rather than modify the Subscription to directly support more than one tag it seemed more flexible to go this route - the Subscription assigns to tag 'A' and then tag 'A' can be configured to trigger assignment to 'B', 'C'... if needed.
@@ -123,11 +123,11 @@ hasNet( "<net_name>" ) - does the download have the network <net_name> enabled
 
 isPrivate() - is a private torrent
 
-isComplete()/isChecking()/isStopped()/isQueued()/isPaused()/isError() - is the download complete/checking/stopped(EXCLUDES paused downloads)/queued (since 2801), paused or in error state
+isComplete()/isChecking()/isStopped()/isQueued()/isPaused()/isError() - is the download complete/checking/stopped(EXCLUDES paused downloads)/queued, paused or in error state
 
 isForceStart() - is the download force start
 
-isUnallocated() - have the files been allocated on disk yet (since 2801)
+isUnallocated() - have the files been allocated on disk yet
 
 canArchive() - can the download be archived
 
@@ -178,13 +178,15 @@ tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag,
 
 isShare() - is the download a share? See MyShares for details
 
+isIpFiltered() - is the download's IP filter active? (since 2901_B11)
+
 Defined variables:
 
 <pre>
 Note - Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
 
 share_ratio: float - download's share ratio (Integer.MAX_VALUE or ∞ if no download)
-target_ratio: float - download's target share ratio (download specific value if set, default otherwise) - Since 2801_B18
+target_ratio: float - download's target share ratio (download specific value if set, default otherwise)
 name: string - download's name
 age: numeric - seconds since download was added
 percent: float - percentage completed
@@ -223,7 +225,7 @@ file_exts_selected: String[] - file name extensions in torrent selected for down
 torrent_type: numeric - 1=v1; 2=hybrid; 3=v2
 file_paths: String[] - absolute paths of files in torrent
 file_paths_selected: String[] - absolute paths of files in torrent selected for download
-tag_names: String[] - download's assigned tags - for use with 'matches' and 'contains' functions (Since 2801_B22)
+tag_names: String[] - download's assigned tags - for use with 'matches' and 'contains' functions
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
@@ -332,7 +334,7 @@ isGE( seedingfor, <time_in_seconds>)
 
 Normally when a download reaches its share ratio limit it will enter a 'Queued' state - inactive but ready to restart seeding should some other criteria requires it to start (e.g. the download has no seeds)
 
-If you want to actually stop seeds that reach their share ratio then (since 2801_B18)
+If you want to actually stop seeds that reach their share ratio then
 
 * Create a Tag and set its 'execute on assign' to 'Stop'
 
@@ -417,4 +419,4 @@ See the description of setColors for details on how to change background color a
 
 === Set a download's file location based on Tag name ===
 
-Since 2301_B24 Tag groups support an option to automatically set the 'move-on-assign' location of member Tags based on a root folder and the tag name. For example, if you set the root folder to C:\Downloads\ and the group has a tag named 'Fred' then any downloads assigned to Fred will have their data stored in C:\Downloads\Fred. Creating a Tag named 'Bill' and assigning it to the group will result in Bill's downloads being stored in C:\Downloads\Bill.
+Tag groups support an option to automatically set the 'move-on-assign' location of member Tags based on a root folder and the tag name. For example, if you set the root folder to C:\Downloads\ and the group has a tag named 'Fred' then any downloads assigned to Fred will have their data stored in C:\Downloads\Fred. Creating a Tag named 'Bill' and assigning it to the group will result in Bill's downloads being stored in C:\Downloads\Bill.
