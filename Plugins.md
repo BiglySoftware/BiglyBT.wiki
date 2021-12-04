@@ -54,6 +54,7 @@ Supported attributes:
 * savepath: download save path - rename the download name/folder only, can't be used to generally move the download location
 * torrentname: name of the torrent
 * usercomment: user comment
+* ipfilterenable: whether or not the download's IP filter is enabled; value=true/false (since 2901_B11)
 
 #### Raise an Alert
 
