@@ -10,4 +10,4 @@ BiglyBT supports this with the [WebTorrent Support](https://plugins.biglybt.com/
 
 # Caveats
 
-1. A dedicated instance of Chromium is used to bridge between web seeds and normal seeds.
+1. Prior to version 1.4.0 a dedicated instance of Chromium is used to bridge between web seeds and normal seeds. From 1.4.0 onwards an alternative implementation is used that doesn't require this - the Chromium bridge is retained as an option.
