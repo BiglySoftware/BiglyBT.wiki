@@ -66,6 +66,6 @@ To raise an alert against a download: (details is optional)
 
 Rather than continually extending the 'execute on assign' Tag function with more and more features it made sense to enhance the existing 'script' option to invoke SimpleAPI features directly. Given that this is an internal invocation the 'apikey' is not required. Also as it applies to a specific download the 'hash' is implicit. For example, to invoke the 'setnetworks' method to set the download's networks to 'I2P you would use the following script
 
-`plugin( simpleapi, "setnetworks&networks=I2P" )`
+`plugin( simpleapi, "method=setnetworks&networks=I2P" )`
 
 Multiple commands can be executed by semi-colon separating them.
