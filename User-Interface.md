@@ -1,3 +1,7 @@
+# Table Columns
+
+Many tables in the interface (for example the Library views) have additional columns that are not visible by default. To add, remove and configure the table's columns right-click on one of the existing column headers and select 'Column Setup' to show the configuration dialog.
+
 # Date and Time Formats
 
 There are various columns within the Library views that show dates and times, for example 'Date Added' and 'Date Completed'. By default BiglyBT uses a set of predefined formats to show these dates and selects an appropriate one based on the width of the column.
