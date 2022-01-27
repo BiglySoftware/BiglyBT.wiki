@@ -30,4 +30,4 @@ Then copy this to your clipboard and add it to BiglyBT by right-clicking on the 
 
 If you have problems with the search timing out then increase the setting under
 
-Tools->Options->Search   (available in the 1801 beta series, see the Help menu to join the beta program)
+Tools->Options->Search
