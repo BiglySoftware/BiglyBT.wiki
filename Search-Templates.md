@@ -6,7 +6,7 @@ Generally site-specific templates are not in scope for discussion on this Wiki.
 
 This is a tool that acts as a bridge between users/apps and various indexing sites, providing a uniform way to query the various formats of data that these sites generate. 
 
-It can provide a direct RSS source for a site or can search multiple sites at the same time. 
+It can provide a direct RSS source for a site or can search multiple sites at the same time. See https://github.com/Jackett/Jackett for installation details.
 
 BiglyBT directly supports the RSS feeds - simply copy the RSS link and paste it in when creating a new subscription.
 
