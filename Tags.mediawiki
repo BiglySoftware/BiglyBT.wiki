@@ -178,7 +178,9 @@ tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag,
 
 isShare() - is the download a share? See MyShares for details
 
-isIpFiltered() - is the download's IP filter active? (since 2901_B11)
+isIpFiltered() - is the download's IP filter active?
+
+countTrackers() - number of trackers defined for the download (0 for decentralised torrents) - since 3001_B03
 
 Defined variables:
 
