@@ -99,7 +99,7 @@ These can be added to the command line as well to specify such things as maximum
 On Windows, copy everything from wherever BiglyBT is installed (e.g. C:\Program Files\BiglyBT) into a separate folder, e.g., `"C:\BiglyBT 2"`. Create a .cmd file in this folder (e.g., `run.cmd`) with the following contents:
 
 ```cmd
-start /D "C:\BiglyBT 2" javaw.exe -cp "BiglyBT.jar;commons-cli.jar;swt.jar" -Djava.library.path="C:\BiglyBT 2" -Duser.dir="C:\BiglyBT 2" -Dazureus.config.path="C:\BiglyBT 2" -DMULTI_INSTANCE=true com.biglybt.ui.Main`
+start /D "C:\BiglyBT 2" javaw.exe -cp "BiglyBT.jar;commons-cli.jar;swt.jar" -Djava.library.path="C:\BiglyBT 2" -Duser.dir="C:\BiglyBT 2" -Dazureus.config.path="C:\BiglyBT 2" -DMULTI_INSTANCE=true com.biglybt.ui.Main
 ```
 
 Run this new batch file every time you wish to start this new instance.
