@@ -250,11 +250,11 @@ See [[JavaScript|JavaScript Tag Constraints]] for more information.
 
 ====Constraint Scope====
 
-The scope of a constraint can be set. By default the constraint is applied to determine whether or not a download should be added to or removed from the tag. The new feature allows you to specify whether only half of this process should be applied - either only to determine if a download is to be added (with manual removal) or vice-versa (manual addition, automatic removal). Of course, if you manually remove a download from a tag while the constraint is still active then it will be re-added to it.
+The scope of a constraint can be set. By default the constraint is applied to determine whether or not a download should be added to or removed from the tag. The scope feature allows you to specify whether only half of this process should be applied - either only to determine if a download is to be added (with manual removal) or vice-versa (manual addition, automatic removal). If you manually remove a download from a tag that has a scope of add-only or add+remove then it will be re-added to it. Note however that you can manually remove a download from a remove-only tag while the constraint is true (as it won't be automatically re-added)
 
 Consider a tag, say 'priority_downloads', that has no rate limits - you manually assign downloads as you see fit. Once the download is complete though it would be nice if they automatically removed themselves from it. This can be achieved by setting the tag with a constraint of "!isComplete()" and a scope of 'removal only'
 
-A further scope of 'new downloads' is available. Selecting this will cause the constraint to be evaluated when a new download is added but not at any other time. This is useful for setting up a download's initial tag assignments that can manually be changed later.
+A further scope of 'new downloads' is also available. Selecting this will cause the constraint to be evaluated when a new download is added but not at any other time. This is useful for setting up a download's initial tag assignments that can manually be changed later.
 
 ==Tracker Templates==
 
