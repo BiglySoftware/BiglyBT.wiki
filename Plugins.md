@@ -69,3 +69,20 @@ Rather than continually extending the 'execute on assign' Tag function with more
 `plugin( simpleapi, "method=setnetworks&networks=I2P" )`
 
 Multiple commands can be executed by semi-colon separating them.
+
+**Since 3101_B01 the plugin also supports some subscription methods**
+
+#### Mark Result Read In Subscription
+
+`method=markresultsread&subscription_id=<subscription id>&subscription_result_id=<result_id>`
+`method=markresultsread&subscription_id=<subscription id>&subscription_result_ids=<comma separated list of result_ids>`
+
+#### Mark Result Read In All Subscriptions
+
+This is identical to the above method but with the name set to 'markresultsreadinall'
+
+#### Invocation from Subscriptions
+
+Subscriptions have an "execute on new result" item allowing a script to be specified via a right-click menu item. In this case the 'subscription_id' and 'subscription_result_id(s)' are supplied automatically. To mark a new result as read you would use the following script
+
+`plugin( simpleapi, "method=markresultsread" )`
