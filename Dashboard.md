@@ -68,3 +68,9 @@ In version 2.2 the ability to add views to both the main dashboard and also one 
 A good example is to add the '3D View Most Active' view - install the '3D View' plugin, show the view by going to the View menu and selecting '3D View (Most Active)' and then right-click on this in the Sidebar and select Add To->Sidebar.
 
 There is an occasional bug whereby the Tab header isn't drawn, making it impossible to remove a view. To work around this add another random view to the Sidebar and then remove them both.
+
+# Right Bar View
+
+In version 3.1 the Right Bar was introduced to allow content to be added to the right of the BiglyBT window. As with the other views items are added to it by right-clicking on them and selecting 'Add To' and then 'Right Bar'
+
+The All Blocks view introduced in the same version is a good candidated for this area!
