@@ -73,4 +73,4 @@ There is an occasional bug whereby the Tab header isn't drawn, making it impossi
 
 In version 3.1 the Right Bar was introduced to allow content to be added to the right of the BiglyBT window. As with the other views items are added to it by right-clicking on them and selecting 'Add To' and then 'Right Bar'
 
-The All Blocks view introduced in the same version is a good candidated for this area!
+The All Blocks view introduced in the same version is a good candidate for this area!
