@@ -86,3 +86,12 @@ This is identical to the above method but with the name set to 'markresultsreadi
 Subscriptions have an "execute on new result" item allowing a script to be specified via a right-click menu item. In this case the 'subscription_id' and 'subscription_result_id(s)' are supplied automatically. To mark a new result as read you would use the following script
 
 `plugin( simpleapi, "method=markresultsread" )`
+
+
+#### Examples ####
+
+One of our users, Droo, has created an HTML page that uses the SimpleAPI to list your downloads and allow you to make various modifications to it:
+
+[droo-simple-api-util.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util.html)
+
+Save the file as a local HTML file and then open it in your browser. Enter your API key and experiment.
