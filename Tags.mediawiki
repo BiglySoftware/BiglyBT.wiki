@@ -180,7 +180,7 @@ isShare() - is the download a share? See MyShares for details
 
 isIpFiltered() - is the download's IP filter active?
 
-countTrackers() - number of trackers defined for the download (0 for decentralised torrents) - since 3001_B03
+countTrackers() - number of trackers defined for the download (0 for decentralised torrents)
 
 Defined variables:
 
@@ -228,6 +228,7 @@ torrent_type: numeric - 1=v1; 2=hybrid; 3=v2
 file_paths: String[] - absolute paths of files in torrent
 file_paths_selected: String[] - absolute paths of files in torrent selected for download
 tag_names: String[] - download's assigned tags - for use with 'matches' and 'contains' functions
+tracker_status: String - overall tracker status (Since 3101_B09)
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
