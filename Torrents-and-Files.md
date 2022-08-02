@@ -16,17 +16,15 @@ You are then presented with a dialog to configure your search options and behavi
 <ul>
 * Link
 <ul>Linking results in files with the download being individually pointed at matching files located at other positions in your file system(s). There are two linking modes available in general. "Internal Linking" is when BiglyBT internally points the file to a new location - the file systems themselves are not aware of this. "Hard Linking" is a file-system supported means of linking one file to another. Generally cross-file-system hard links are not supported, refer to file system documentation for the details and implications of this.</ul>
-</ul>
-
 * Copy
-<ul>dasdsad</ul>
-</ul>
-
+<ul>When a file is matched, rather than pointing the download to the location of the matching file the file is instead copied into the required location. This results in the fixed up download not depending on external files but results in space being wasted due to duplication.</ul>
 * Move
-
+<ul>Like Copy but the file is Moved instead. This results in no space being wasted but of course the file is no longer in the original location so you must ensure this doesn't break something else.</ul>
 * Piece
+<ul>This mode is somewhat different in that it will deal with partially matching files (e.g. the original has only been partially downloaded for some reason). During the matching process any pieces that verify successfully are copied from the originating file into the download's file. This mode will generally leave the beginning+end of files unmatched even if the file being copied from is identical to the download's file, so only use it when other forms of matching fail.</ul>
 * Relocate
-
+<ul>This mode is of use when the entire download is known to have been moved elsewhere and you simply want BiglyBT to update its internal reference. The file names and sizes have to match exactly with the expected ones.</ul>
+</ul>
 
 * Tolerance
 * Skipped files
