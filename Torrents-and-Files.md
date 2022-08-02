@@ -1,5 +1,34 @@
 # Searching for Existing Files
-<a name="abcd"></a>
+
+This feature is useful if you have a download in your Library but one or more of its files are not currently in the correct place. Reasons for this could be that you have manually reorganised files outside of BiglyBT (i.e. not using the "Move Data Files" feature, which is generally the preferred approach) or perhaps you have added a new download and know that you already have some of its files downloaded and want to use them rather than re-download them.
+
+The feature is accessed by right-clicking on one or more downloads in your Library and selecting the Content tab from the smart menu (or Advanced->Files from the legacy torrent menu)
+
+You are then presented with a dialog to configure your search options and behaviour. 
+
+* Default search locations
+
+* Explicit search location
+
+* Mode
+<ul>
+* Link
+<ul>Linking results in files with the download being individually pointed at matching files located at other positions in your file system(s). There are two linking modes available in general. "Internal Linking" is when BiglyBT internally points the file to a new location - the file systems themselves are not aware of this. "Hard Linking" is a file-system supported means of linking one file to another. Generally cross-file-system hard links are not supported, refer to file system documentation for the details and implications of this.</ul>
+</ul>
+
+* Copy
+<ul>dasdsad</ul>
+</ul>
+
+* Move
+
+* Piece
+* Relocate
+
+
+* Tolerance
+* Skipped files
+
 
 # Common Questions
 ## Why are files being created/allocated on disk when they are deselected?
