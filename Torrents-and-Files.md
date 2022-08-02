@@ -2,6 +2,8 @@
 
 This feature is useful if you have a download in your Library but one or more of its files are not currently in the correct place. Reasons for this could be that you have manually reorganised files outside of BiglyBT (i.e. not using the "Move Data Files" feature, which is generally the preferred approach) or perhaps you have added a new download and know that you already have some of its files downloaded and want to use them rather than re-download them.
 
+Most modes of operation require files to be matched based on file size and content (names often clash/differ across downloads). When matching on content it is important to understand the way that bittorrent manages file verification by "pieces" - see elsewhere in this page for details. For a file to be matched based on content it has to contain at least one piece of data, if it is smaller than this then it can only be matched based on size. Matching proceeds by attempting to match files based on content. If one or more files succeed then matching of the files containing less than one piece is done by checking their location relative to the matched file(s) and their size.
+
 The feature is accessed by right-clicking on one or more downloads in your Library and selecting the Content tab from the smart menu (or Advanced->Files from the legacy torrent menu)
 
 You are then presented with a dialog to configure your search options and behaviour. 
