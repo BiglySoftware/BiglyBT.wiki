@@ -9,8 +9,10 @@ The feature is accessed by right-clicking on one or more downloads in your Libra
 You are then presented with a dialog to configure your search options and behaviour. 
 
 * Default search locations
+<ul>If you are using this feature often, or want to add multiple search locations, set up default locations by hitting the 'add' button to the right of the explicit location when entered. Entries can be deleted by right-clicking on them and selecting 'remove'.</ul>
 
 * Explicit search location
+<ul>Enter a single search location here and optionally add it to the default locations via the 'add' button.</ul>
 
 * Mode
 <ul>
@@ -27,8 +29,10 @@ You are then presented with a dialog to configure your search options and behavi
 </ul>
 
 * Tolerance
-* Skipped files
+<ul>Generally this should not be changed, the feature was added to allow matching in the rare case that the target file size is slightly larger or smaller than expected due to metadata being added.</ul>
 
+* Skipped files
+<ul>Normally skipped files (i.e. those marked as not being required to be downloaded) are ignored during the matching process. Enabling this option allows those files to automatically be set to non-skipped if a matching file happens to be found.</ul>
 
 # Common Questions
 ## Why are files being created/allocated on disk when they are deselected?
