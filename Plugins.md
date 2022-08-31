@@ -56,6 +56,31 @@ Supported attributes:
 * usercomment: user comment
 * ipfilterenable: whether or not the download's IP filter is enabled; value=true/false (since 2901_B11)
 
+#### List Downloads ####
+
+Since 3101 you can list downloads with the result being returned as a JSON array:
+
+`method=listdownloads`
+
+#### List a Download's Files ####
+
+Since 3101 you can list a download's files with the result being returned as a JSON array:
+
+`method=listfiles&hash=<download hash>[&calc_root_hashes=<0|1>]`
+
+The optional parameter "calc_root_hashes" can be supplied to force a V2 root file hash to be computed for V1 torrents.
+
+#### Set a Download's File Attributes ####
+
+Since 3101 you can set a download's file attributes:
+
+`method=setdownloadfileattribute&hash=<download hash>&index=<index>&name=<attribute_name>&value=<attribute_value>[&index=<...>&name=<...>&value=<...>]*`
+
+Supported attributes:
+
+* datapath: value=absolute file path for the file's data
+* skipped: whether the file is downloaded or not; value true/false
+
 #### Raise an Alert
 
 To raise an alert against a download: (details is optional)
