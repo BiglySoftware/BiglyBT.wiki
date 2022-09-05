@@ -219,7 +219,7 @@ Similarly you could create Peer Sets to control torrents so that download occurs
 
 ===Upload/Download Priority===
 
-There is been experimental support for prioritising upload (or download) across both tags and peer sets. The syntax for this is
+There is experimental support for prioritising upload (or download) across both tags and peer sets. The syntax for this is
 
 <pre>
 priority_(up|down) <id>=<tag_name|peer_set_name> [,<id>=<tag_name|peer_set_name>]+ [,freq=<secs>] [,max=<limit>] [,min=<limit>] [,probe=<cycles>] [,rest=<cycles>]
