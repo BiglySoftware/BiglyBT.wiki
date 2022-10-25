@@ -10,6 +10,12 @@ While newer versions of Java have exciting bling they also often deprecate featu
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In the future the BiglyBT launcher may be updated to do this.
 
+## Switching Versions
+
+If you want to switch to a version more recent than that shipped with BiglyBT (currently 8) then you will to download and install it. For example, Oracle builds are available here: https://www.oracle.com/java/technologies/downloads/ (see below for alternative vendors)
+
+Simply installing a newer version won't in general cause BiglyBT to use it. If you go to the select the "About" menu item a window is opened that shows the current Java version and install location in the "System" area. You may need to rename or delete the existing Java version to cause BiglyBT to use your installed version (obviously when BiglyBT isn't running!). For example, on Windows BiglyBT will usually install a Java 8 runtime in "C:\Program Files\BiglyBT\jre". BiglyBT will continue to use this runtime unless you rename/delete it.
+
 ## Vendors
 
 https://www.oracle.com/java/
