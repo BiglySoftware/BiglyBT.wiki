@@ -33,3 +33,5 @@ Other vendors still offer 32-bit versions, for example AdoptOpenJDK.
 BiglyBT uses the SWT graphics library from Eclipse. 
 
 The last 32-bit release of SWT was in 2018, version 4.9 (4919). Therefore, if you decide to run a 32-bit version of BiglyBT, you will be limited to a rather out-of-date graphics library that will, over time, have more and more issues. It is also an issue for the BiglyBT developers to continually have to ensure compatability so, sometime not so far far away, BiglyBT support for 32-bit will end.
+
+Eclipse switched to a minimum Java version of 11 with release 4.21 and later. While BiglyBT supports a minimum Java 8 this will require old SWT libraries to be used which, again, over time will lead to more issues and unfixed bugs. As of 2022/10/25 beta Windows users running Java 11 or higher will receive more recent SWT builds.
