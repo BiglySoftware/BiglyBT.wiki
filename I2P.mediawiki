@@ -113,6 +113,7 @@ To do this you need to manually download the Router Console bundle based on your
 
 * < 1.5:  [https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_0.9.47.1.1.zip i2prouterconsole_0.9.47.1.1.zip]
 * >= 1.5: [https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_1.5.0.1.1.zip i2prouterconsole_1.5.0.1.1.zip]
+* >= 2.0: [https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/i2prouterconsole_2.0.0.1.1.zip i2prouterconsole_2.0.0.1.1.zip]
 
 (If this is from a previous version it is most likely to work with more recent releases.)
 
