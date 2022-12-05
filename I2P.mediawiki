@@ -119,7 +119,7 @@ To do this you need to manually download the Router Console bundle based on your
 
 Manually UNZIP this into the plugin installation folder (i.e. inside the folder named .../plugins/azneti2phelper).
 
-By default the Router Console will be available at http://127.0.0.1:7657/ - you can change this by editing the 'clients.config' file that you unzipped.
+By default the Router Console will be available at http://127.0.0.1:17657/ - you can change this by editing the 'clients.config' file that you unzipped.
 
 ==BiglyBT, I2P, and Android==
 
