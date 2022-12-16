@@ -10,6 +10,8 @@ While newer versions of Java have exciting bling they also often deprecate featu
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In the future the BiglyBT launcher may be updated to do this.
 
+* Version 18: The ability to officially add a DNS service provider has been re-introduced. From this version onwards the hack above is no longer required.
+
 ## Switching Versions
 
 If you want to switch to a version more recent than that shipped with BiglyBT (currently 8) then you will need to download and install it yourself. For example, Oracle builds are available here: https://www.oracle.com/java/technologies/downloads/ (see below for alternative vendors)
