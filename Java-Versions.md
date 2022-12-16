@@ -10,7 +10,7 @@ While newer versions of Java have exciting bling they also often deprecate featu
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In the future the BiglyBT launcher may be updated to do this.
 
-* Version 18: The ability to officially add a DNS service provider has been re-introduced. From this version onwards the hack above is no longer required.
+* Version 18: The ability to officially add a DNS service provider has been re-introduced. From this version onwards the hack above is in theory no longer required. However the current implementation does still rely on this as the "correct" solution isn't backwardly compatible.
 
 ## Switching Versions
 
