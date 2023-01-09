@@ -45,7 +45,7 @@ The BitTorrent protocol deals with things called 'pieces' of a fixed size (apart
 
 The files (A,B,C,D in this example) are logically laid out in order and the pieces allocated sequentially. If we have a piece size of 16KB then the first 16KB of file A will be piece 1, the next 16KB piece 2 etc until the end of file A is reached. At this point whatever bytes are needed from file B to complete the piece are used. Say file A was 41KB in size. The first 2 pieces would use the first 32KB of A. This would leave 9KB remaining so piece 3 would be made up from the last 9KB from file A and the first 7KB from file B (assuming B was at least 7KB in size - if it was less then all of B would be used and some of C...)
 
-So you can see that pieces at the end of the file will in general be made up from parts of from multiple files.
+So you can see that pieces at the start and end of a file will in general be made up from parts of multiple files.
 
 In order to download a file the BitTorrent protocol demands that all of the pieces that it contains be downloaded and stored on disk (they must be stored as in order to seed data to other peers entire pieces are needed, it is not possible to seed a partial piece).
 
