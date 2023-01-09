@@ -43,7 +43,7 @@ Let's call these files A, B, C and D.
 
 The BitTorrent protocol deals with things called 'pieces' of a fixed size (apart from the last piece which may be smaller) - this size is selected by the torrent creator but is a power of 2 - for example 16KB, 256KB, 4MB. 
 
-The files (A,B,C,D in this example) are logically laid out in order and the pieces allocated sequentially. If we have a piece size of 16KB then the first 16KB of file A will be piece 1, the next 16KB piece 2 etc until the end of file A is reached. At this point whatever bytes are needed from file B to complete the piece are used. Say file A was 41KB in size. The first 2 pieces would use the first 32KB of A. This would leave 9KB remaining so piece 3 would be made up from the last 9KB from file and the first 7KB from file B (assuming B was at least 7KB in size - if it was less then all of B would be used and some of C...)
+The files (A,B,C,D in this example) are logically laid out in order and the pieces allocated sequentially. If we have a piece size of 16KB then the first 16KB of file A will be piece 1, the next 16KB piece 2 etc until the end of file A is reached. At this point whatever bytes are needed from file B to complete the piece are used. Say file A was 41KB in size. The first 2 pieces would use the first 32KB of A. This would leave 9KB remaining so piece 3 would be made up from the last 9KB from file A and the first 7KB from file B (assuming B was at least 7KB in size - if it was less then all of B would be used and some of C...)
 
 So you can see that pieces at the end of the file will in general be made up from parts of from multiple files.
 
