@@ -37,13 +37,13 @@ To set a download's category: (Use "" for uncategorized):
 
 #### Set Networks
 
-To set a download's networks (valid networks are "Public", "I2P" and "Tor"): (Since 2801_B25)
+To set a download's networks (valid networks are "Public", "I2P" and "Tor"):
 
 `method=setnetworks&hash=<download hash>&networks=<comma separated network list>`
 
 #### Set a Download's Attributes
 
-For simple attributes this method can be used: (Since 2801_B29)
+For simple attributes this method can be used:
 
 `method=setdownloadattribute&hash=<download hash>&name=<attribute_name>&value=<attribute_value>[&name=<...>&value=<...>]*`
 
@@ -54,17 +54,17 @@ Supported attributes:
 * savepath: download save path - rename the download name/folder only, can't be used to generally move the download location
 * torrentname: name of the torrent
 * usercomment: user comment
-* ipfilterenable: whether or not the download's IP filter is enabled; value=true/false (since 2901_B11)
+* ipfilterenable: whether or not the download's IP filter is enabled; value=true/false
 
 #### List Downloads ####
 
-Since 3101 you can list downloads with the result being returned as a JSON array:
+You can list downloads with the result being returned as a JSON array:
 
 `method=listdownloads`
 
 #### List a Download's Files ####
 
-Since 3101 you can list a download's files with the result being returned as a JSON array:
+You can list a download's files with the result being returned as a JSON array:
 
 `method=listfiles&hash=<download hash>[&calc_root_hashes=<0|1>]`
 
@@ -72,7 +72,7 @@ The optional parameter "calc_root_hashes" can be supplied to force a V2 root fil
 
 #### Set a Download's File Attributes ####
 
-Since 3101 you can set a download's file attributes:
+You can set a download's file attributes:
 
 `method=setdownloadfileattribute&hash=<download hash>&index=<index>&name=<attribute_name>&value=<attribute_value>[&index=<...>&name=<...>&value=<...>]*`
 
@@ -95,11 +95,9 @@ Rather than continually extending the 'execute on assign' Tag function with more
 
 or, since 3201_B34, to play a sound when a download is assigned to a Tag:
 
-`plugin( simpleapi, "method=playsound&file=C:\Sounds\Checking.wav" )`
+`plugin( simpleapi, "method=playsound[&file=<absolute path of .wav file>]" )`
 
 Multiple commands can be executed by semi-colon separating them.
-
-**Since 3101_B01 the plugin also supports some subscription methods**
 
 #### Mark Result Read In Subscription
 
