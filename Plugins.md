@@ -93,7 +93,7 @@ Rather than continually extending the 'execute on assign' Tag function with more
 
 `plugin( simpleapi, "method=setnetworks&networks=I2P" )`
 
-or to play a sound when a download is assigned to a Tag:
+or, since 3201_B34, to play a sound when a download is assigned to a Tag:
 
 `plugin( simpleapi, "method=playsound&file=C:\Sounds\Checking.wav" )`
 
