@@ -93,6 +93,8 @@ Rather than continually extending the 'execute on assign' Tag function with more
 
 `plugin( simpleapi, "method=setnetworks&networks=I2P" )`
 
+`plugin( simpleapi, "method=playsound&file=C:\Sounds\Checking.wav" )`
+
 Multiple commands can be executed by semi-colon separating them.
 
 **Since 3101_B01 the plugin also supports some subscription methods**
