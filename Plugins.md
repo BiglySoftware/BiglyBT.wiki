@@ -93,6 +93,8 @@ Rather than continually extending the 'execute on assign' Tag function with more
 
 `plugin( simpleapi, "method=setnetworks&networks=I2P" )`
 
+or to play a sound when a download is assigned to a Tag:
+
 `plugin( simpleapi, "method=playsound&file=C:\Sounds\Checking.wav" )`
 
 Multiple commands can be executed by semi-colon separating them.
