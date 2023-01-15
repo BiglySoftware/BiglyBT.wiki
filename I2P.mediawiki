@@ -29,9 +29,7 @@ Peer Sets support a rate limit of 'Disabled' which when set prevents all transfe
 
 An 'eepsite' is a website that is only available through I2P and has a URL ending in '.i2p'. For example, there is a statistics website at http://stats.i2p/. If you try to browse to this using your normal internet browser it won't work - you need to tell your browser to use the I2P network to find the website, not the public internet.
 
-BiglyBT has a SOCKS proxy that you can configure your browser to use for this purpose. Normally the SOCKS proxy is used internally and selects a random available port to listen on. If you want to use it for browsing then you should select a fixed port so you don't need to keep configuring your browser:
-
-::[[File:I2PHelper Socks.png]]
+BiglyBT has a SOCKS proxy that you can configure your browser to use for this purpose. Normally the SOCKS proxy is used internally and selects a random available port to listen on. If you want to use it for browsing then you should select a fixed port so you don't need to keep configuring your browser.
 
 In this example port 61851 has been selected. Note also that 'Always start SOCKS server' has been enabled - if this is not selected then BiglyBT will only start the server when required for internal use and when it isn't running you won't be able to browse .i2p addresses.
 
@@ -41,13 +39,9 @@ Two configuration actions are required:
 
 * Configure remote DNS:
 
-::[[File:I2pHelper FireFox Socks.png]]
-
 Enter 'about:config' in the address bar, enter 'dns' in the search box to find config entries related to DNS, then change the setting for 'remote-dns' to 'true' by double clicking it.
 
 * Configure the SOCKS Proxy
-
-::[[File:I2pHelper FireFox Net.png]]
 
 Open the Firefox option panel, select 'Network' and then 'Settings'. Then enable 'manual proxy configuration' and enter '127.0.0.1' (i.e. localhost) into the SOCKS host along with whatever port you configured within BiglyBT as the SOCKS proxy (61851 in this case). Ensure that SOCKS V5 is enabled, NOT SOCKS V4.
 
@@ -59,8 +53,6 @@ If you have a subscription or search template that uses an eepsite then you can 
 
 Select 'manual' for the browser selection and then enter/browse to the FireFox application.
 
-::[[File:I2pHelper FireFox Links.png]]
-
 ===Using FireFox for Subscription/Search Results===
 
 You can also configure BiglyBT to use Firefox (as configured above) to display subscription/result pages externally instead of inside BiglyBT. Check the required boxes  at the bottom of the External Browser configuration section. Be sure to read the accompanying text detailing the restrictions when using this feature.
@@ -71,19 +63,27 @@ By default the SOCKS server will refuse connections to non-I2P addresses - if yo
 
 However, if all you want is a browser that allows access to .i2p websites, along with public websites, and you don't care about your identity, you can configure the SOCKS server to allow connections to non-I2P addresses via the 'Allow SOCKS server to delegate...' option shown above.
 
+==HTTP Proxy Support==
+
+BiglyBT 3.2.0.1 added support for using the I2P HTTP(S) proxy for eepsite URLs. Previously only a SOCKS proxy was available for browser configuration but this had various issues that are fixed by switching to using an HTTP proxy.
+
+By default this is disabled so you will need to enable it in the I2P Helper plugin configuration.
+
+Then configure your browser to use the HTTP proxy. By default this will be available at 127.0.0.1:1444.
+
+Support was also added for "outproxies". These are exit-points from the I2P network to the "public" internet. This permits the HTTP proxy to also handle non-.i2p domains. 
+
+By default BiglyBT is configured to use the "stormycloud" outproxy - this is also in the plugin configuration. If you use this feature please consider heading over to https://stormycloud.org/ to support them.
+
 ==Network Mixing==
 
 In order to increase the availability of torrents for download via I2P the plugin supports 'network mixing'. This will take well seeded torrents from the internet and make them available as decentralized torrents over I2P. The number of torrents treated in the way can be configured via the plugin's configuration options.
 
 When adding a new torrent to BiglyBT its availability within I2P can be checked. To do this you need to
 
-* enable the I2P network for the torrent in the torrent options:
+* enable the I2P network for the torrent in the torrent options.
 
-::[[File:TorrentOptionsNetworkI2P.png]]
-
-* check the availability within I2P by hitting the 'availability' button:
-
-::[[File:TorrentOptionsAvail.png]]
+* check the availability within I2P by hitting the 'availability' button.
 
 If the torrent is reasonably well seeded within I2P DHT you can select to only download it over I2P by deselecting the 'public internet' before adding the torrent. Alternatively download via both networks by leaving it selected.
 
@@ -138,13 +138,3 @@ Even if you configure BiglyBT to only use the I2P network by default (under Tool
 * Tools->Options->Plugins->Plugin Update: disable this to disable plugin updates
 
 although this isn't recommended as maintaining an up-to-date BiglyBT is good for your overall privacy and general BiglyBT wellness.
-
-==HTTP Proxy Support==
-
-Bigly 3.2.0.1 added support for using the I2P HTTP(S) proxy for .i2p URLs. Previously a SOCKS proxy was available for browser configuration but this had various issues that are fixed by switching to using an HTTP proxy.
-
-By default this is disabled so you will need to enable it in the I2P Helper plugin configuration.
-
-Support was also added for "outproxies". These are exit-points from the I2P network to the "public" internet. This permits the HTTP proxy to also handle non-.i2p domains. 
-
-By default BiglyBT is configured to use the "stormycloud" outproxy - this is also in the plugin configuration. If you use this feature please consider heading over to https://stormycloud.org/ to support them.
