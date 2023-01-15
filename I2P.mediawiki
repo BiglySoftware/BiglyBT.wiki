@@ -138,3 +138,13 @@ Even if you configure BiglyBT to only use the I2P network by default (under Tool
 * Tools->Options->Plugins->Plugin Update: disable this to disable plugin updates
 
 although this isn't recommended as maintaining an up-to-date BiglyBT is good for your overall privacy and general BiglyBT wellness.
+
+==HTTP Proxy Support==
+
+Bigly 3.2.0.1 added support for using the I2P HTTP(S) proxy for .i2p URLs. Previously a SOCKS proxy was available for browser configuration but this had various issues that are fixed by switching to using an HTTP proxy.
+
+By default this is disabled so you will need to enable it in the I2P Helper plugin configuration.
+
+Support was also added for "outproxies". These are exit-points from the I2P network to the "public" internet. This permits the HTTP proxy to also handle non-.i2p domains. 
+
+By default BiglyBT is configured to use the "stormycloud" outproxy - this is also in the plugin configuration. If you use this feature please consider heading over to https://stormycloud.org/ to support them.
