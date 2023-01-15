@@ -63,7 +63,7 @@ By default the SOCKS server will refuse connections to non-I2P addresses - if yo
 
 However, if all you want is a browser that allows access to .i2p websites, along with public websites, and you don't care about your identity, you can configure the SOCKS server to allow connections to non-I2P addresses via the 'Allow SOCKS server to delegate...' option shown above.
 
-==HTTP Proxy Support==
+===HTTP Proxy Support===
 
 BiglyBT 3.2.0.1 added support for using the I2P HTTP(S) proxy for eepsite URLs. Previously only a SOCKS proxy was available for browser configuration but this had various issues that are fixed by switching to using an HTTP proxy.
 
