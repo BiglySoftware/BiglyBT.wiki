@@ -160,6 +160,16 @@ hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS re
 
 lowercase( string ) - convert a string to lower case
 
+isIpFiltered() - is the download's IP filter active?
+
+isNew() - is the download new (completed and not opened)?
+
+isSequential() - has the download been marked as sequential (overall ascending, not  at the file/block level)
+
+isShare() - is the download a share? See MyShares for details
+
+isSuperSeeding() - is the download super-seeding?
+
 setColors( foreground [,background] [,priority]) - Set downloads assigned to the Tag's row colors in Library views:
     colors are specified as #rrggbb or 0xrrggbb with rr, bb, gg in base 16. e.g. #ffffff = white, #ff0000 - red
     Use -1 for a color if you don't want to set it
@@ -167,20 +177,14 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     If you want a tag you can manually add/remove downloads from then set its constraint to the setColors you desire and then set its scope to 'removal only'
     NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
 
-isNew() - is the download new (completed and not opened)?
-
-isSuperSeeding() - is the download super-seeding?
-
-isSequential() - has the download been marked as sequential (overall ascending, not  at the file/block level)
+setTagSort( numeric [,options]) - set the numeric tag sort value for this Tag. Options are currently limited to "r" meaning reverse sort. Since 3301_B05
 
 tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag, starting from 0 and ordered by the download 'order'. -1 if the download isn't a member of the tag. The optional sort parameter can be set to 2 to cause downloads to be ordered by the time added to tag.
-</pre>
 
-isShare() - is the download a share? See MyShares for details
-
-isIpFiltered() - is the download's IP filter active?
+timeToElapsed( time ) - convert a time value into elapsed seconds since the present. Since 3301_B07
 
 countTrackers() - number of trackers defined for the download (0 for decentralised torrents)
+</pre>
 
 Defined variables:
 
@@ -229,6 +233,8 @@ file_paths: String[] - absolute paths of files in torrent
 file_paths_selected: String[] - absolute paths of files in torrent selected for download
 tag_names: String[] - download's assigned tags - for use with 'matches' and 'contains' functions
 tracker_status: String - overall tracker status
+full_copy_seen: time - time at which a full copy was last seen (i.e. a seed was connected to). <0: never; current time: last know status was good; prior time: the time at which the download transitioned from having a connected seeds to not having a connected seed. Note that this is generally NOT useful for completed downloads as connections to seeds will normally not occur. Since 3301_B06
+
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
