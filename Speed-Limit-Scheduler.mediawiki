@@ -50,7 +50,15 @@ By default when no rules are applicable all limits are removed. If you want to r
 preserve_inactive_limits=yes
 </pre>
 
-option. (Since 2001_B10)
+option.
+
+If you want the schedule to ignore force-start downloads when pausing things you can set
+
+<pre>
+pause_force_downloads=no
+</pre>
+
+Note that this can cause limits to be exceeded as the force-start downloads will continue running even though the schedule wants them to be stopped. Since 3301_B08.
 
 ====Extensions====
 
@@ -173,7 +181,7 @@ peer_set <set_name> <CIDR_specs...>|CC List|Network List|<prior_set_name>|all [,
 </pre>
 
 Each set has a name, a peer selection criteria, an optional 'inverse' parameter (if set to 'yes' this inverts the selected peers to based on CIDR, CC or Network only, not any other constraints), an optional upload/download limit, an optional per-peer upload/download limit, an 
-optional list of categories/tags and an optional client-id, network-interface or ASN pattern to further restrict the application of the peer set - the value of 'auto' can be used to automatically generate peer sets based on the peers encountered for client and network interface options. Only one pattern can be supplied per set. An expression can be prefixed with a '!' to negate its matches (since 2601_B12)
+optional list of categories/tags and an optional client-id, network-interface or ASN pattern to further restrict the application of the peer set - the value of 'auto' can be used to automatically generate peer sets based on the peers encountered for client and network interface options. Only one pattern can be supplied per set. An expression can be prefixed with a '!' to negate its matches.
 
 * CIDR_specs: list of IP ranges using CIDR notation (e.g. 211.34.128.0/19)
 * CC List: list of Country codes (2 character country codes)
