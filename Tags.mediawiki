@@ -178,6 +178,7 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
 
 setTagSort( numeric [,options]) - set the numeric tag sort value for this Tag. Options are currently limited to "r" meaning reverse sort. Since 3301_B05
+    The Tag Sort can be applied to download library positions, either manually or periodically - see the Tag settings panel.
 
 tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag, starting from 0 and ordered by the download 'order'. -1 if the download isn't a member of the tag. The optional sort parameter can be set to 2 to cause downloads to be ordered by the time added to tag.
 
