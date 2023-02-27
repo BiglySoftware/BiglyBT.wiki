@@ -248,8 +248,10 @@ and use this tag for upload priority.
 Since 3301_B09 you can set the minimum space requirement for a file store root. When this limit is hit any downloads writing to that root will be automatically paused.
 
 <pre>
-storage <root> min_space=<space>
+storage (<root>|*) min_space=<space>
 </pre>
+
+A "*" can be supplied in place of a storage root to apply the same limit to all storage roots.
 
 For example, to pause downloads writing to C:\ when there is less that 1GB remaining use
 
