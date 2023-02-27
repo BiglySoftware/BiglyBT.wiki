@@ -243,6 +243,20 @@ hasTag( "A" ) && isComplete()
 
 and use this tag for upload priority.
 
+===Storage===
+
+Since 3301_B09 you can set the minimum space requirement for a file store root. When this limit is hit any downloads writing to that root will be automatically paused.
+
+<pre>
+storage <root> min_space=<space>
+</pre>
+
+For example, to pause downloads writing to C:\ when there is less that 1GB remaining use
+
+<pre>
+storage C:\ min_space=1GB
+</pre>
+
 ==Examples==
 ===Varying Rates===
 I would like BiglyBT to download at 400kB/s and upload at 40kB/s from 08:00 to 20:00 then Stop from 20:00 to 24:00 then full speed from 00:00 to 08:00.
