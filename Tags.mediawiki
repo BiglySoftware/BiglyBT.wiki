@@ -184,6 +184,9 @@ tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag,
 
 timeToElapsed( time ) - convert a time value into elapsed seconds since the present. Since 3301_B07
 
+toMB( numeric ) - convert a number to MB (1024*1024). Since 3301_B12
+toGB( numeric ) - convert a number to GB (1024*1024*1024). Since 3301_B12
+
 countTrackers() - number of trackers defined for the download (0 for decentralised torrents)
 </pre>
 
@@ -222,6 +225,7 @@ up_idle: numeric - seconds since data last uploaded (Long.MAX_VALUE if never upl
 down_idle: numeric - seconds since data last downloaded (Long.MAX_VALUE if never downloaded)
 downloaded: numeric - number of verified data bytes downloaded
 uploaded: numeric - number of data bytes uploaded
+remaining: numeric - number of bytes remaining to be downloaded (since 3301_B12)
 save_path: String - download's save location
 save_folder: String - parent folder of save_path
 max_up : numeric - download's maximum upload limit. -1: disabled, 0: unlimited, >0: speed in bytes-per-second
