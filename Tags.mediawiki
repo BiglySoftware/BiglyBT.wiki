@@ -184,10 +184,20 @@ tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag,
 
 timeToElapsed( time ) - convert a time value into elapsed seconds since the present. Since 3301_B07
 
-toMB( numeric ) - convert a number to MB (1024*1024). Since 3301_B12
-toGB( numeric ) - convert a number to GB (1024*1024*1024). Since 3301_B12
+toMB( numeric )  - convert a number to MB (1000*1000). Since 3301_B12
+toMiB( numeric ) - convert a number to MiB (1024*1024). Since 3301_B12
+toGB( numeric )  - convert a number to GB (1000*1000*1000). Since 3301_B12
+toGiB( numeric ) - convert a number to GiB (1024*1024*1024). Since 3301_B12
 
 countTrackers() - number of trackers defined for the download (0 for decentralised torrents)
+
+plus( numeric, numeric ) - add two numbers. Since 3301_B12
+minus( numeric, numeric ) - subtract two numbers. Since 3301_B12
+mult( numeric, numeric ) - multiply two numbers. Since 3301_B12
+div( numeric, numeric ) - divide two numbers. Since 3301_B12
+
+The above can more naturally be denoted via +, -, * and /
+
 </pre>
 
 Defined variables:
