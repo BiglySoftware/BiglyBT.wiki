@@ -251,7 +251,8 @@ file_paths_selected: String[] - absolute paths of files in torrent selected for 
 tag_names: String[] - download's assigned tags - for use with 'matches' and 'contains' functions
 tracker_status: String - overall tracker status
 full_copy_seen: time - time at which a full copy was last seen (i.e. a seed was connected to). <0: never; current time: last know status was good; prior time: the time at which the download transitioned from having a connected seeds to not having a connected seed. Note that this is generally NOT useful for completed downloads as connections to seeds will normally not occur. Since 3301_B06
-
+down_speed: numeric - download speed in bytes-per-second, average over last minute. Since 3301_B27
+up_speed: numeric - uploadspeed in bytes-per-second, average over last minute. Since 3301_B27
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
