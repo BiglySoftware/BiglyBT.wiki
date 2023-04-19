@@ -125,7 +125,7 @@ getTagWeight( [options] | ["<tag_name_list>" options] ) - get the download's Tag
 
 isPrivate() - is a private torrent
 
-isComplete()/isChecking()/isMoving()/isStopped()/isQueued()/isPaused()/isError() - is the download complete/checking/stopped(EXCLUDES paused downloads)/queued, paused or in error state; isMoving() since 3201_B34
+isComplete()/isChecking()/isMoving()/isStopped()/isQueued()/isPaused()/isSeeding()/isDownloading()/isRunning()/isError() - is the download complete/checking/stopped(EXCLUDES paused downloads)/queued, paused, seeding, downloading, running (not stopped, error or queued) or in error state; isSeeding/isDownloading/isRunning since 3301
 
 isForceStart() - is the download force start
 
@@ -200,6 +200,7 @@ div( numeric, numeric ) - divide two numbers. Since 3301_B12
 
 The above can more naturally be denoted via +, -, * and /
 
+ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-else. Since 3301
 </pre>
 
 Defined variables:
