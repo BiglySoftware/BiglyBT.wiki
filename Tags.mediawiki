@@ -197,7 +197,7 @@ plus( numeric, numeric ) - add two numbers. Since 3301_B12
 minus( numeric, numeric ) - subtract two numbers. Since 3301_B12
 mult( numeric, numeric ) - multiply two numbers. Since 3301_B12
 div( numeric, numeric ) - divide two numbers. Since 3301_B12
-rem( numeric, numeric ) - divide two numbers. Since 3301_B33
+rem( numeric, numeric ) - remainder of dividing two numbers. Since 3301_B33
 
     The above can more naturally be denoted via +, -, *, / and %
 
