@@ -177,7 +177,8 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     Use -1 for a color if you don't want to set it
     priority is used to resolve issues when more than one color applies to a row - the highest priority on will be selected.
     If you want a tag you can manually add/remove downloads from then set its constraint to the setColors you desire and then set its scope to 'removal only'
-    NOTE. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
+    NOTE 1. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
+    NOTE 2. This sets the color for the Tag, NOT the downloads. Don't try and be smart and use multiple setColors in an expression, IT WON'T WORK.
 
 setTagSort( numeric [,options]) - set the numeric tag sort value for this Tag. Options are currently limited to "reverse" meaning reverse sort and "random" (in which case a shortened form setTagSort( "random" ) can be used as the numeric value is irrelevant). Since 3301_B05
     The Tag Sort can be applied to download library positions, either manually or periodically - see the Tag settings panel.
