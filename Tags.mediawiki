@@ -202,8 +202,8 @@ rem( numeric, numeric ) - remainder of dividing two numbers. Since 3301_B33
 
     The above can more naturally be denoted via +, -, *, / and %
 
-min( numeric, numeric ) - divide two numbers. Since 3301_B33
-max( numeric, numeric ) - divide two numbers. Since 3301_B33
+min( numeric, numeric ) - minimum of two numbers. Since 3301_B33
+max( numeric, numeric ) - maximum of two numbers. Since 3301_B33
 
 ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-else. Since 3301_B32
 
