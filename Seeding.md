@@ -26,7 +26,7 @@ If you are connected to lots of incomplete peers and yet you are uploading slowl
 
 It is also worth trying to ensure that you are not "firewalled", or have "NAT issues". This is when your network setup is not allowing remote peers to connect to you. This can affect seeding as it potentially reduces the peers that you are connected to, particularly when a new peer joins the swarm and is actively seeking out peers to download from. If they can't connect to you then you risk the chance of missing the initial opportunity to upload to the peer. By the time you find the peer (e.g. from a regular, periodic tracker announce) then that peer may have completed downloading or already be connected to fast peers. There is a tester to check your incoming connection status under Help->NAT/Firewall test.
 
-## Diagnosing Slow Uploading
+### Diagnosing Slow Uploading
 
 There are various things to look at to determine the health of your client. In the Peers View there are some columns of interest. The "Choking" column shows whether the peer has been allocated an upload slot. If you are choking a peer then it can't be uploaded to as it can't make requests for data. Another column is "In Requests". For an unchoked peer this shows the number of requests that the peer has made to you for data. Each request corresponds to 16KB of data by default. Slow peers will have a small number of requests queued, fast ones a lot more.
 
