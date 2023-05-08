@@ -24,6 +24,14 @@ You can see the assigned seeding rank by hovering your mouse over the 'Status' c
 
 If you are connected to lots of incomplete peers and yet you are uploading slowly you might want to increase the number of "upload slots" per torrent, either globally (under Options->Transfer) or on a per-torrent basis via the torrent's options. The BitTorrent protocol limits the number of peers that can be uploaded to at any given time in order to avoid uploading to lots of peers but individually at a slow speed. This is because for overall swarm speed it is important to transfer pieces (chunks of the files) quickly to other peers as they can't start redistributing the data until the entire piece has been received.
 
+It is also worth trying to ensure that you are not "firewalled", or have "NAT issues". This is when your network setup is not allowing remote peers to connect to you. This can affect seeding as it potentially reduces the peers that you are connected to, particularly when a new peer joins the swarm and is actively seeking out peers to download from. If they can't connect to you then you risk the chance of missing the initial opportunity to upload to the peer. By the time you find the peer (e.g. from a regular, periodic tracker announce) then that peer may have completed downloading or already be connected to fast peers. There is a tester to check your incoming connection status under Help->NAT/Firewall test.
+
+## Diagnosing Slow Uploading
+
+There are various things to look at to determine the health of your client. In the Peers View there are some columns of interest. The "Choking" column shows whether the peer has been allocated an upload slot. If you are choking a peer then it can't be uploaded to as it can't make requests for data. Another column is "In Requests". For an unchoked peer this shows the number of requests that the peer has made to you for data. Each request corresponds to 16KB of data by default. Slow peers will have a small number of requests queued, fast ones a lot more.
+
+In the Statistics view there is a "Transfers" tab. On the right there is a graph of the amount of upload data queued. If there is a lot of data queued but your client isn't uploaded very fast then this might indicate a general network problem, for example a saturated router.
+
 ### Light Seeds
 
 These were introduced in BiglyBT 2.7 and are designed to help with the specific case of private trackers that track the amount of time that a torrent is actively seeding regardless of whether actually uploading or not. In many cases such trackers have an abundance of seeds and very few incomplete peers. Under pre-2.7 circumstances this would leave your seeds in a 'queued' state reporting '0 peers' as the reason. Light Seeding addresses this by placing such seeds into an active state while using the absolute minimum of resources.
