@@ -28,6 +28,10 @@ It is also worth trying to ensure that you are not "firewalled", or have "NAT is
 
 Also check your number of active seeds (in a Seeding state as opposed to Queued). If you generally have torrents with very few peers then by default they will end up Queued to save resources. They will show "0 peers" in their seeding status. Queued torrents will become active when peers are noticed, e.g. when a tracker "scrape" occurs. This check can be fairly infrequent so it may take some time to notice a peer. You can disable the "queue when 0 peers" by configuring Queue->Seeding->Ignore Rules and Queue->Seeding->First Priority as needed. You may also want to configure the maximum active torrents under the Queue rules to control how many torrents are permitted to enter an active Seeding state.
 
+### Why are my seeds in a Queued state?
+
+See above.
+
 ### Diagnosing Slow Uploading
 
 There are various things to look at to determine the health of your client. In the Peers View there are some columns of interest. The "Choking" column shows whether the peer has been allocated an upload slot. If you are choking a peer then it can't be uploaded to as it can't make requests for data. Another column is "In Requests". For an unchoked peer this shows the number of requests that the peer has made to you for data. Each request corresponds to 16KB of data by default. Slow peers will have a small number of requests queued, fast ones a lot more.
