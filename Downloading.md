@@ -1,4 +1,4 @@
-## Why are my download slow?
+## Why is my download slow?
 
 This is a common question and there is no simple answer as many things can influence your upload and download rates. 
 
