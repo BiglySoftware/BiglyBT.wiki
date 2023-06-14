@@ -18,7 +18,7 @@ Even when there are seeds available, if there are a large number of peers (also 
 
 Often when a popular download becomes available for the first time this will be the case.
 
-## Upload slot allocation
+### Upload slot allocation
 
 Even when you are connected to a seed it won't necessarily upload to you. This is because bittorrent uses the concept of "upload slots". A given seed will only upload to a relatively small number of peers at a time to avoid spreading its upload bandwith too thinly - it uses a limited number of upload slots to achieve this. Periodically it will re-allocate the slots to different peers. When you have been allocated a slot you have been "unchoked" by the peer. When you don't have a slot your are "choked". There is a column in the "peers" subtab that shows your "choked" status (note this is different from the "choking" column - the choking column shows whether you have allocate a slot to the peer or not). Once you are unchoked you can make requests for data to the peer.
 
