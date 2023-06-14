@@ -20,13 +20,13 @@ Often when a popular download becomes available for the first time this will be 
 
 ### Upload slot allocation
 
-Even when you are connected to a seed it won't necessarily upload to you. This is because bittorrent uses the concept of "upload slots". A given seed will only upload to a relatively small number of peers at a time to avoid spreading its upload bandwith too thinly - it uses a limited number of upload slots to achieve this. Periodically it will re-allocate the slots to different peers. When you have been allocated a slot you have been "unchoked" by the peer. When you don't have a slot your are "choked". There is a column in the "peers" sub-tab that shows your "choked" status (note this is different from the "choking" column - the choking column shows whether you have allocate a slot to the peer or not). Once you are unchoked you can make requests for data to the peer.
+Even when you are connected to a seed it won't necessarily upload to you. This is because bittorrent uses the concept of "upload slots". A given seed will only upload to a relatively small number of peers at a time to avoid spreading its upload bandwith too thinly - it uses a limited number of upload slots to achieve this. Periodically it will re-allocate the slots to different peers. When you have been allocated a slot you have been "unchoked" by the peer. When you don't have a slot you are "choked". There is a column in the "peers" sub-tab that shows your "choked" status (note this is different from the "choking" column. The choking column shows other side of things - whether or not you have allocated a slot to the peer in order to upload to it). Once you are unchoked you can make requests for data to the peer - see the "out reqs" column.
 
 If the download's swarm has a lot of other peers then don't expect a seed to upload to you at a high speed, it may well be uploading to other peers and have limited bandswidth available for you. Also you don't know what other downloads a seed is participating in, it may be uploading to many other swarms.
 
 ### Saving to a slow device
 
-Users often save their download data to an external drive. If this is a USB device then this can be quite slow and impact the overall download speed. Also, due to buffering, you can end up with an unstable download rate that fluctuates between high and low values.
+Users often save their download data to an external drive. If this is a USB device then this can be quite slow and impact the overall download speed. Also, due to buffering, you can end up with an unstable download rate that fluctuates between high and low values. One fix for this is to download to a local drive and then move the download to the external one when complete - see Options->Files->Completion Moving for an option to do this.
 
 ### You have a speed limit set
 
@@ -34,7 +34,7 @@ It is possible that you have set a download speed limit - check the current ones
 
 ### Fake/poisoned swarm
 
-Sometimes there can be fake peers in a swarm that are there to attempt to interfere with downloading/seeding. This can be evident if you have lots of peer connections but none of them are unchoking you or the ones that are unchoking you are not answering your requests for data. 
+Sometimes there can be fake peers in a swarm that are there to attempt to interfere with downloading/seeding. This can be evident if you have lots of peer connections but none of them are unchoking you or the ones that are unchoking you are not answering your requests for data. You can try to "kick-and-ban" peers that appear to be fake - right-click on them in the "peer" sub-tab for options.
 
 ### Saturated upload
 
