@@ -10,6 +10,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Decentralized Chat](Decentralized-Chat)<br>
 [Devices](Devices)<br>
 [Diagnostics](Diagnostics)<br>
+[Downloading](Downloading)<br>
 [Friends](Friends)<br>
 [Getting Started](Getting-Started)<br>
 [Installation](Installation)<br>
