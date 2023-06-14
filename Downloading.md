@@ -10,17 +10,17 @@ If the swarm has zero or a low number of seeds then there are few potential sour
 
 You can see the actual seeds you are connected to by checking the "peers" sub-tab.
 
-If the peers sub-tab shows attempted to connections (indicated by a state of "connecting") that disappear after a while then this generally means that the peers are no longer available - this is quite common.
+If the "peers" sub-tab shows attempted to connections (indicated by a state of "connecting") that disappear after a while then this generally means that the peers are no longer available - this is quite common.
 
 ### Poor seed-to-peer ratio
 
-Even when there are seeds available, if there are a large number of peers (also known as "leechers") attempting to download then your download may be slow. This is because the seeds' upload bandwidth is spread across all the downloading peers. If there are 10 seeds and 100 peers then each seed's upload is shared across 10 peers.
+Even when there are seeds available if there are a large number of peers (also known as "leechers") attempting to also download then your download may be slow. This is because the seeds' upload bandwidth is spread across all the downloading peers. For example if there are 10 seeds and 100 peers then each seed's upload is shared across 10 peers.
 
 Often when a popular download becomes available for the first time this will be the case.
 
 ### Upload slot allocation
 
-Even when you are connected to a seed it won't necessarily upload to you. This is because bittorrent uses the concept of "upload slots". A given seed will only upload to a relatively small number of peers at a time to avoid spreading its upload bandwith too thinly - it uses a limited number of upload slots to achieve this. Periodically it will re-allocate the slots to different peers. When you have been allocated a slot you have been "unchoked" by the peer. When you don't have a slot your are "choked". There is a column in the "peers" subtab that shows your "choked" status (note this is different from the "choking" column - the choking column shows whether you have allocate a slot to the peer or not). Once you are unchoked you can make requests for data to the peer.
+Even when you are connected to a seed it won't necessarily upload to you. This is because bittorrent uses the concept of "upload slots". A given seed will only upload to a relatively small number of peers at a time to avoid spreading its upload bandwith too thinly - it uses a limited number of upload slots to achieve this. Periodically it will re-allocate the slots to different peers. When you have been allocated a slot you have been "unchoked" by the peer. When you don't have a slot your are "choked". There is a column in the "peers" sub-tab that shows your "choked" status (note this is different from the "choking" column - the choking column shows whether you have allocate a slot to the peer or not). Once you are unchoked you can make requests for data to the peer.
 
 ### Saving to a slow device
 
