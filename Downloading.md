@@ -18,13 +18,22 @@ Even when there are seeds available, if there are a large number of peers (also 
 
 Often when a popular download becomes available for the first time this will be the case.
 
+## Upload slot allocation
+
+Even when you are connected to a seed it won't necessarily upload to you. This is because bittorrent uses the concept of "upload slots". A given seed will only upload to a relatively small number of peers at a time to avoid spreading its upload bandwith too thinly - it uses a limited number of upload slots to achieve this. Periodically it will re-allocate the slots to different peers. When you have been allocated a slot you have been "unchoked" by the peer. When you don't have a slot your are "choked". There is a column in the "peers" subtab that shows your "choked" status (note this is different from the "choking" column - the choking column shows whether you have allocate a slot to the peer or not). Once you are unchoked you can make requests for data to the peer.
 
 ### Saving to a slow device
 
+Users often save their download data to an external drive. If this is a USB device then this can be quite slow and impact the overall download speed. Also, due to buffering, you can end up with an unstable download rate that fluctuates between high and low values.
+
 ### You have a speed limit set
+
+It is possible that you have set a download speed limit - check the current ones in force by going to Tools->Speed Limits->View Current...
 
 ### Fake/poisoned swarm
 
+Sometimes there can be fake peers in a swarm that are there to attempt to interfere with downloading/seeding. This can be evident if you have lots of peer connections but none of them are unchoking you or the ones that are unchoking you are not answering your requests for data. 
+
 ### Saturated upload
 
-Although this generally doesn't occur with a consistently slow download it can impact your overall download speed. Your upload is saturated when you are uploading at, or close to, your maximum upload bandwidth. When this happens it can interfer with your downloading as the necessary control messages to the remote peer are delayed. In general it is recommended that you cap your maximum upload speed to 80% of the maximum.
+Although this generally doesn't occur with a consistently slow download it can impact your overall download speed. Your upload is saturated when you are uploading at, or close to, your maximum upload bandwidth. When this happens it can interfere with your downloading as the necessary control messages to the remote peer are delayed. In general it is recommended that you cap your maximum upload speed to 80% of the maximum.
