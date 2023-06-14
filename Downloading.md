@@ -1,6 +1,6 @@
 ## Why are my download slow?
 
-This is a common question and there is no simple answer as many things can influence your upload and download rates.
+This is a common question and there is no simple answer as many things can influence your upload and download rates. 
 
 ### Insufficient seeds
 
@@ -22,6 +22,8 @@ Often when a popular download becomes available for the first time this will be 
 
 Even when you are connected to a seed it won't necessarily upload to you. This is because bittorrent uses the concept of "upload slots". A given seed will only upload to a relatively small number of peers at a time to avoid spreading its upload bandwith too thinly - it uses a limited number of upload slots to achieve this. Periodically it will re-allocate the slots to different peers. When you have been allocated a slot you have been "unchoked" by the peer. When you don't have a slot your are "choked". There is a column in the "peers" sub-tab that shows your "choked" status (note this is different from the "choking" column - the choking column shows whether you have allocate a slot to the peer or not). Once you are unchoked you can make requests for data to the peer.
 
+If the download's swarm has a lot of other peers then don't expect a seed to upload to you at a high speed, it may well be uploading to other peers and have limited bandswidth available for you. Also you don't know what other downloads a seed is participating in, it may be uploading to many other swarms.
+
 ### Saving to a slow device
 
 Users often save their download data to an external drive. If this is a USB device then this can be quite slow and impact the overall download speed. Also, due to buffering, you can end up with an unstable download rate that fluctuates between high and low values.
@@ -37,3 +39,7 @@ Sometimes there can be fake peers in a swarm that are there to attempt to interf
 ### Saturated upload
 
 Although this generally doesn't occur with a consistently slow download it can impact your overall download speed. Your upload is saturated when you are uploading at, or close to, your maximum upload bandwidth. When this happens it can interfere with your downloading as the necessary control messages to the remote peer are delayed. In general it is recommended that you cap your maximum upload speed to 80% of the maximum.
+
+### Addendum
+
+If you are a user that limits your upload bandwidth and stops seeding a download as soon as it completes then don't come moaning about slow download speeds, you are part of the problem.
