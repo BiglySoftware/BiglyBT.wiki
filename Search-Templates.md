@@ -32,7 +32,7 @@ If you have problems with the search timing out then increase the setting under
 
 Tools->Options->Search
 
-##Prowlarr
+## Prowlarr
 
 This is handled exactly the same way as Jackett except see https://github.com/Prowlarr/Prowlarr and replace the apikey in the JSON below with your Prowlarr API key:
 
