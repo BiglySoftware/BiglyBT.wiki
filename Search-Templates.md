@@ -31,3 +31,11 @@ Then copy this to your clipboard and add it to BiglyBT by right-clicking on the 
 If you have problems with the search timing out then increase the setting under
 
 Tools->Options->Search
+
+##Prowlarr
+
+This is handled exactly the same way as Jackett except see https://github.com/Prowlarr/Prowlarr and replace the apikey in the JSON below with your Prowlarr API key:
+
+```
+{"vuze":{"components":[{"content":{"web.time_zone":"GMT-11","web.required_cookies":[],"name":"Prowlarr","select_rec":1,"uid":"\xd0a541fbe2edb5b0f67e\x","last_updated":1692455522817,"az_version":5,"version":2,"selected":2,"source":2,"id":4276404330,"l1_map":[{"from":6,"to":6,"maps":[]}],"l2_map":[{"from":6,"to":8,"maps":[]}],"web.search_url_format":"http://127.0.0.1:9696/api/v1/search?query=%s&type=search&apikey=*****************************************","web.needs_auth":0,"web.auto_date":1,"json.path":"","rank_bias":"1.0","web.maps":[{"field":3,"name":"size"},{"field":1,"name":"title"},{"field":2,"name":"publishDate"},{"field":102,"name":"downloadUrl"},{"field":103,"name":"infoUrl"},{"field":5,"name":"seeders"},{"field":4,"name":"leechers"}],"pref_count":"0.0","web.full_cookies":null,"type":2,"web.auth_method":"transparent"},"type":1}]}}
+```
