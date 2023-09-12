@@ -458,3 +458,13 @@ See the description of setColors for details on how to change background color a
 === Set a download's file location based on Tag name ===
 
 Tag groups support an option to automatically set the 'move-on-assign' location of member Tags based on a root folder and the tag name. For example, if you set the root folder to C:\Downloads\ and the group has a tag named 'Fred' then any downloads assigned to Fred will have their data stored in C:\Downloads\Fred. Creating a Tag named 'Bill' and assigning it to the group will result in Bill's downloads being stored in C:\Downloads\Bill.
+
+=== Move downloads assigned to a Tag to the bottom of the download queue ===
+
+Create a tag, e.g."LastToDownload"
+
+Create a second tag with a constraint of
+
+<pre>!isComplete() &&  hasTag( "LastToDownload" )?setTagSort(1):setTagSort(0)</pre>
+
+You can either manually apply via the button in the second tag's settings or configure it there to be periodically applied automatically.
