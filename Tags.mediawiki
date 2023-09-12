@@ -474,6 +474,6 @@ Create a tag, e.g."LastToDownload"
 
 Create a second tag with a constraint of
 
-<pre>!isComplete() &&  hasTag( "LastToDownload" )?setTagSort(1):setTagSort(0)</pre>
+<pre>!isComplete() &&  setTagSort( hasTag( "LastToDownload" )?1:0)</pre>
 
 You can either manually apply via the button in the second tag's settings or configure it there to be periodically applied automatically.
