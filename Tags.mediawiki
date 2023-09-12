@@ -211,6 +211,15 @@ ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-el
 
 </pre>
 
+Defined constants: (since 3401_B23)
+
+<pre>
+max32 - numeric, maximum 32-bit integer
+min32 - numeric, minimum 32-bit integer
+max64 - numeric, maximum 64-bit integer
+min64 - numeric, minimum 64-bit integer
+</pre>
+
 Defined variables:
 
 <pre>
