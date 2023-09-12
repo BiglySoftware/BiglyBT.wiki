@@ -121,6 +121,8 @@ countTag( "<tag_name>") - returns the number of items assigned to the Tag
 
 hasNet( "<net_name>" ) - does the download have the network <net_name> enabled
 
+getTagSort( ["<tag_name_list>" [, options]] ) - get the download's Tag sort value (see setTagSort). <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the result calculation. If no tag name list is supplied then the current Tag's value is used. If an empty tag name list is supplied then all Tag's values are used. Options are currently "type=<min|max|cumulative>". Default is "cumulative". Since 3401_B23.
+
 getTagWeight( [options] | ["<tag_name_list>" options] ) - get the download's Tag weight. <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the weight calculation. If no tag name list is supplied then all tags are used. Options are currently "type=<min|max|cumulative>". Default is "max". getTagWeight() will get the maximum weight across all Tags. Since 3301_B13.
 
 isPrivate() - is a private torrent
