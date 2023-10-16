@@ -32,6 +32,10 @@ Users often save their download data to an external drive. If this is a USB devi
 
 It is possible that you have set a download speed limit - check the current ones in force by going to Tools->Speed Limits->View Current...
 
+### Bound to incorrect network interface
+
+Check that you aren't bound to the wrong/inactive network interface under "Options->Connection->Advanced Network Settings [Socket Options]: Bind to local IP address or interface" (note you have to set your "Mode" to Advanced to see these settings). If there's a value set there and you don't remember entering it then clear it. One way this can get set for you is if BiglyBT thinks you are running a VPN - if this is incorrect, or perhaps your VPN network interface has changed, this can result in an invalid binding being set.
+
 ### Fake/poisoned swarm
 
 Sometimes there can be fake peers in a swarm that are there to attempt to interfere with downloading/seeding. This can be evident if you have lots of peer connections but none of them are unchoking you or the ones that are unchoking you are not answering your requests for data. You can try to "kick-and-ban" peers that appear to be fake - right-click on them in the "peer" sub-tab for options.
