@@ -123,11 +123,11 @@ hasNet( "<net_name>" ) - does the download have the network <net_name> enabled
 
 getTagSort( ["<tag_name_list>" [, options]] ) - get the download's Tag sort value (see setTagSort). <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the result calculation. If no tag name list is supplied then the current Tag's value is used. If an empty tag name list is supplied then all Tag's values are used. Options are currently "type=<min|max|cumulative>". Default is "cumulative". Since 3401_B23.
 
-getTagWeight( [options] | ["<tag_name_list>" options] ) - get the download's Tag weight. <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the weight calculation. If no tag name list is supplied then all tags are used. Options are currently "type=<min|max|cumulative>". Default is "max". getTagWeight() will get the maximum weight across all Tags. Since 3301_B13.
+getTagWeight( [options] | ["<tag_name_list>" options] ) - get the download's Tag weight. <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the weight calculation. If no tag name list is supplied then all tags are used. Options are currently "type=<min|max|cumulative>". Default is "max". getTagWeight() will get the maximum weight across all Tags.
 
 isPrivate() - is a private torrent
 
-isComplete()/isChecking()/isMoving()/isStopped()/isQueued()/isPaused()/isSeeding()/isDownloading()/isRunning()/isError() - is the download complete/checking/stopped(EXCLUDES paused downloads)/queued, paused, seeding, downloading, running (not stopped, error or queued) or in error state; isSeeding/isDownloading/isRunning since 3301
+isComplete()/isChecking()/isMoving()/isStopped()/isQueued()/isPaused()/isSeeding()/isDownloading()/isRunning()/isError() - is the download complete/checking/stopped(EXCLUDES paused downloads)/queued, paused, seeding, downloading, running (not stopped, error or queued) or in error state
 
 isForceStart() - is the download force start
 
@@ -162,6 +162,8 @@ getConfig( c ) can be used to access configuration variables. Currently the foll
 
 hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS reset on removal from tag (c.f. tag_age)
 
+length( string ) - length of the string, -1 if null (since 3401_B34)
+
 lowercase( string ) - convert a string to lower case
 
 isIpFiltered() - is the download's IP filter active?
@@ -182,32 +184,32 @@ setColors( foreground [,background] [,priority]) - Set downloads assigned to the
     NOTE 1. For the colors to be shown you MUST enable the 'Tag Colors' column in the Library view.
     NOTE 2. This sets the color for the Tag, NOT the downloads. Don't try and be smart and use multiple setColors in an expression, IT WON'T WORK.
 
-setTagSort( numeric [,options]) - set the numeric tag sort value for this Tag. Options are currently limited to "reverse" meaning reverse sort and "random" (in which case a shortened form setTagSort( "random" ) can be used as the numeric value is irrelevant). Since 3301_B05
+setTagSort( numeric [,options]) - set the numeric tag sort value for this Tag. Options are currently limited to "reverse" meaning reverse sort and "random" (in which case a shortened form setTagSort( "random" ) can be used as the numeric value is irrelevant).
     The Tag Sort can be applied to download library positions, either manually or periodically - see the Tag settings panel.
 
 tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag, starting from 0 and ordered by the download 'order'. -1 if the download isn't a member of the tag. The optional sort parameter can be set to 2 to cause downloads to be ordered by the time added to tag.
 
-timeToElapsed( time ) - convert a time value into elapsed seconds since the present. Since 3301_B07
+timeToElapsed( time ) - convert a time value into elapsed seconds since the present.
 
-toMB( numeric )  - convert a number to MB (1000*1000). Since 3301_B12
-toMiB( numeric ) - convert a number to MiB (1024*1024). Since 3301_B12
-toGB( numeric )  - convert a number to GB (1000*1000*1000). Since 3301_B12
-toGiB( numeric ) - convert a number to GiB (1024*1024*1024). Since 3301_B12
+toMB( numeric )  - convert a number to MB (1000*1000).
+toMiB( numeric ) - convert a number to MiB (1024*1024)
+toGB( numeric )  - convert a number to GB (1000*1000*1000).
+toGiB( numeric ) - convert a number to GiB (1024*1024*1024).
 
 countTrackers() - number of trackers defined for the download (0 for decentralised torrents)
 
-plus( numeric, numeric ) - add two numbers. Since 3301_B12
-minus( numeric, numeric ) - subtract two numbers. Since 3301_B12
-mult( numeric, numeric ) - multiply two numbers. Since 3301_B12
-div( numeric, numeric ) - divide two numbers. Since 3301_B12
-rem( numeric, numeric ) - remainder of dividing two numbers. Since 3301_B33
+plus( numeric, numeric ) - add two numbers.
+minus( numeric, numeric ) - subtract two numbers.
+mult( numeric, numeric ) - multiply two numbers.
+div( numeric, numeric ) - divide two numbers.
+rem( numeric, numeric ) - remainder of dividing two numbers.
 
     The above can more naturally be denoted via +, -, *, / and %
 
-min( numeric, numeric ) - minimum of two numbers. Since 3301_B33
-max( numeric, numeric ) - maximum of two numbers. Since 3301_B33
+min( numeric, numeric ) - minimum of two numbers.
+max( numeric, numeric ) - maximum of two numbers.
 
-ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-else. Since 3301_B32
+ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-else.
 
     The above can also be expressed using the "a?b:c" notation.
 
@@ -257,7 +259,7 @@ up_idle: numeric - seconds since data last uploaded (Long.MAX_VALUE if never upl
 down_idle: numeric - seconds since data last downloaded (Long.MAX_VALUE if never downloaded)
 downloaded: numeric - number of verified data bytes downloaded
 uploaded: numeric - number of data bytes uploaded
-remaining: numeric - number of bytes remaining to be downloaded (since 3301_B12)
+remaining: numeric - number of bytes remaining to be downloaded
 save_path: String - download's save location
 save_folder: String - parent folder of save_path
 max_up : numeric - download's maximum upload limit. -1: disabled, 0: unlimited, >0: speed in bytes-per-second
@@ -270,11 +272,12 @@ file_paths: String[] - absolute paths of files in torrent
 file_paths_selected: String[] - absolute paths of files in torrent selected for download
 tag_names: String[] - download's assigned tags - for use with 'matches' and 'contains' functions
 tracker_status: String - overall tracker status
-full_copy_seen: time - time at which a full copy was last seen (i.e. a seed was connected to). <0: never; current time: last know status was good; prior time: the time at which the download transitioned from having a connected seeds to not having a connected seed. Note that this is generally NOT useful for completed downloads as connections to seeds will normally not occur. Since 3301_B06
-down_speed: numeric - download speed in bytes-per-second, average over last minute. Since 3301_B27
-up_speed: numeric - uploadspeed in bytes-per-second, average over last minute. Since 3301_B27
-session_age: numeric - seconds since the torrent was most recently started in the current session. Since 3301_B27
-my_rating: numeric - personal rating value as assigned in the Rating & Comments plugin column. Since 3301_B37
+full_copy_seen: time - time at which a full copy was last seen (i.e. a seed was connected to). <0: never; current time: last know status was good; prior time: the time at which the download transitioned from having a connected seeds to not having a connected seed. Note that this is generally NOT useful for completed downloads as connections to seeds will normally not occur.
+down_speed: numeric - download speed in bytes-per-second, average over last minute.
+up_speed: numeric - uploadspeed in bytes-per-second, average over last minute.
+session_age: numeric - seconds since the torrent was most recently started in the current session.
+my_rating: numeric - personal rating value as assigned in the Rating & Comments plugin column.
+moc_path: string - effective "move on complete" path, "" if none. Since 3401_B34
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
