@@ -121,7 +121,7 @@ countTag( "<tag_name>") - returns the number of items assigned to the Tag
 
 hasNet( "<net_name>" ) - does the download have the network <net_name> enabled
 
-getTagSort( ["<tag_name_list>" [, options]] ) - get the download's Tag sort value (see setTagSort). <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the result calculation. If no tag name list is supplied then the current Tag's value is used. If an empty tag name list is supplied then all Tag's values are used. Options are currently "type=<min|max|cumulative>". Default is "cumulative". Since 3401_B23.
+getTagSort( ["<tag_name_list>" [, options]] ) - get the download's Tag sort value (see setTagSort). <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the result calculation. If no tag name list is supplied then the current Tag's value is used. If an empty tag name list is supplied then all Tag's values are used. Options are currently "type=<min|max|cumulative>". Default is "cumulative".
 
 getTagWeight( [options] | ["<tag_name_list>" options] ) - get the download's Tag weight. <tag_name_list>, when supplied, is a comma separated list of tag names to be used for the weight calculation. If no tag name list is supplied then all tags are used. Options are currently "type=<min|max|cumulative>". Default is "max". getTagWeight() will get the maximum weight across all Tags.
 
@@ -162,7 +162,7 @@ getConfig( c ) can be used to access configuration variables. Currently the foll
 
 hasTagAge( "<tag_name>" ) - seconds download has been assigned to tag for. IS reset on removal from tag (c.f. tag_age)
 
-length( string ) - length of the string, -1 if null (since 3401_B34)
+length( string ) - length of the string, -1 if null
 
 lowercase( string ) - convert a string to lower case
 
@@ -215,7 +215,7 @@ ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-el
 
 </pre>
 
-Defined constants: (since 3401_B23)
+Defined constants:
 
 <pre>
 max32 - numeric, maximum 32-bit integer
@@ -277,7 +277,8 @@ down_speed: numeric - download speed in bytes-per-second, average over last minu
 up_speed: numeric - uploadspeed in bytes-per-second, average over last minute.
 session_age: numeric - seconds since the torrent was most recently started in the current session.
 my_rating: numeric - personal rating value as assigned in the Rating & Comments plugin column.
-moc_path: string - effective "move on complete" path, "" if none. Since 3401_B34
+moc_path: string - effective "move on complete" path, "" if none.
+trackers : String[] - tracker names (host+[":"port]) in the torrent for use with 'matches' and 'contains' functions. Since 3501_B09.
 </pre>
 
 Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
