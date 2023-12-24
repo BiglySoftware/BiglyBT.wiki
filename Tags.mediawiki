@@ -253,6 +253,7 @@ leech_max_completion : float - maximum completion of connected leechers (i.e. se
 peer_average_completion: float - average completion of connected peers and ourselves 
 size, size_mb, size_gb: numeric - size of torrent file in bytes/MiB/GiB (binary - use suffixes for more control)
 file_count: numeric - number of files in the download
+file_count_selected: numeric - number of files selected for download
 file_names: String[] - file names in torrent - for use with 'matches' and 'contains' functions
 availability: float - availability of the download
 up_idle: numeric - seconds since data last uploaded (Long.MAX_VALUE if never uploaded)
