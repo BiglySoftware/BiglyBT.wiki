@@ -83,7 +83,7 @@ Supported attributes:
 
 #### Add a Download ####
 
-You can add a download from a file, url or magnet using (since 3501_B14)
+You can add a download from a torrent file, magnet URI or torrent download URL using (since 3501_B14)
 
 `method=adddownload&[file|magnet|url]=<absolute path|magnet URI|torrent download URL>`
 
