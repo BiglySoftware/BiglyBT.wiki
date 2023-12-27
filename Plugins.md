@@ -81,6 +81,14 @@ Supported attributes:
 * datapath: value=absolute file path for the file's data
 * skipped: whether the file is downloaded or not; value true/false
 
+#### Add a Download ####
+
+You can add a download from a file, url or magnet using (since 3501_B14)
+
+`method=adddownload&[file|magnet|url]=<absolute path|magnet URI|torrent download URL>`
+
+Note that the file/magnet/url parameter names are synonymous, any of them can be used to add a file/magnet/url
+
 #### Raise an Alert
 
 To raise an alert against a download: (details is optional)
