@@ -87,7 +87,8 @@ You can add a download from a torrent file, magnet URI or torrent download URL u
 
 `method=adddownload&[file|magnet|url]=<absolute path|magnet URI|torrent download URL>`
 
-Note that the file/magnet/url parameter names are synonymous, any of them can be used to add a file/magnet/url
+Note that the file/magnet/url parameter names are synonymous, any of them can be used to add a file/magnet/url. Also the value needs to be URL-encoded.
+
 
 #### Raise an Alert
 
