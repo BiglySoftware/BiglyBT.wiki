@@ -26,6 +26,10 @@ To change the JVM heap memory make sure that your 'mode' is set to advanced (Opt
 
 The I2P helper plugin supports various BiglyBT features around anonymity. It also supports the overall I2P network by contributing to the routing of anonymous connections between other peers. The cryptographic aspects of the network can be quite CPU intensive, so if you have a CPU limited computer and are not actively using the BiglyBT features that require the I2P plugin it is worth considering disabling/uninstalling it.
 
+# CPU Usage
+
+Generally the fewer active (downloading/seeding) torrents you have running at a given time within BiglyBT, the less the CPU usage. The 'Queue' rules (Options->Queue) have settings to control how many overall active torrents you can have along with various scheduling options.
+
 # Java optimisations
 
 ## Generational Garbage Collection
@@ -33,7 +37,3 @@ The I2P helper plugin supports various BiglyBT features around anonymity. It als
 Changing the garbage collector used by the Java virtual machine may improve things, take a look at
 
 https://www.reddit.com/r/BiglyBT/comments/198n6yt/fyi_generational_zgc_is_awesome_for_my_bigly/
-
-# CPU Usage
-
-Generally the fewer active (downloading/seeding) torrents you have running at a given time within BiglyBT, the less the CPU usage. The 'Queue' rules (Options->Queue) have settings to control how many overall active torrents you can have along with various scheduling options.
