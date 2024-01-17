@@ -45,3 +45,7 @@ The last 32-bit release of SWT was in 2018, version 4.9 (4919). Therefore, if yo
 Eclipse switched to a minimum Java version of 11 with release 4.21 and later. While BiglyBT supports a minimum Java 8 this will require old SWT libraries to be used which, again, over time will lead to more issues and unfixed bugs. As of 2022/10/25 beta Windows users running Java 11 or higher will receive more recent SWT builds.
 
 You can install your own SWT versions by going to https://download.eclipse.org/eclipse/downloads/index.html and selecting the desired version. Then scroll down to "SWT binary and Source" and select the desired platform download. This will give you a .zip file - inside this you will find an "swt.jar". Replace the "swt.jar" in the BiglyBT install folder (perhaps backup the previous one in case things don't go as planned!)
+
+# Optimisations
+
+See [Performance Tweaks](Performance-Tweaks#java-optimisations) for details.
