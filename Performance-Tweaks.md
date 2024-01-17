@@ -22,6 +22,13 @@ After this major memory clean up the total (326MB) has been reduced (memory hand
 
 To change the JVM heap memory make sure that your 'mode' is set to advanced (Options->Mode) and then go to Options->Startup & Closedown and set the 'Max heap memory' to (say) 120MB and restart.
 
+# Java optimisations
+
+## Generational Garbage Collection
+
+Changing the garbage collector used by the Java virtual machine may improve things, take a look at
+
+https://www.reddit.com/r/BiglyBT/comments/198n6yt/fyi_generational_zgc_is_awesome_for_my_bigly/
 
 # CPU Usage
 
