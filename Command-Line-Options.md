@@ -115,6 +115,14 @@ An alternative (and better) way to achieve this that doesn't use the command lin
 
 This approach is better as it allows the second instance to restart correctly for updates etc.
 
+## Changing the Control Port
+
+See the above regarding configuring BiglyBT, in particular the setting of the control port via
+
+```
+-Dazureus.instance.port=<nnnn>
+```
+
 ## Console UI
 
 By default launching from the command line enables the SWT graphical user interface. Power users, however, may wish to use the command-line interface (CLI), also known as the console UI.
