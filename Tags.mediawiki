@@ -213,6 +213,9 @@ ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-el
 
     The above can also be expressed using the "a?b:c" notation.
 
+trackerPeers( source ) - peers reported by the source ( current only DHT sources are supported - "BiglyBTDHT","mlDHT", "I2PDHT" ). Since 3501_B29.
+trackerSeeds( source ) - seeds reported by the source (as above)
+
 </pre>
 
 Defined constants:
