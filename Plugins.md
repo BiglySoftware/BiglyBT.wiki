@@ -55,7 +55,7 @@ Supported attributes:
 * torrentname: name of the torrent
 * usercomment: user comment
 * ipfilterenable: whether or not the download's IP filter is enabled; value=true/false
-* pluginoption: value=URL Encoded list of parameters: id=pluginid, enableannounce=true/false. Currently only defined for the "mldht" plugin. Example usage `...&name=pluginoption&value=id%3Dmldht%26enableannounce%3Dfalse`
+* pluginoption: value=URL Encoded list of parameters: id=pluginid, enableannounce=true/false. Currently only defined for the "mldht" plugin. Example usage `...&name=pluginoption&value=id%3Dmldht%26enableannounce%3Dfalse` Since 3501_B29
    
 
 #### List Downloads ####
