@@ -216,7 +216,7 @@ ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-el
 trackerPeers( source ) - peers reported by the source ( current only DHT sources are supported - "BiglyBTDHT","mlDHT", "I2PDHT" ). Since 3501_B29.
 trackerSeeds( source ) - seeds reported by the source (as above)
 
-pluginOption( plugin_id, attribute_name ) - supports attribute (boolean) "enableannounce" for plugin ids "dht", "mldht" or "i2p"
+pluginOption( plugin_id, attribute_name ) - supports attribute (boolean) "enableannounce" for plugin ids "dht", "mldht" or "i2p". Since 3501_B30.
 
 </pre>
 
