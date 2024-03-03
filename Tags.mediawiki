@@ -287,7 +287,12 @@ moc_path: string - effective "move on complete" path, "" if none.
 trackers : String[] - tracker names (host+[":"port]) in the torrent for use with 'matches' and 'contains' functions. Since 3501_B09.
 </pre>
 
-Of course this could be extended to be a general constraint language allowing reasoning about various properties, please make your case for extensions!
+Comments can be included in the constraint since 3501_B34. Only whole line comments are supported and are prefixed by # or //. For example
+
+<pre>
+# test this and that
+// or the other
+</pre>
 
 ====JavaScript Constraints====
 
