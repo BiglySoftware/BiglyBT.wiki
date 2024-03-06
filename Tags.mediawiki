@@ -287,11 +287,12 @@ moc_path: string - effective "move on complete" path, "" if none.
 trackers : String[] - tracker names (host+[":"port]) in the torrent for use with 'matches' and 'contains' functions. Since 3501_B09.
 </pre>
 
-Comments can be included in the constraint since 3501_B34. Only whole line comments are supported and are prefixed by # or //. For example
+Comments can be included in the constraint since 3501_B34. Whole line comments can be prefixed by #, // can be used for trailing comments and /* ... */ for arbitrary embedded comments. For example
 
 <pre>
 # test this and that
-// or the other
+peer_count > 20 || // or the other
+seed_count /* hmmmm */ < 30
 </pre>
 
 ====JavaScript Constraints====
