@@ -58,3 +58,9 @@ This is why you will see deselected files being created when downloading.
 You might say 'why can't BiglyBT store these files somewhere else hidden away to stop burning my eyes with unwanted files?' Well, it could, but it doesn't. The main reason is that if you wanted to reseed the torrent at a later time you would need the partial file contents to be able to do so. If they were hidden away you wouldn't be able to do this. 
 
 You can however configure BiglyBT to rename such files with an extension, or put them into a subdirectory. See Options->Files.
+
+## "Do not download" -vs- "Delete" file priority
+
+A file can have various "priority" settings, amongst these are "do not download" and "delete". The reason there are two settings with similar connotations is to allow differentiation between a file you will never want to download ("delete") and one that you currently don't want to download but may want to in the future, or perhaps decide to suspend download halfway through ("do not download"). 
+
+A "delete" file will not appear on disk (unless required due to the discussion above) whereas a "do not download" file will appear but take up space as required. So if you switch a 50% downloaded file to "do not download" then it will remain at 50% until you decide to continue downloading it. If you switch a 50% downloaded file to "delete" then its contents will be deleted (subject to the discussion above again)
