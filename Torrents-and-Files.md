@@ -34,6 +34,9 @@ You are then presented with a dialog to configure your search options and behavi
 * Skipped files
 <ul>Normally skipped files (i.e. those marked as not being required to be downloaded) are ignored during the matching process. Enabling this option allows those files to automatically be set to non-skipped if a matching file happens to be found.</ul>
 
+* Test (Since 3501)
+If this box is checked then the operation is carried out as usual but no changes are made. Instead the logging shows what changes would be made.
+
 # Common Questions
 ## Why are files being created/allocated on disk when they are deselected?
 
