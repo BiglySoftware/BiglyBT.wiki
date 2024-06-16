@@ -55,7 +55,7 @@ Supported attributes:
 * torrentname: name of the torrent
 * usercomment: user comment
 * ipfilterenable: whether or not the download's IP filter is enabled; value=true/false
-* pluginoption: value=URL Encoded list of parameters: id=pluginid, enableannounce=true/false. Currently only defined for the "mldht" plugin. Example usage `...&name=pluginoption&value=id%3Dmldht%26enableannounce%3Dfalse` Since 3501_B29
+* pluginoption: value=URL Encoded list of parameters: id=pluginid, enableannounce=true/false. Currently only defined for the "mldht" plugin. Example usage `...&name=pluginoption&value=id%3Dmldht%26enableannounce%3Dfalse`
    
 
 #### List Downloads ####
@@ -85,7 +85,7 @@ Supported attributes:
 
 #### Add a Download ####
 
-You can add a download from a torrent file, magnet URI or torrent download URL using (since 3501_B14)
+You can add a download from a torrent file, magnet URI or torrent download URL using
 
 `method=adddownload&[file|magnet|url]=<absolute path|magnet URI|torrent download URL>`
 
@@ -93,7 +93,7 @@ Note that the file/magnet/url parameter names are synonymous, any of them can be
 
 #### List Download History 
 
-`method=listdownloadhistory`
+`method=listdownloadhistory` Since 3601_B18
 
 #### Raise an Alert
 
@@ -107,7 +107,7 @@ Rather than continually extending the 'execute on assign' Tag function with more
 
 `plugin( simpleapi, "method=setnetworks&networks=I2P" )`
 
-or, since 3201_B34, to play a sound when a download is assigned to a Tag:
+or, to play a sound when a download is assigned to a Tag:
 
 `plugin( simpleapi, "method=playsound[&file=<absolute path of .wav file>]" )`
 
