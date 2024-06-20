@@ -8,7 +8,7 @@ External plugins can be installed by going to the Tools menu and selecting Plugi
 
 ### Simple API ###
 
-This was added in 2801_B20 to initially support a the adding of a tag or category to a download but can easily be extended. The intent is that it would be called from a local script - the external plugin "BiglyBT Web Remote" has a very extensive API for interacting with BiglyBT but is more complicated to use, hence the addition of this plugin.
+This was added to initially support a the adding of a tag or category to a download but can easily be extended. The intent is that it would be called from a local script - the external plugin "BiglyBT Web Remote" has a very extensive API for interacting with BiglyBT but is more complicated to use, hence the addition of this plugin.
 
 An 'apikey' is required for all operations as a security measure, this can be found in the plugin configuration under Plugins->Simple API. You can set this to whatever you want or use the suggested value.
 
@@ -94,6 +94,10 @@ Note that the file/magnet/url parameter names are synonymous, any of them can be
 #### List Download History 
 
 `method=listdownloadhistory` Since 3601_B18
+
+#### List Archived Downloads
+
+`method=listarchiveddownloads` Since 3601_B21
 
 #### Raise an Alert
 
