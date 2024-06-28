@@ -13,7 +13,7 @@ The swarm merging feature allows you to download the same file using multiple to
 Configuration is visible in Advanced mode in Tools->Options->Files. Three options govern Swarm Merging:
 1. "Attempt to merge incomplete files that are the same size" enables/disables Swarm Merging (default is on).
     1. "Try to complete all copies of the file..." controls whether BiglyBT attempts to complete all torrents with the same file, instead of just one (default is just one).
-        Enabling this option lets you seed an incomplete torrent swarm from a completed torrent.
+        Enabling this option lets you seed an incomplete torrent swarm from a completed torrent. See [History](#history) below.
     1. "Size tolerance for identical file names (bytes)" sets the tolerance for matching possible merge candidates (default is 0 bytes, files must be exactly the same size).
 
 # Caveats
