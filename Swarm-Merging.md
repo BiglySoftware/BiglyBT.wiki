@@ -26,3 +26,10 @@ Configuration is visible in Advanced mode in Tools->Options->Files. Three option
 1. With Swarm Discoveries, you can open the context menu on a file you wish to find duplicates of, and choose "Swarm Discoveries: File Size"
 1. Per torrent chat will display messages when other users in the swarm have found matching files.
 
+# History
+
+The initial aim of the feature was the scenario where you've almost completed a download but some last file(s) don't have 100% availability in the swarm. So you go looking for another download that contains the missing files, add it to BiglyBT and wait for the original download to complete. You then stop and remove the second download. In this case it isn't necessary to consider completed downloads for swam merging.
+
+Then people wanted to deliberately ressurect dead downloads. The "Attempt to merge incomplete files that are the same size" option was added to allow data from a complete download to be merged into an incomplete one.
+
+Enabling the option requires BiglyBT to use more resources if you have lots of complete downloads as these are considered in the merging process.
