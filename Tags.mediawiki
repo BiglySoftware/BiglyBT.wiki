@@ -213,10 +213,10 @@ ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-el
 
     The above can also be expressed using the "a?b:c" notation.
 
-trackerPeers( source ) - peers reported by the source ( current only DHT sources are supported - "BiglyBTDHT","mlDHT", "I2PDHT" ). Since 3501_B29.
+trackerPeers( source ) - peers reported by the source ( current only DHT sources are supported - "BiglyBTDHT","mlDHT", "I2PDHT" ).
 trackerSeeds( source ) - seeds reported by the source (as above)
 
-pluginOption( plugin_id, attribute_name ) - supports attribute (boolean) "enableannounce" for plugin ids "dht", "mldht" or "i2p". Since 3501_B30.
+pluginOption( plugin_id, attribute_name ) - supports attribute (boolean) "enableannounce" for plugin ids "dht", "mldht" or "i2p".
 
 </pre>
 
@@ -284,10 +284,11 @@ up_speed: numeric - uploadspeed in bytes-per-second, average over last minute.
 session_age: numeric - seconds since the torrent was most recently started in the current session.
 my_rating: numeric - personal rating value as assigned in the Rating & Comments plugin column.
 moc_path: string - effective "move on complete" path, "" if none.
-trackers : String[] - tracker names (host+[":"port]) in the torrent for use with 'matches' and 'contains' functions. Since 3501_B09.
+trackers: String[] - tracker names (host+[":"port]) in the torrent for use with 'matches' and 'contains' functions.
+position: numeric - download index/position in the library. Complete and Incomplete are numbered separately from 1. Since 3601_B27.
 </pre>
 
-Comments can be included in the constraint since 3501_B34. Whole line comments can be prefixed by #, // can be used for trailing comments and /* ... */ for arbitrary embedded comments. For example
+Comments can be included in the constraints. Whole line comments can be prefixed by #, // can be used for trailing comments and /* ... */ for arbitrary embedded comments. For example
 
 <pre>
 # test this and that
