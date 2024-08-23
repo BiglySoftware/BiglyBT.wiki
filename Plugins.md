@@ -137,6 +137,14 @@ Subscriptions have an "execute on new result" item allowing a script to be speci
 
 One of our users, Droo, has created an HTML page that uses the SimpleAPI to list your downloads and allow you to make various modifications to it:
 
+Version 1
+
 [droo-simple-api-util.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util.html)
+
+Version 1.1
+
+Added support for disabling mlDHT announces
+
+[droo-simple-api-util_v1.1.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util_v1.1.html)
 
 Save the file as a local HTML file and then open it in your browser. Enter your API key and experiment.
