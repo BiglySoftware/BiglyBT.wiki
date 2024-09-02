@@ -242,7 +242,7 @@ percent: float - percentage completed
 true: boolean - only use for this is when used alone to create a tag with all downloads
 seeding_for: numeric - seconds download has been seeding for
 downloading_for: numeric - seconds download has been downloading for
-last_active: numeric - seconds since the download was last added to the 'active' tag
+last_active: numeric - seconds since the download was last a member of the 'active' tag
 swarm_merge_bytes: numeric - number of bytes swarm merged
 resume_in: numeric - number of seconds until a pause-for... download is resumed
 min_of_hour: numeric - minute of the hour: 0 -> 59
