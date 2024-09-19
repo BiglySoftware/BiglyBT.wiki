@@ -145,6 +145,6 @@ Version 1.1.1
 
 Added support for disabling mlDHT announces
 
-[droo-simple-api-util_v1.1.1.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util_v1.1.1,html)
+[droo-simple-api-util_v1.1.1.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util_v1.1.1.html)
 
 Save the file as a local HTML file and then open it in your browser. Enter your API key and experiment.
