@@ -132,6 +132,11 @@ Subscriptions have an "execute on new result" item allowing a script to be speci
 
 `plugin( simpleapi, "method=markresultsread" )`
 
+#### Invocation from browser protocol handler
+
+As an example, to add a magnet URI from a browser the following could be used (on Windows)
+
+`C:\Windows\System32\curl.exe --get --data "apikey=<api-key>&method=adddownload" --data-urlencode "magnet=%1" "http://<ip>:6906" `
 
 #### Examples ####
 
