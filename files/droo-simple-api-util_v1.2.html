@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="robots" content="none" />
+        <meta name="viewport" content="width=device-width">
+        <title>Droo's BiglyBT Simple API Util</title>
+        <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+        <!--  v1.2 Oct 2024 -->
+        <!--  added support for setting download and upload limit -->
+        <style>
+            body{
+                color: white;
+                font-family: 'Segoe UI', Arial, sans-serif;
+                background: #333;
+            }
+            table{
+                width: 100%;
+                border: 2px solid grey;
+                margin-top: -2px;
+                border-collapse: collapse;
+            }
+            thead th:nth-child(1) {width: 1.25em;}
+            th {
+                background: #1d1f3b;
+                text-align: left;
+            }
+            tr:nth-child(even) {background: rgb(40, 40, 40);}
+            tr:nth-child(odd) {background: rgb(22, 22, 22);}
+            tr:hover {background: #242648;}
+            .wrap{
+                white-space: nowrap;
+            }
+            #status, #status_go{
+                text-shadow: 1px 1px black;
+            }
+            pre{
+                display: inline;
+                font-family: Consolas, 'Courier New', monospace;
+                white-space: pre-wrap;
+                word-break: break-all;
+            }
+            #settings{
+                border: 2px solid grey;
+                padding: 2px;
+            }
+            #filterbox, #searchreplace{
+                border: 2px solid grey;
+                margin-top: -2px;
+                padding: 2px;
+            }
+            #re_find,#re_replace{
+                width: 27em;
+            }
+            #re_flags{
+                width: 2em;
+            }
+            #ipport,#apikey {
+                color: #bbb;
+            }
+            #apikey {
+                width: 27em;
+            }
+            #fetch_status {
+                color: orangered;
+                text-shadow: 1px 1px black;
+            }
+            .highlight {
+                color: #ffa;
+            }
+            label, a{
+                color: #ffa;
+                text-shadow: 1px 1px black;
+            }
+            input, select {
+                color: white;
+                background: #0008;
+                font-size: 1em;
+            }
+            button {
+                background: #0f04;
+                color: white;
+                font-size: 1em;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                width: 46px;
+            }
+            button:disabled {
+                background: grey;
+                color: white;
+            }
+            #bottom {
+                position:relative;
+            }
+            #process {
+                position:absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+            }
+            .opttext{
+                position:absolute;
+                left: 10em;
+                width: 20em;
+            }
+            #output{
+                position:relative;
+                text-shadow: 1px 1px black;
+            }
+            #set_comp_text{
+                left: 12.3em;
+                margin-top: 2px;
+            }
+            a:link { text-decoration: none; }
+            a:visited { text-decoration: none; }
+ 
+        </style>
+        <script>
+            // localStorage.clear()
+            let ipport = localStorage.ipport || "127.0.0.1:6906"
+            let apikey = localStorage.apikey || ""
+            let prefix = localStorage.prefix || ""
+            let re_find = localStorage.re_find || ""
+            let re_flags = localStorage.re_flags || "ig"
+            let re_replace = localStorage.re_replace || ""
+            let suffix = localStorage.suffix || ""
+            let alldata = []
+            let filtereddata = []
+            let t_rows = {}
+            let search_old = " "
+            let search_old_tags = " "
+            let last_filter = localStorage.last_filter || ""
+            let last_filtertags = localStorage.last_filtertags || ""
+            let last_sortcol = localStorage.last_sortcol || "SavePath"
+            let search_count = 0
+            let checked_count = 0
+            let slash = "\\"
+
+            function getData() {
+                fetch(`http://${ipport}/?apikey=${apikey}&method=listdownloads`)
+                .then(response => response.json())
+                .then(data => {
+                    if(!data.length) {
+                        document.getElementById("fetch_status").textContent = "💩 No downloads"
+                        document.getElementById("fetch_status").style.color = "orangered"
+                        document.getElementById("searchreplace").style.display = "none"
+                        document.getElementById("filterbox").style.display = "none"
+                        return
+                    }
+                    alldata=data
+                    filtereddata=data
+                    if(data[0].SavePath.slice(0,1) === "/") {slash = "/"}
+                })
+                .then( () => {
+                    document.getElementById("fetch_status").textContent = ""
+                    filterData()
+                })
+                .catch( (error) => {
+                    document.getElementById("fetch_status").textContent = "😣 Didn't work. Recheck your settings. WHITELIST ONLY (disable password)."
+                    document.getElementById("fetch_status").style.color = "orangered"
+                    document.getElementById("searchreplace").style.display = "none"
+                    document.getElementById("filterbox").style.display = "none"
+                    document.getElementById("sec_table").style.display="none"
+                    document.getElementById("bottom").style.display="none"
+                })
+            }
+
+            function filterData() {
+                let search_new = document.getElementById("filterinp").value.replaceAll(/\s{2,}/g, ' ').trim()
+                let search_new_tags = document.getElementById("filtertags").value.replaceAll(/\s{2,}/g, ' ').trim()
+                let re_constr = {}, re_constr_tags = {}
+                if(search_new !== search_old || search_new_tags !== search_old_tags) {
+                    search_old = search_new
+                    search_old_tags = search_new_tags
+                    localStorage.last_filter = search_new
+                    localStorage.last_filtertags = search_new_tags
+                    if(search_new) {
+                        let aSplit = search_new.split(" ")
+                        let regex = ""
+                        aSplit.forEach(word => {regex += `(?=.*?${word})`})
+                        regex += '.*'
+                        try {
+                            re_constr = new RegExp(regex, 'i')
+                        } catch {
+                            document.getElementById("filterinp").style.background = "#500000"
+                            return
+                        }
+                    }
+                    if(search_new_tags) {
+                        let aSplit = search_new_tags.split(" ")
+                        let regex = ""
+                        aSplit.forEach(word => {regex += `(?=.*${word})`})
+                        regex += '.*'
+                        try {
+                            re_constr_tags = new RegExp(regex, 'i')
+                        } catch {
+                            document.getElementById("filtertags").style.background = "#500000"
+                            return
+                        }
+                    }
+                    let namecol = document.getElementById("pickcol").value
+                    if(search_new && search_new_tags) {
+                        filtereddata = alldata.filter(row => row[namecol].match(re_constr) && row.Tags.toString().match(re_constr_tags))
+                    }
+                    if(search_new && !search_new_tags) {
+                        filtereddata = alldata.filter(row => row[namecol].match(re_constr))
+                    }
+                    if(!search_new && search_new_tags) {
+                        filtereddata = alldata.filter(row => row.Tags.toString().match(re_constr_tags))
+                    }
+                    if(!search_new && !search_new_tags) {
+                        filtereddata = alldata
+                    }
+                    document.getElementById("filterinp").style.background = "#00000083"
+                    document.getElementById("filtertags").style.background = "#00000083"
+                    sortData()
+                    search_count=filtereddata.length
+                    updateStatus()
+                }
+            }
+
+            function sortData() {
+                let sortcol = document.getElementById("pickcol").value
+                let desc = document.getElementById("desc").checked
+                let sortorder = desc ? -1 : 1    
+                filtereddata.sort((x,y) => {
+                    let a = x[sortcol]
+                    let b = y[sortcol]
+                    return a == b ? 0 : a > b ? sortorder : -1 * sortorder;
+                })
+                createTable(filtereddata)
+                previewChange()
+                last_sortcol = sortcol
+                localStorage.last_sortcol = sortcol
+                localStorage.last_desc = desc
+                document.getElementById("checkallcb").checked=false
+                checkAll()
+            }
+
+            function createTable(tabledata) {
+                let column = document.getElementById("pickcol").value
+                let fragrows = document.createDocumentFragment()
+                let r=0, ext='', before=''
+                tabledata.forEach(row => {
+                    let tr = document.createElement("tr")
+                    tr.id=r
+                    r++
+                    tr.className="trow"
+                    let td = document.createElement("td")
+                    let chk = document.createElement("input")
+                    chk.type="checkbox"
+                    chk.className="cbox"
+                    chk.setAttribute("oninput", "checkCB(this.parentElement.parentElement.id)")
+                    td.appendChild(chk)
+                    tr.appendChild(td)
+                    td = document.createElement("td")
+                    let pre = document.createElement("pre")
+                    let fn = row[column].slice(row[column].lastIndexOf(slash)+1)
+                    if(row.SavePathType === "File") {
+                        ext = fn.slice(fn.lastIndexOf('.'))
+                        before = fn.slice(0,fn.lastIndexOf('.'))
+                    }else{
+                        ext = ""
+                        before = fn
+                    }
+                    pre.innerHTML = `${before}<span class="highlight">${ext}</span>`
+                    let path = row.SavePath.slice(0,row.SavePath.lastIndexOf(slash)+1)
+                    pre.title = path
+                    td.appendChild(pre)
+                    tr.appendChild(td)
+                    td = document.createElement("td")
+                    pre = document.createElement("pre")
+                    pre.className = "after"
+                    let tags = row.Tags.toString()
+                    pre.title = tags
+                    td.appendChild(pre)
+                    tr.appendChild(td)
+                    td = document.createElement("td")
+                    td.className = "path"
+                    pre = document.createElement("pre")
+                    pre.textContent = path
+                    td.appendChild(pre)
+                    tr.appendChild(td)
+                    td = document.createElement("td")
+                    td.className = "tags"
+                    pre = document.createElement("pre")
+                    pre.textContent = tags
+                    td.appendChild(pre)
+                    tr.appendChild(td)
+                    fragrows.appendChild(tr)
+                })
+                let fragbody = document.createDocumentFragment()
+                fragbody = document.createElement("tbody")
+                fragbody.id = "dat_tbody"
+                fragbody.appendChild(fragrows)
+                let dat_table = document.getElementById("dat_table")
+                let dat_tbody = document.getElementById("dat_tbody")
+                dat_table.replaceChild(fragbody,dat_tbody)
+                t_rows = document.getElementsByClassName('after')
+                if(document.getElementById("hide_paths").checked) {hidePaths(true)}
+                if(document.getElementById("hide_tags").checked) {hideTags(true)}
+            }   
+
+            function previewChange() {
+                let column = document.getElementById("pickcol").value
+                let prefix = document.getElementById("prefix").value
+                let suffix = document.getElementById("suffix").value
+                let re_find = document.getElementById("re_find").value
+                let re_flags = document.getElementById("re_flags").value
+                let re_replace = document.getElementById("re_replace").value
+                let re_constr = {}
+                try {
+                    re_constr = new RegExp(re_find, re_flags)
+                } catch {
+                    document.getElementById("re_find").style.background = "#500000"
+                    document.getElementById("re_flags").style.background = "#500000"
+                    return
+                }
+                document.getElementById("re_find").style.background = "#00000083"
+                document.getElementById("re_flags").style.background = "#00000083"
+                let r=0, ext='', before=''
+                filtereddata.forEach(row => {
+                    let fn = row[column].slice(row[column].lastIndexOf(slash)+1)
+                    if(document.getElementById("prot_ext").checked && row.SavePathType == "File") {
+                        ext = `<span class="highlight">${fn.slice(fn.lastIndexOf('.'))}</span>`
+                        before = fn.slice(0,fn.lastIndexOf('.'))
+                    }else{
+                        ext = ""
+                        before = fn
+                    }
+                    let after = before.replace(re_constr, re_replace)
+                    t_rows[r].innerHTML = prefix+after+suffix+ext
+                    r++
+                })
+                localStorage.prefix = prefix
+                localStorage.re_find = re_find
+                localStorage.re_flags = re_flags
+                localStorage.re_replace = re_replace
+                localStorage.suffix = suffix
+                localStorage.prot_ext = document.getElementById("prot_ext").checked
+            }
+
+            function hidePaths(_checked) {
+                if(_checked) {
+                    document.getElementById("path_head").style.display = "none"
+                    let col = document.getElementsByClassName("path")
+                    for( let cell of col) {cell.style.display = "none"}
+                }else{
+                    document.getElementById("path_head").style.display=""
+                    let col = document.getElementsByClassName("path")
+                    for(let cell of col) {cell.style.display = ""}
+                }
+                localStorage.hide_paths = _checked
+            }
+
+            function hideTags(_checked) {
+                if(_checked) {
+                    document.getElementById("tags_head").style.display="none"
+                    let col = document.getElementsByClassName("tags")
+                    for(let cell of col) {cell.style.display = "none"}
+                }else{
+                    document.getElementById("tags_head").style.display=""
+                    let col = document.getElementsByClassName("tags")
+                    for(let cell of col) {cell.style.display = ""}
+                }
+                localStorage.hide_tags=_checked
+            }
+
+            function checkAll() {
+                let allcb = document.getElementsByClassName("cbox")
+                if(document.getElementById("checkallcb").checked) {
+                    for(let cbox of allcb) {cbox.checked = true}
+                }else{
+                    for(let cbox of allcb) {cbox.checked = false}
+                }
+                checked_count=0
+                for(let cbox of allcb) {if(cbox.checked) {checked_count++}}
+                updateStatus()
+            }
+
+            function checkCB(row_id) {
+                let allcb = document.getElementsByClassName("cbox")
+                checked_count=0
+                for(let cbox of allcb) {if(cbox.checked) {checked_count++}}
+                updateStatus()
+            }
+
+            function go() {
+                let ren_dn = document.getElementById("ren_dn").checked
+                let ren_sp = document.getElementById("ren_sp").checked
+                let ren_to = document.getElementById("ren_to").checked
+                let set_com = document.getElementById("set_com").checked
+                let set_ipf = document.getElementById("set_ipf").checked
+                let set_comp = document.getElementById("set_comp").checked
+                let set_plug = document.getElementById("set_plug").checked
+                let set_dnrate = document.getElementById("set_dnrate").checked
+                let set_uprate = document.getElementById("set_uprate").checked
+                let setdlattrib = (ren_dn || ren_sp || ren_to || set_com || set_ipf || set_comp || set_plug || set_dnrate || set_uprate)
+                let allcb = document.getElementsByClassName("cbox")
+                let str_disp = ""
+                for(cbox of allcb) {
+                    if(cbox.checked) {
+                        let row_id = cbox.parentElement.parentElement.id
+                        let hash = filtereddata[row_id].InfoHash
+                        if(setdlattrib) {
+                            let url = `http://${ipport}/?apikey=${apikey}&hash=${hash}&method=setdownloadattribute`
+                            let str = encodeURIComponent(t_rows[row_id].innerText)
+                            if(ren_dn) {url += `&name=displayname&value=${str}`}
+                            if(ren_sp) {url += `&name=savepath&value=${str}`}
+                            if(ren_to) {url += `&name=torrentname&value=${str}`}
+                            if(set_com) {url += `&name=usercomment&value=${str}`}
+                            if(set_ipf) {url += `&name=ipfilterenable&value=${document.getElementById("set_ipf_text").value}`}
+                            if(set_plug) {url += `&name=pluginoption&value=${encodeURIComponent(document.getElementById("set_plug_text").value)}`}
+                            if(set_dnrate) {url += `&name=downloadspeedlimit&value=${document.getElementById("set_dnrate_text").value}`}
+                            if(set_uprate) {url += `&name=uploadspeedlimit&value=${document.getElementById("set_uprate_text").value}`}
+                            if(set_comp) {
+                                if(document.getElementById("set_comp_text").value.length === 19) {
+                                    let date_constr = new Date(document.getElementById("set_comp_text").value)
+                                    url += `&name=completedon&value=${date_constr.getTime() / 1000}`
+                                }
+                            }
+                            fetch(url)
+                            str_disp += url+"\n"
+                        }
+                        if(document.getElementById("set_cat").checked) {
+                            let str = encodeURIComponent(document.getElementById("set_cat_text").value.trim())
+                            let url = `http://${ipport}/?apikey=${apikey}&hash=${hash}&method=setcategory&category=${str}`
+                            fetch(url)
+                            str_disp += url+"\n"
+                        }
+                        if(document.getElementById("add_tag").checked) {
+                            let str = encodeURIComponent(document.getElementById("add_tag_text").value.trim())
+                            let url = `http://${ipport}/?apikey=${apikey}&hash=${hash}&method=addtag&tag=${str}`
+                            fetch(url)
+                            str_disp += url+"\n"
+                        }
+                        if(document.getElementById("rem_tag").checked) {
+                            let str = encodeURIComponent(document.getElementById("rem_tag_text").value.trim())
+                            let url = `http://${ipport}/?apikey=${apikey}&hash=${hash}&method=removetag&tag=${str}`
+                            fetch(url)
+                            str_disp += url+"\n"
+                        }
+                        if(document.getElementById("set_net").checked) {
+                            let str = document.getElementById("set_net_text").value.trim()
+                            let url = `http://${ipport}/?apikey=${apikey}&hash=${hash}&method=setnetworks&networks=${str}`
+                            fetch(url)
+                            str_disp += url+"\n"
+                        }
+                        str_disp += '\n'
+                    }
+                }
+                document.getElementById("output").textContent = str_disp
+            }
+
+            function updateStatus() {
+                document.getElementById("status").textContent = checked_count + " / " + search_count
+                document.getElementById("status_go").textContent = checked_count + " / " + search_count + " selected"
+                document.getElementById("go").disabled = (checked_count == 0)
+            }
+
+            function saveSettings() {
+                ipport = document.getElementById("ipport").value.trim()
+                localStorage.ipport = ipport
+                apikey = document.getElementById("apikey").value.trim()
+                localStorage.apikey = apikey
+                localStorage.ren_dn = document.getElementById("ren_dn").checked // localStorage stores strings only (not boolean)
+                localStorage.ren_sp = document.getElementById("ren_sp").checked
+                localStorage.ren_to = document.getElementById("ren_to").checked
+                localStorage.set_com = document.getElementById("set_com").checked
+                localStorage.set_ipf = document.getElementById("set_ipf").checked
+                localStorage.set_ipf_text = document.getElementById("set_ipf_text").value
+                localStorage.set_cat = document.getElementById("set_cat").checked
+                localStorage.set_cat_text = document.getElementById("set_cat_text").value.trim()
+                localStorage.add_tag = document.getElementById("add_tag").checked
+                localStorage.add_tag_text = document.getElementById("add_tag_text").value.trim()
+                localStorage.rem_tag = document.getElementById("rem_tag").checked
+                localStorage.rem_tag_text = document.getElementById("rem_tag_text").value.trim()
+                localStorage.set_net = document.getElementById("set_net").checked
+                localStorage.set_net_text = document.getElementById("set_net_text").value.trim()
+                localStorage.set_comp = document.getElementById("set_comp").checked
+                localStorage.set_comp_text = document.getElementById("set_comp_text").value
+                localStorage.set_plug = document.getElementById("set_plug").checked
+                localStorage.set_plug_text = document.getElementById("set_plug_text").value.trim()
+                localStorage.set_dnrate = document.getElementById("set_dnrate").checked
+                localStorage.set_dnrate_text = document.getElementById("set_dnrate_text").value.trim()
+                localStorage.set_uprate = document.getElementById("set_uprate").checked
+                localStorage.set_uprate_text = document.getElementById("set_uprate_text").value.trim()
+            }
+
+        </script>
+    </head>
+    <body id="body">
+        <section id="settings">
+            <span class="wrap">
+                <label for="ipport">IP:Port</label>
+                <input id="ipport" oninput="saveSettings()" type="text"></input>
+            </span>
+            <span class="wrap">
+                <label for="apikey">API Key</label>
+                <input id="apikey" oninput="saveSettings()" type="text"></input>
+            </span>
+            <a href="https://github.com/BiglySoftware/BiglyBT/wiki/Plugins" target="_blank" rel="noopener">❔</a>
+            <span id="fetch_status">💡 Settings will be saved to local storage. Hit refresh when ready.</span>
+        </section>
+        <section id="filterbox">
+            <span class="wrap">
+                <label for="pickcol">Column</label>
+                <select id="pickcol" class="pickcol" oninput="sortData()">
+                    <option value="SavePath">SavePath</option>
+                    <option value="DisplayName">DisplayName</option>
+                </select>
+            </span>
+            <span class="wrap">
+                <label for="desc">Desc</label>
+                <input id="desc" type="checkbox" oninput="sortData()"></input>
+            </span>
+            <span class="wrap" title="word1 word2... any order">
+                <label for="filterinp">Filter</label>
+                <input id="filterinp" type="text" oninput="filterData()"></input>
+            </span>
+            <span class="wrap" title="word1 word2... any order">
+                <label for="filtertags">Tags</label>
+                <input id="filtertags" type="text" oninput="filterData()"></input>
+            </span>
+            <span id="status"></span>
+            <span class="wrap">
+                <label for="hide_paths">Hide Path</label>
+                <input id="hide_paths" type="checkbox" oninput="hidePaths(this.checked)"></input>
+            </span>
+            <span class="wrap">
+                <label for="hide_tags">Hide Tags</label>
+                <input id="hide_tags" type="checkbox" oninput="hideTags(this.checked)"></input>
+            </span>
+        </section>
+        <section id="searchreplace">
+            <span class="wrap">
+                <label for="prefix">Prefix</label>
+                <input id="prefix" oninput="previewChange()" type="text"></input>
+            </span>
+            <span class="wrap">
+                <label for="re_find">Regex</label>
+                <input id="re_find" oninput="previewChange()" type="text"></input>
+            </span>
+            <span class="wrap" title="You can use $ replacement patterns">
+                <label for="re_replace"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace" target="_blank" rel="noopener">Replace</a></label>
+                <input id="re_replace" oninput="previewChange()" type="text"></input>
+            </span>
+            <span class="wrap">
+                <label for="suffix">Suffix</label>
+                <input id="suffix" oninput="previewChange()" type="text"></input>
+            </span>
+            <span class="wrap" title="case-insensitive, global">
+                <label for="re_flags">Flags</label>
+                <input id="re_flags" oninput="previewChange()" type="text"></input>
+            </span>
+            <span class="wrap">
+                <label for="prot_ext">Protect .ext</label>
+                <input id="prot_ext" oninput="previewChange()" type="checkbox"></input>
+            </span>
+        </section>
+        <section id="sec_table">
+            <table id="dat_table">
+                <thead id="dat_thead">
+                    <tr>
+                        <th><input id="checkallcb" type="checkbox" oninput="checkAll()" aria-label="Check All"></input></th>
+                        <th>Old Name</th>
+                        <th>New Name</th>
+                        <th id="path_head">Path</th>
+                        <th id="tags_head">Tags</th>
+                    </tr>
+                </thead>
+                <tbody id="dat_tbody">
+                </tbody>
+            </table>
+        </section>
+        <section id="bottom">
+            <span id="process">
+                <div id="processoptions">
+                    <div class="wrap">
+                        <input id="ren_dn" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="ren_dn">Rename Display Name</label>
+                    </div>
+                    <div class="wrap">
+                        <input id="ren_sp" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="ren_sp">Rename Save Path</label>
+                    </div>
+                    <div class="wrap">
+                        <input id="ren_to" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="ren_to">Rename Torrent</label>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_com" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_com">Set Comment</label>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_ipf" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_ipf">Set IP Filter</label>
+                        <select id="set_ipf_text" oninput="saveSettings()" class="opttext" aria-label="Set IP Filter">
+                            <option value="true">true</option>
+                            <option value="false">false</option>
+                        </select>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_comp" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_comp">Set Completed On</label>
+                        <input id="set_comp_text" type="datetime-local" step="1" oninput="saveSettings()" class="opttext" aria-label="Set Date Completed"></input>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_plug" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_plug">Set Plugin Options</label>
+                        <input id="set_plug_text" type="text" oninput="saveSettings()" class="opttext" aria-label="Set Plugin Options"></input>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_dnrate" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_dnrate">Set DL Speed (B/s)</label>
+                        <input id="set_dnrate_text" type="text" oninput="saveSettings()" class="opttext" aria-label="Set Max Download Speed" title="-1=disabled, 0=unlimited"></input>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_uprate" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_uprate">Set UL Speed (B/s)</label>
+                        <input id="set_uprate_text" type="text" oninput="saveSettings()" class="opttext" aria-label="Set Max Upload Speed" title="-1=disabled, 0=unlimited"></input>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_cat" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_cat">Set Category</label>
+                        <input id="set_cat_text" type="text" oninput="saveSettings()" class="opttext" aria-label="Set Category"></input>
+                    </div>
+                    <div class="wrap">
+                        <input id="add_tag" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="add_tag">Add Tag</label>
+                        <input id="add_tag_text" type="text" oninput="saveSettings()" class="opttext" aria-label="Add Tag"></input>
+                    </div>
+                    <div class="wrap">
+                        <input id="rem_tag" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="rem_tag">Remove Tag</label>
+                        <input id="rem_tag_text" type="text" oninput="saveSettings()" class="opttext" aria-label="Remove Tag"></input>
+                    </div>
+                    <div class="wrap">
+                        <input id="set_net" type="checkbox" oninput="saveSettings()"></input>
+                        <label for="set_net">Set Networks</label>
+                        <input id="set_net_text" type="text" oninput="saveSettings()" class="opttext" aria-label="Set Networks"></input>
+                    </div>
+                    <button id="go" onclick="go()" disabled="true">Go!</button>
+                    <span id="status_go"></span>
+                </div>
+                <h1></h1>
+                <pre id="output"></pre>
+            </span>
+        </section>
+        <script>
+            document.getElementById("ipport").value = ipport
+            document.getElementById("apikey").value = apikey
+            document.getElementById("filterinp").value = last_filter
+            document.getElementById("filtertags").value = last_filtertags
+            document.getElementById("pickcol").value = last_sortcol
+            document.getElementById("desc").checked = (localStorage.last_desc==="true")  // converts string to boolean
+            document.getElementById("hide_paths").checked = (localStorage.hide_paths==="true")
+            document.getElementById("hide_tags").checked = (localStorage.hide_tags==="true")
+            document.getElementById("prefix").value = prefix
+            document.getElementById("re_find").value = re_find
+            document.getElementById("re_flags").value = re_flags
+            document.getElementById("re_replace").value = re_replace
+            document.getElementById("suffix").value = suffix
+            document.getElementById("checkallcb").checked = false
+            document.getElementById("prot_ext").checked = localStorage.prot_ext !== undefined ? (localStorage.prot_ext==="true") : true
+            document.getElementById("ren_dn").checked = (localStorage.ren_dn==="true")
+            document.getElementById("ren_sp").checked = (localStorage.ren_sp==="true")
+            document.getElementById("ren_to").checked = (localStorage.ren_to==="true")
+            document.getElementById("set_com").checked = (localStorage.set_com==="true")
+            document.getElementById("set_ipf").checked = (localStorage.set_ipf==="true")
+            document.getElementById("set_ipf_text").value = localStorage.set_ipf_text || "true"
+            document.getElementById("set_cat").checked = (localStorage.set_cat==="true")
+            document.getElementById("set_cat_text").value = localStorage.set_cat_text || ""
+            document.getElementById("add_tag").checked = (localStorage.add_tag==="true")
+            document.getElementById("add_tag_text").value = localStorage.add_tag_text || ""
+            document.getElementById("rem_tag").checked = (localStorage.rem_tag==="true")
+            document.getElementById("rem_tag_text").value = localStorage.rem_tag_text || ""
+            document.getElementById("set_net").checked = (localStorage.set_net==="true")
+            document.getElementById("set_net_text").value = localStorage.set_net_text || "Public,I2P,Tor"
+            document.getElementById("set_comp").checked = (localStorage.set_comp==="true")
+            document.getElementById("set_comp_text").value = localStorage.set_comp_text || ""
+            document.getElementById("set_plug").checked = (localStorage.set_plug==="true")
+            document.getElementById("set_plug_text").value = localStorage.set_plug_text || "id=mldht&enableannounce=false"
+            document.getElementById("set_dnrate").checked = (localStorage.set_dnrate==="true")
+            document.getElementById("set_dnrate_text").value = localStorage.set_dnrate_text || "0"
+            document.getElementById("set_uprate").checked = (localStorage.set_uprate==="true")
+            document.getElementById("set_uprate_text").value = localStorage.set_uprate_text || "0"
+            if(ipport && apikey) {
+                document.getElementById("fetch_status").textContent = "🤔 Getting data..."
+                document.getElementById("fetch_status").style.color = "skyblue"
+                getData()
+            }else{
+                document.getElementById("searchreplace").style.display = "none"
+                document.getElementById("filterbox").style.display = "none"
+                document.getElementById("sec_table").style.display = "none"
+            }
+        </script>
+    </body>
+</html>
