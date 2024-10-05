@@ -144,14 +144,14 @@ As an example, to add a magnet URI from a browser the following could be used (o
 
 One of our users, Droo, has created an HTML page that uses the SimpleAPI to list your downloads and allow you to make various modifications to it:
 
-Version 1
+Version 1: Initial release
 
-[droo-simple-api-util.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util.html)
+Version 1.1.1: Added support for disabling mlDHT announces
 
-Version 1.1.1
+Version 1.2
 
-Added support for disabling mlDHT announces
+Added support for setting download upload/download speed limits
 
-[droo-simple-api-util_v1.1.1.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util_v1.1.1.html)
+[droo-simple-api-util_v1.2.html](https://raw.githubusercontent.com/wiki/BiglySoftware/BiglyBT/files/droo-simple-api-util_v1.2.html)
 
 Save the file as a local HTML file and then open it in your browser. Enter your API key and experiment.
