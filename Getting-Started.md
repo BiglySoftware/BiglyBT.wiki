@@ -4,7 +4,7 @@ BiglyBT is a highly configurable and powerful torrent client and has been active
 ### Downloading
 
 To download you need a torrent file, or a 'magnet link' (a link to the torrent file). The torrent file contains details of the download (which files it contains etc.) and instructions on how to find other peers to download from. If you already have a torrent file or magnet link then use the 'Open Torrents' button to add it to BiglyBT. If not then you can search using the 'Find Torrents' box at the top of BiglyBT, or by using your web browser etc. 
-See [Downloading](../Downloading)
+See [Downloading](Downloading)
 
 ### Seeding
 
