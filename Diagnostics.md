@@ -14,12 +14,6 @@ There is also a "slow UI" log in the logs directory. This captures events that h
 
 Refer to [[Performance-Tweaks]] for information on diagosing CPU/Memory issues.
 
-# Reporting Problems
-
-Issues can be reported by going to https://github.com/BiglySoftware/BiglyBT/issues - please search for existing information about your problem before raising a new issue.
-
-To help diagnose issues you can attach a 'debug.zip' file to your report, go to the Help menu in BiglyBT and select the menu option to generate debug information.
-
 # Internet issues when BiglyBT is running
 
 BiglyBT uses your internet extensively to operate, not just for downloading files but also for the decentralised features such as decentralise tracking, ratings/omments and swarm discoveries.
@@ -32,3 +26,11 @@ To reduce BiglyBT's network usage there are several things you can do - this wil
 * Limit the number of peer connections (Options->Transfer)
 * Make sure you haven't installed the 'I2P Helper' plugin - if you have then uninstall it (Tools->Plugins->Uninstallation Wizard)
 * Disable the 'Distributed Database' (DHT) under Options->Plugins->Distributed DB
+
+# Reporting Problems
+
+Issues can be reported by going to https://github.com/BiglySoftware/BiglyBT/issues - please search for existing information about your problem before raising a new issue.
+
+To help diagnose issues you can attach a 'debug.zip' file to your report, go to the Help menu in BiglyBT and select the menu option to generate debug information.
+
+For general discussion, rather than specific issues, please use reddit - https://www.reddit.com/r/BiglyBT/
