@@ -10,9 +10,9 @@ If this 'page' loads (if it doesn't load you will get an error such as 'connecti
 
 There is also a "slow UI" log in the logs directory. This captures events that have caused the UI to be slow to react and can reveal the underlying cause.
 
-# High CPU usage
+# High CPU or Memory usage
 
-Refer to [[Performance-Tweaks]] for information on diagosing CPU issues.
+Refer to [[Performance-Tweaks]] for information on diagosing CPU/Memory issues.
 
 # Reporting Problems
 
