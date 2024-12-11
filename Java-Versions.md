@@ -12,6 +12,10 @@ While newer versions of Java have exciting bling they also often deprecate featu
 
 * Version 18: The ability to officially add a DNS service provider has been re-introduced. From this version onwards the hack above is in theory no longer required. However the current implementation does still rely on this as the "correct" solution isn't backwardly compatible.
 
+* Version 22: The introduction of the "Foreign Function and Memory (FFM) API" starts to emit warnings about native libraries, at some point these will be enforced. To remove the warnings, and eventually avoid things breaking, you need to add
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`--enable-native-access=ALL-UNNAMED`
+
 ## Switching Versions
 
 If you want to switch to a version more recent than that shipped with BiglyBT (currently 8) then you will need to download and install it yourself. For example, Oracle builds are available here: https://www.oracle.com/java/technologies/downloads/ (see below for alternative vendors)
