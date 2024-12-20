@@ -5,6 +5,7 @@ There are some pages listed on the right and below, for example [Getting Started
 **2021/12/12: For information, BiglyBT is NOT affected by the "log4j" vulnerability [CVE-2021-44228](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-44228)**
 
 [All Trackers View](All-Trackers-View)<br>
+[Anonymous Downloading](Anonymous-Downloading)<br>
 [Beta Program](Beta-Program)<br>
 [Command Line Options](Command-Line-Options)<br>
 [Dashboard](Dashboard)<br>
