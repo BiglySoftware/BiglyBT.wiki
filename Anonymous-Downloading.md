@@ -10,4 +10,6 @@ The I2P plugin allows BiglyBT to communicate with I2P trackers (tracker URLs tha
 
 The Tor plugin allows BiglyBT to communicate with Tor trackers (tracker URLs that have a domain ending in ".onion") and Tor peers (Tor peers returned from Tor trackers)
 
+What BiglyBT can't do is magically use I2P/Tor to connect to public peers, they can only connect to I2P/Tor peers. This is where most people say "oh, that's rubbish, I wanted to download a public torrent anonymously" and go on their merry way.
+
 Downloads in BiglyBT have a "Privacy" setting that dictates which of the three networks are permitted to be used with the download. 
