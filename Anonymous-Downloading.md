@@ -2,7 +2,7 @@ A lot of users like the idea of being able to download anonymously, whether for 
 
 BiglyBT is a general purpose torrent client with many features. Amongst these features is the ability to connect to/use the I2P and Tor networks.
 
-Before going any further it needs to be said that **BiglyBT doesn't make any guarantees regarding anonymous downloading**. There may be bugs or design errors in BiglyBT that break anonymity. There may be similar in I2P and Tor. If your anonymity being circumvented is something that would concern you then don't use BiglyBT.
+Before going any further it needs to be said that **BiglyBT doesn't make any guarantees regarding anonymous downloading**. There may be bugs or design errors in BiglyBT that break anonymity. There may be similar in I2P and Tor. If your anonymity being circumvented is something that would concern you then **don't use BiglyBT**.
 
 BiglyBT splits things into networks, the public (or "clear") net, I2P and Tor. If you want to use I2P the minimum you need to do is install the "I2P Helper Plugin" and read [I2P](I2P) page. Likewise with Tor, you need to install the "Tor Helper Plugin".
 
