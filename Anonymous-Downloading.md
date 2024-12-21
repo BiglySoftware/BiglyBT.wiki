@@ -10,7 +10,9 @@ The I2P plugin allows BiglyBT to communicate with I2P trackers (tracker URLs tha
 
 The Tor plugin allows BiglyBT to communicate with Tor trackers (tracker URLs that have a domain ending in ".onion") and Tor peers (Tor peers returned from Tor trackers)
 
-What BiglyBT can't do is magically use I2P/Tor to connect to public peers, it can only connect to I2P/Tor peers. This is where most people say "oh, that's rubbish, I wanted to download a public torrent anonymously" and go on their merry way.
+**What BiglyBT can't do is magically use I2P/Tor to connect to public peers**, it can only connect to I2P/Tor peers. This is where most people say "oh, that's rubbish, I wanted to download a public torrent anonymously" and go on their merry way.
+
+BiglyBT also can't connect to a public/clearnet tracker over I2P/Tor. If it could it would only receive public peer IP addresses anyway which if connected to would reveal your public address anyway.
 
 Downloads in BiglyBT have a "Privacy" setting that dictates which of the three networks are permitted to be used with the download. Once a download is active in BiglyBT it is unadvisable to change its privacy setting as this can permit cross-network correlation (see [I2P](I2P)). So it is best to either set the privacy settings in the "open torrent options" dialog (set "Options->Files [Default Directory Options]: When opening a torrent, show options dialog:" to "every time"). Alternatively set "Options->Files->Torrents: By default add new torrents in a stopped state" to true to ensure that newly added downloads aren't started.
 
