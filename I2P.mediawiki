@@ -8,6 +8,12 @@ There are also overheads associated with running the I2P network itself so you w
 
 The default bandwidth available for I2P to use is limited - you will probably want to consider updating the limits in the plugin configuration options. There is also the option to link the I2P limits to the overall BiglyBT limits.
 
+==Is It Working?==
+
+Once the plugin is installed you will see an I2P icon in the status bar. If you hover your mouse over this you will see a tooltip giving the status of I2P. If things are working then you should see a status of something like "Accepting Most Tunnels" and an upload/download speed of a least a few KB/sec. More information is display in the log view, go to View->Log Views->I2P Helper to see this.
+
+Another thing to check is the liveness of the various I2P DHTs. Double-click the status bar icon to open the I2P Helper statistics view. The "Mix DHT Stats" tab on the left should be selected. Look at the "General" area top left. The "Users" field should show several thousand. The "Live" contacts field should show something > 50. Below this the "Transport Details" should show activity both "in" and "out" (particularly "in", if there is only "out" traffic then this means you are not in contact with any other DHT peers)
+
 ==Controlling Bandwidth==
 
 The bandwidth controls configurable via the plugin configuration page affect the overall I2P bandwidth usage, not that for uploading and downloading torrents (I2P has network overheads as discussed above and also to participate in the I2P network you must donate some of your bandwidth to other peer's tunnels.)
