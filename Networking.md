@@ -24,6 +24,8 @@ https://en.wikipedia.org/wiki/Universal_Plug_and_Play
 
 ## Manual Forwarding
 
+Connect to your router and configure it - you will need manufacturer specific instructions on how to do this.
+
 ## Carrier-grade NAT (CGNAT)
 
 https://en.wikipedia.org/wiki/Carrier-grade_NAT
