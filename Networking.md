@@ -18,9 +18,13 @@ There are many possible reasons for things not working. Your ISP might not allow
 
 For two peers to communicate at least one of them needs to be able to receive an incoming connection (ignoring hole punching covered below) - even if a peer can't connect to you, you will still be able to connect to it. Given that peer connections are bi-directional (they allow both upload and download). then generally speaking things still work, you just end up making outgoing connections to other peers. It is possible your downloads will be slower and you may not seed as effectively, but things will work.
 
+The port number used for incoming connections is configured under "Options->Connection: Incoming TCP / UDP listen port", or "Options->Connection: Incoming TCP listen port" for more advanced users.
+
 ## UPnP
 
 https://en.wikipedia.org/wiki/Universal_Plug_and_Play
+
+UPnP can be used to automatically open the required incoming port, as long as you have a router that supports it. Most modern routers do have this as an option but it is most likely disabled by default so you need to enable it. In the early days of support routers often had it enabled by default but various security concerns have led to this no longer being the case. Before enabling it you should research the feature and ensure you are happy with the consequences of doing so.
 
 ## Manual Forwarding
 
