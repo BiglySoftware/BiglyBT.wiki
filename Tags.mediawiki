@@ -218,6 +218,7 @@ trackerSeeds( source ) - seeds reported by the source (as above)
 
 pluginOption( plugin_id, attribute_name ) - supports attribute (boolean) "enableannounce" for plugin ids "dht", "mldht" or "i2p".
 
+isFriendFP() - is the download marked as first-priority due to friend interest (Since 3701)
 </pre>
 
 Defined constants:
@@ -243,7 +244,7 @@ true: boolean - only use for this is when used alone to create a tag with all do
 seeding_for: numeric - seconds download has been seeding for
 downloading_for: numeric - seconds download has been downloading for
 last_active/last_xfer: numeric - seconds since the download last uploaded or downloaded data (note this differs from the "last active" library column - this is actually "last queued")
-last_queued: numeric - seconds since the download was last queued (Since 3601)
+last_queued: numeric - seconds since the download was last queued
 swarm_merge_bytes: numeric - number of bytes swarm merged
 resume_in: numeric - number of seconds until a pause-for... download is resumed
 min_of_hour: numeric - minute of the hour: 0 -> 59
@@ -286,7 +287,7 @@ session_age: numeric - seconds since the torrent was most recently started in th
 my_rating: numeric - personal rating value as assigned in the Rating & Comments plugin column.
 moc_path: string - effective "move on complete" path, "" if none.
 trackers: String[] - tracker names (host+[":"port]) in the torrent for use with 'matches' and 'contains' functions.
-position: numeric - download index/position in the library. Complete and Incomplete are numbered separately from 1. Since 3601_B27.
+position: numeric - download index/position in the library. Complete and Incomplete are numbered separately from 1.
 </pre>
 
 Comments can be included in the constraints. Whole line comments can be prefixed by #, // can be used for trailing comments and /* ... */ for arbitrary embedded comments. For example
