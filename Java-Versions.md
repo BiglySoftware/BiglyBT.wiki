@@ -22,6 +22,8 @@ If you want to switch to a version more recent than that shipped with BiglyBT (c
 
 Simply installing a newer version won't in general cause BiglyBT to use it. If you select the "About" menu item then a window is opened that shows the current Java version and install location in the "System" area. You may need to rename or delete the existing Java version to cause BiglyBT to use your installed version (obviously when BiglyBT isn't running!). For example, on Windows BiglyBT will usually install a Java 8 runtime in "C:\Program Files\BiglyBT\jre". BiglyBT will continue to use this runtime unless you rename/delete it.
 
+Note that for Windows there is an alternative installer included within each release's assets for Java 8 and a more recent one - see https://github.com/BiglySoftware/BiglyBT/releases
+
 ## Vendors
 
 https://www.oracle.com/java/
