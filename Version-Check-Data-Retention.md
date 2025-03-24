@@ -7,8 +7,8 @@ BiglyBT contacts a version server periodically to check its update status - the 
 To do so various details of the user's installation are sent to the server.
 
 * OS name, version, architecture (for update check)
-* time since last version check
-* Java version, vendor, memory setting (to check with Java versions need support, whether default memory settings are good and to correctly update SWT)
+* time since last version check (to manager version server load)
+* Java version, vendor, memory setting (to check which Java versions need support, whether default memory settings are good and to correctly update SWT)
 * plugin list (for plugin update check)
 * SWT version, platform (for SWT update check)
 * main window size (to help us make sure the UI fits within the vast majority of window sizes)
