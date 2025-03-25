@@ -84,7 +84,7 @@ Supported attributes:
 
 * datapath: value=absolute file path for the file's data
 * skipped: whether the file is downloaded or not; value true/false
-* priority: value=numeric file priority
+* priority: value=numeric file priority, positive or negative (note that in the UI "low"==-1, "normal"=0, "high"=1)
 
 #### Add a Download ####
 
