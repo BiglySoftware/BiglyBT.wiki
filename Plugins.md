@@ -41,6 +41,19 @@ To set a download's networks (valid networks are "Public", "I2P" and "Tor"):
 
 `method=setnetworks&hash=<download hash>&networks=<comma separated network list>`
 
+#### Set Peer Sources (Since 3803_B12)
+
+To set a download's peer sources (valid sources are "Tracker", "DHT", "PeerExchange", "Plugin", "Incoming" and "HolePunch"):
+
+`method=setpeersources&hash=<download hash>&peersources=<comma separated peer sources list>`
+
+You can prefix a peer source with "+" or "-" to add to/remove from the existing set. For example, to remove DHT and Peer Exchange you would use
+
+`...&peersources=-DHT,-PeerExchange`
+
+Note also that you must URLEncode "+" as "%2B" and you should also really encode "," as "%2C"
+
+
 #### Set a Download's Attributes
 
 For simple attributes this method can be used:
