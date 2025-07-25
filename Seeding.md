@@ -20,6 +20,12 @@ Seeds that are not yet scheduled to become active will be shown as 'Queued'
 
 You can see the assigned seeding rank by hovering your mouse over the 'Status' column or enabling the 'Seeding Rank' column by right-clicking on the table header and selecting 'column setup'
 
+### Super-Seeding
+
+This mode is only of use under a very specific circumstance - you are the initial seed of a torrent and there are lots of peers trying to download from you. It is not of any use as a general seeding option so don't enable it unless you understand how it works.
+
+When super-seeding is enabled your peer lies to the swarm about what pieces of the download it has. It tells different peers that it has different pieces available. This allows BiglyBT to control which pieces a peer asks for and eliminates the chance that multiple peers will ask for the same piece. The advantage of this is that it allows BiglyBT to distributes the initial pieces into the swarm as efficiently as possible by preventing dupicate uploads.
+
 ### Increasing Seeding Speeds
 
 If you are connected to lots of incomplete peers and yet you are uploading slowly you might want to increase the number of "upload slots" per torrent, either globally (under Options->Transfer) or on a per-torrent basis via the torrent's options. The BitTorrent protocol limits the number of peers that can be uploaded to at any given time in order to avoid uploading to lots of peers but individually at a slow speed. This is because for overall swarm speed it is important to transfer pieces (chunks of the files) quickly to other peers as they can't start redistributing the data until the entire piece has been received.
