@@ -48,6 +48,8 @@ In the Statistics view there is a "Transfers" tab. On the right there is a graph
 
 These were introduced in BiglyBT 2.7 and are designed to help with the specific case of private trackers that track the amount of time that a torrent is actively seeding regardless of whether actually uploading or not. In many cases such trackers have an abundance of seeds and very few incomplete peers. Under pre-2.7 circumstances this would leave your seeds in a 'queued' state reporting '0 peers' as the reason. Light Seeding addresses this by placing such seeds into an active state while using the absolute minimum of resources.
 
+Note that as this requires the torrent to be reporting '0 peers' then you need to have this enabled via the option "Options->Queue->Seeding->Ignore Rules [Ignore Rules]: Ignore torrents with 0 peers"
+
 Light-seeding can be enabled overall via Options->Queue->Seeding settings. It can also be enabled/disabled on a per-tracker basis by using the View->All Trackers view - there is a right-click opion to do so.
 
 ### Debug
