@@ -27,6 +27,20 @@ To reduce BiglyBT's network usage there are several things you can do - this wil
 * Make sure you haven't installed the 'I2P Helper' plugin - if you have then uninstall it (Tools->Plugins->Uninstallation Wizard)
 * Disable the 'Distributed Database' (DHT) under Options->Plugins->Distributed DB
 
+# BiglyBT Fails to Start
+
+If BiglyBT fails to start (you attempt to start it and nothing happens or it appears to start and then vanishes) then you need to start it with a console visible to grab some diagnostics. On Windows this is done by finding "BiglyBT-console.exe" (usually in C:\Program Files\BiglyBT) and launching this instead of "BiglyBT.exe". This will generate diagnostics in a command window. If this window itself disappears then start a command prompt (via "cmd.exe"), navigate to the BiglyBT folder ("cd C:\Program Files\BiglyBT" and "enter") and run it manually (type "BiglyBT-console.exe" and then "enter")
+
+Then inspect the logging for anything suspicious.
+
+## Incorrect Java Version
+
+Look for something like
+
+`Caused by: java.lang.UnsupportedClassVersionError: org/eclipse/swt/graphics/Device has been compiled by a more recent version of the Java Runtime`
+
+If you see this check out https://github.com/BiglySoftware/BiglyBT/issues/3508
+
 # Reporting Problems
 
 Issues can be reported by going to https://github.com/BiglySoftware/BiglyBT/issues - please search for existing information about your problem before raising a new issue.
