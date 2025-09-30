@@ -112,7 +112,7 @@ hasTag( "documentary" ) || hasTag( "book" )
 
 Defined functions:
 
-<pre>
+<code>
 hasTag( "<tag_name>") - does the download have tag <tag_name> assigned; does the download have peers that are a member of peer-set <tag_name>
 
 hasTagGroup( "<group_name>") - does the download have tag with a group of <group_name> assigned
@@ -154,7 +154,9 @@ matches( s, regexp[, flags] ) - does string s match regular expression. Default 
  See https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html for more details
 
 hoursToSeconds/htos/h2s( numeric) - convert hours to seconds
+
 daysToSeconds/dtos/d2s( numeric) - convert days to seconds
+
 weeksToSeconds/wtos/w2s( numeric) - convert weeks to seconds
 
 getConfig( c ) can be used to access configuration variables. Currently the following are supported:
@@ -192,8 +194,11 @@ tagPosition( "<tag_name>" [,sort] ) - position of the download in the named tag,
 timeToElapsed( time ) - convert a time value into elapsed seconds since the present.
 
 toMB( numeric )  - convert a number to MB (1000*1000).
+
 toMiB( numeric ) - convert a number to MiB (1024*1024)
+
 toGB( numeric )  - convert a number to GB (1000*1000*1000).
+
 toGiB( numeric ) - convert a number to GiB (1024*1024*1024).
 
 countTrackers() - number of trackers defined for the download (0 for decentralised torrents)
@@ -203,23 +208,22 @@ minus( numeric, numeric ) - subtract two numbers.
 mult( numeric, numeric ) - multiply two numbers.
 div( numeric, numeric ) - divide two numbers.
 rem( numeric, numeric ) - remainder of dividing two numbers.
-
     The above can more naturally be denoted via +, -, *, / and %
 
 min( numeric, numeric ) - minimum of two numbers.
 max( numeric, numeric ) - maximum of two numbers.
 
 ifThenElse( boolean, expr, expr ) - implements the usual semantics of if-then-else.
-
     The above can also be expressed using the "a?b:c" notation.
 
 trackerPeers( source ) - peers reported by the source ( current only DHT sources are supported - "BiglyBTDHT","mlDHT", "I2PDHT" ).
+
 trackerSeeds( source ) - seeds reported by the source (as above)
 
 pluginOption( plugin_id, attribute_name ) - supports attribute (boolean) "enableannounce" for plugin ids "dht", "mldht" or "i2p".
 
 isFriendFP() - is the download marked as first-priority due to friend interest (Since 3701)
-</pre>
+</code>
 
 Defined constants:
 
@@ -232,63 +236,115 @@ min64 - numeric, minimum 64-bit integer
 
 Defined variables:
 
-<pre>
+<code>
 Note - Suffixes can be added to numeric constants for file sizes - MB, Mib etc.
 
 share_ratio: float - download's share ratio (Integer.MAX_VALUE or ∞ if no download)
+
 target_ratio: float - download's target share ratio (download specific value if set, default otherwise)
+
 name: string - download's name
+
 age: numeric - seconds since download was added
+
 percent: float - percentage completed
+
 true: boolean - only use for this is when used alone to create a tag with all downloads
+
 seeding_for: numeric - seconds download has been seeding for
+
 downloading_for: numeric - seconds download has been downloading for
+
 last_active/last_xfer: numeric - seconds since the download last uploaded or downloaded data (note this differs from the "last active" library column - this is actually "last queued")
+
 last_queued: numeric - seconds since the download was last queued
+
 swarm_merge_bytes: numeric - number of bytes swarm merged
+
 resume_in: numeric - number of seconds until a pause-for... download is resumed
+
 min_of_hour: numeric - minute of the hour: 0 -> 59
+
 hour_of_day: numeric - hour of the day: 0 -> 23
+
 day_of_week: numeric - day of the week: 1=Sunday, 2=Monday etc.
+
 seed_count: numeric - number of seeds
+
 peer_count: numeric - number of peers
+
 seed_peer_ratio: float - ratio of seeds to peers (Integer.MAX_VALUE or ∞ if no peers)
+
 tag_age: numeric - seconds since download was assigned to the tag (NOT reset on removal from the tag)
+
 completed_age: numeric - seconds since download completed
+
 peer_max_completion: float - maximum completion of connected peers
+
 leech_max_completion : float - maximum completion of connected leechers (i.e. seeds are ignored)
+
 peer_average_completion: float - average completion of connected peers and ourselves 
+
 size, size_mb, size_gb: numeric - size of torrent file in bytes/MiB/GiB (binary - use suffixes for more control)
+
 file_count: numeric - number of files in the download
+
 file_count_selected: numeric - number of files selected for download
+
 file_names: String[] - file names in torrent - for use with 'matches' and 'contains' functions
+
 availability: float - availability of the download
+
 up_idle: numeric - seconds since data last uploaded (Long.MAX_VALUE if never uploaded)
+
 down_idle: numeric - seconds since data last downloaded (Long.MAX_VALUE if never downloaded)
+
 downloaded: numeric - number of verified data bytes downloaded
+
 uploaded: numeric - number of data bytes uploaded
+
 remaining: numeric - number of bytes remaining to be downloaded
+
 save_path: String - download's save location
+
 save_folder: String - parent folder of save_path
+
 max_up : numeric - download's maximum upload limit. -1: disabled, 0: unlimited, >0: speed in bytes-per-second
+
 max_down: numeric - download's maximum download limit - see max_up for details.
+
 file_names_selected: String[] - file names in torrent selected for download - for use with 'matches' and 'contains' functions
+
 file_exts: String[] - file name extensions in torrent - for use with 'matches' and 'contains' functions
+
 file_exts_selected: String[] - file name extensions in torrent selected for download - for use with 'matches' and 'contains' functions
+
 torrent_type: numeric - 1=v1; 2=hybrid; 3=v2
+
 file_paths: String[] - absolute paths of files in torrent
+
 file_paths_selected: String[] - absolute paths of files in torrent selected for download
+
 tag_names: String[] - download's assigned tags - for use with 'matches' and 'contains' functions
+
 tracker_status: String - overall tracker status
+
 full_copy_seen: time - time at which a full copy was last seen (i.e. a seed was connected to). <0: never; current time: last know status was good; prior time: the time at which the download transitioned from having a connected seeds to not having a connected seed. Note that this is generally NOT useful for completed downloads as connections to seeds will normally not occur.
+
 down_speed: numeric - download speed in bytes-per-second, average over last minute.
+
 up_speed: numeric - uploadspeed in bytes-per-second, average over last minute.
+
 session_age: numeric - seconds since the torrent was most recently started in the current session.
+
 my_rating: numeric - personal rating value as assigned in the Rating & Comments plugin column.
+
 moc_path: string - effective "move on complete" path, "" if none.
+
 trackers: String[] - tracker names (host+[":"port]) in the torrent for use with 'matches' and 'contains' functions.
+
 position: numeric - download index/position in the library. Complete and Incomplete are numbered separately from 1.
-</pre>
+</code>
 
 Comments can be included in the constraints. Whole line comments can be prefixed by #, // can be used for trailing comments and /* ... */ for arbitrary embedded comments. For example
 
