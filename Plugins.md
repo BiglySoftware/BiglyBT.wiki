@@ -41,7 +41,7 @@ To set a download's networks (valid networks are "Public", "I2P" and "Tor"):
 
 `method=setnetworks&hash=<download hash>&networks=<comma separated network list>`
 
-#### Set Peer Sources (Since 3803_B12)
+#### Set Peer Sources
 
 To set a download's peer sources (valid sources are "Tracker", "DHT", "PeerExchange", "Plugin", "Incoming" and "HolePunch"):
 
@@ -68,8 +68,8 @@ Supported attributes:
 * torrentname: name of the torrent
 * usercomment: user comment
 * ipfilterenable: whether or not the download's IP filter is enabled; value=true/false
-* uploadspeedlimit: rate in bytes/sec, -1=disabled, 0=unlimited. Since 3701_B02
-* downloadspeedlimit: rate in bytes/sec, -1=disabled, 0=unlimited. Since 3701_B02
+* uploadspeedlimit: rate in bytes/sec, -1=disabled, 0=unlimited.
+* downloadspeedlimit: rate in bytes/sec, -1=disabled, 0=unlimited.
 * pluginoption: value=URL Encoded list of parameters: id=pluginid, enableannounce=true/false. Currently only defined for the "mldht" plugin. Example usage `...&name=pluginoption&value=id%3Dmldht%26enableannounce%3Dfalse`
    
 
@@ -109,17 +109,21 @@ Note that the file/magnet/url parameter names are synonymous, any of them can be
 
 #### List Download History 
 
-`method=listdownloadhistory` Since 3601_B18
+`method=listdownloadhistory`
 
 #### List Archived Downloads
 
-`method=listarchiveddownloads` Since 3601_B21
+`method=listarchiveddownloads`
 
 #### Raise an Alert
 
 To raise an alert against a download: (details is optional)
 
 `method=alert&caption=<caption>&type=<info|error>&details=<extra information>`
+
+#### Restart, Shutdownor Update BiglyBT (Since 3901_B09)
+
+`method=restart|shutdown|update`
 
 #### Invocation from Tags
 
