@@ -121,7 +121,7 @@ To raise an alert against a download: (details is optional)
 
 `method=alert&caption=<caption>&type=<info|error>&details=<extra information>`
 
-#### Restart, Shutdownor Update BiglyBT (Since 3901_B09)
+#### Restart, Shutdown or Update BiglyBT (Since 3901_B09)
 
 `method=restart|shutdown|update`
 
