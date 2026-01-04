@@ -10,6 +10,8 @@ If this 'page' loads (if it doesn't load you will get an error such as 'connecti
 
 There is also a "slow UI" log in the logs directory. This captures events that have caused the UI to be slow to react and can reveal the underlying cause.
 
+Another way of getting a thread dump is to install VisualVM (https://visualvm.github.io/download.html), connect to the running BiglyBT process by double-clicking the entry under the "Local" heading in the sidebar, selecting the "Threads" tab on the right and then hitting the "Thread Dump" button on the far right of the view.
+
 # High CPU or Memory usage
 
 Refer to [[Performance-Tweaks]] for information on diagosing CPU/Memory issues.
