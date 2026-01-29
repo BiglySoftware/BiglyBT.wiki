@@ -1,3 +1,25 @@
+# Interface Bindings
+
+Your computer can have multiple IPv4/IPv6 addresses assigned across one of more network interfaces. You can view the ones that BiglyBT detects by going to the Configuration and selecting Connection->Advanced Network Settings (note that setting your Mode to intermediate/advanced is advisable in order to see more options). 
+
+If you have a simple network setup then generally nothing needs to be configured here. However, if you need to restrict the addresses used by BiglyBT then you can use the "Bind to local address or interface" setting here to do so.
+
+Examples include selecting a specific IPv6 address to use (in the presence of one or more "temporary" ones) and restricting traffic to a VPN adapter.
+
+# VPNs
+
+Generally speaking VPNs come with some advice on how to configure them for use with applications such as BiglyBT so use that documentation and their support as much as possible. 
+
+What follows is a selection of VPN related issues that you might encounter.
+
+### Incorrect Automatic Bindings
+
+BiglyBT attempts to recognise when you have a VPN running and if so it will suggest that you bind to the VPN interface. If you accept then the configuration will be updated as required. This works well until, say, the VPN changes the network interfaces that it uses, or perhaps you switch VPNs. In this case you can be left with an incorrect binding that can prevent BiglyBT from working correctly. If nothing seems to be working then check the "Routing" icon in the BiglyBT status bar - this shows as yellow or red if binding issues are detected. 
+
+### IPv4/IPv6 Network Stack Issues
+
+Java can support dual stack or separate stacks for IPv4/IPv6 support. Some VPNs (e.g. ProtonVPN) can fail with bind errors if the dual stack is selected. The solution is to set the IPv4 stack as preferred, see below.
+
 # IPv4
 
 ## Setting IPv4 Stack as Preferred
