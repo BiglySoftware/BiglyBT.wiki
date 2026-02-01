@@ -24,7 +24,7 @@ Java can support dual stack or separate stacks for IPv4/IPv6 support. Some VPNs 
 
 ## Setting IPv4 Stack as Preferred
 
-Java versions up to 17 supported setting this from within BiglyBT. Unfortunately beyond this version this isn't possible and you need to do this by setting a system property on startup. The property setting is
+Java versions up to 17 supported setting this from within BiglyBT (see `Options->Connection->Advanced Network Settings: Prefer IPv4 stack`) . Unfortunately beyond this version this may not be possible, if the option above is missing you need to do this by setting a system property on startup. The property setting is
 
 `-Djava.net.preferIPv4Stack=true`
 
@@ -40,7 +40,7 @@ You can disable the detection of this in BiglyBT via the 'Advanced Network Setti
 
 ## Setting IPv6 Addresses as Preferred
 
-Java versions up to 17 supported setting this from within BiglyBT. Unfortunately beyond this version this isn't possible and you need to do this by setting a system property on startup. The property setting is
+Java versions up to 17 supported setting this from within BiglyBT (see `Options->Connection->Advanced Network Settings: Prefer IPv6 addresses when both IPv6 and IPv4 are available`) . Unfortunately beyond this version this may not be possible, if the option above is missing in BiglyBT you need to do this by setting a system property on startup. The property setting is
 
 `-Djava.net.preferIPv6Addresses=true`
 
