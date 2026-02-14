@@ -99,6 +99,19 @@ Supported attributes:
 * skipped: whether the file is downloaded or not; value true/false
 * priority: value=numeric file priority, positive or negative (note that in the UI "low"==-1, "normal"=0, "high"=1)
 
+#### Rename a Download ####
+
+You can rename a download's display name, save path and torrent name:
+
+`method=renamedownload&hash=<download hash>&from=<from pattern>&to=<replacement>[&options=<options>]`
+
+where:
+* from pattern: a regular expression, see [Regular Expressions](Regular-Expressions)
+* replacement: replacement text, can be empty to remove matches. Supports $1 etc for capture groups
+* options: an optional string containing 'display', 'data', 'torrent' to select what is renamed
+
+If no options are supplied then everything is renamed.
+
 #### Add a Download ####
 
 You can add a download from a torrent file, magnet URI or torrent download URL using
