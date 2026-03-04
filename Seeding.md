@@ -62,6 +62,6 @@ The 'Seeding Rank' column tooltip will be augmented with useful information.
 
 Note that this option does use quite a bit of resource so disable it when not required.
 
-##HTTP Seeding
+## HTTP Seeding
 
 dopdop
