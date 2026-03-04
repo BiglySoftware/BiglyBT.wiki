@@ -71,3 +71,20 @@ HTTP Seeds are identified in the torrent file as a separate entry - the creator 
 There are two different styles of HTTP Seeds and there is some confusion around naming. The webseed (or GetRight) format (https://www.bittorrent.org/beps/bep_0019.html) supports HTTP/FTP and works against standard HTTP/FTP servers. The "HTTP seed" format (https://www.bittorrent.org/beps/bep_0017.html) uses a custom, piece based protocol and therefore requires a special server implementation.
 
 BiglyBT supports both styles, both as client and server.
+
+### Client
+
+Client side (i.e. downloading from an HTTP Seed) requires no configuration, it works automatically. HTTP Seeds can be seen in the "Sources" sub-tab for a download. When you are connected to one it appears as a peer with a distinctive client name. There is a small amount of configuration available under "Options->Connection [Web/HTTP Seeds["
+
+### Server
+
+This is only relevant if you are creating your own torrents and distributing them yourself, not a common situation.
+
+Configuration to enable this is under "Options->Connection [HTTP]: Support for HTTP seeding". You need to specify a port for the HTTP Seeding server to use and arrange for the necessary port forwarding to allow external peers to connect to it. You also need a static IP address or a dynamic DNS host name to allow you to construct a reliable HTTP Seeding URL.
+
+When you create a torrent there is an option to provide HTTP Seeds. There you will enter the appropriate seed URL. 
+
+* For webseed (GetRight) style seeds enter "http://your.host.name:http_seeding_port/files/"
+* For "HTTP Seed" style enter "http://your.host.name:http_seeding_port/webseed"
+
+The first style (GetRight) is generally preferred. Don't use both concurrently.
