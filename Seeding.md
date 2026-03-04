@@ -64,4 +64,10 @@ Note that this option does use quite a bit of resource so disable it when not re
 
 ## HTTP Seeding
 
-dopdop
+HTTP Seeding refers to the act of downloading/uploading data over the HTTP(S) or, indeed, FTP, protocols rather than using the bittorrent protocol. As the main point of a bittorrent client like BiglyBT is to use the bittorrent protocol you can see that this is generally used as a backup way of seeding files that have few or no bittorrent peers. The feature is rarely used although notably the Internet Archive widely uses it as it has a huge array of rarely accessed content.
+
+HTTP Seeds are identified in the torrent file as a separate entry - the creator of the torrent soley decides whether to include HTTP Seeds.
+
+There are two different styles of HTTP Seeds and there is some confusion around naming. The webseed (or GetRight) format (https://www.bittorrent.org/beps/bep_0019.html) supports HTTP/FTP and works against standard HTTP/FTP servers. The "HTTP seed" format (https://www.bittorrent.org/beps/bep_0017.html) uses a custom, piece based protocol and therefore requires a special server implementation.
+
+BiglyBT supports both styles, both as client and server.
