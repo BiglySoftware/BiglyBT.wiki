@@ -74,7 +74,7 @@ BiglyBT supports both styles, both as client and server.
 
 ### Client
 
-Client side (i.e. downloading from an HTTP Seed) requires no configuration, it works automatically. HTTP Seeds can be seen in the "Sources" sub-tab for a download. When you are connected to one it appears as a peer with a distinctive client name. There is a small amount of configuration available under "Options->Connection [Web/HTTP Seeds["
+Client side (i.e. downloading from an HTTP Seed) requires no configuration, it works automatically. HTTP Seeds can be seen in the "Sources" sub-tab for a download. When you are connected to one it appears as a peer with a distinctive client name. There is a small amount of configuration available under "Options->Connection [Web/HTTP Seeds]"
 
 ### Server
 
@@ -84,7 +84,10 @@ Configuration to enable this is under "Options->Connection [HTTP]: Support for H
 
 When you create a torrent there is an option to provide HTTP Seeds. There you will enter the appropriate seed URL. 
 
-* For webseed (GetRight) style seeds enter "http://your.host.name:http_seeding_port/files/"
+* For webseed (GetRight) style seeds enter "http://your.host.name:http_seeding_port/files/urlencoded-torrent-hash/"
+
+> You will notice the "urlencoded-torrent-hash" is required but the hash isn't known until the torrent is created... So you will need to modify the seed after creating the torrent via right-click->Tracker/Torrent->Edit HTTP Seeds
+
 * For "HTTP Seed" style enter "http://your.host.name:http_seeding_port/webseed"
 
 The first style (GetRight) is generally preferred. Don't use both concurrently.
