@@ -61,3 +61,7 @@ If you are unsure as to how a particular seeding rank is being arrived at then y
 The 'Seeding Rank' column tooltip will be augmented with useful information.
 
 Note that this option does use quite a bit of resource so disable it when not required.
+
+==HTTP Seeding==
+
+dopdop
