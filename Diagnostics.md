@@ -50,3 +50,35 @@ Issues can be reported by going to https://github.com/BiglySoftware/BiglyBT/issu
 To help diagnose issues you can attach a 'debug.zip' file to your report, go to the Help menu in BiglyBT and select the menu option to generate debug information.
 
 For general discussion, rather than specific issues, please use reddit - https://www.reddit.com/r/BiglyBT/
+
+# BiglyBT Disappears
+
+Below is some older information regarding program crashes that may still be of relevance:
+
+If you find that BiglyBT keeps crashing, it may be because something is wrong with BiglyBT , or something external is making it crash. Look at the suggestions below first to see if any of the below applications are causing BiglyBT to crash. 
+
+Known Causes
+
+
+### SWT Browser Issues
+
+BiglyBT has logic to analyse crash dumps for evidence of them being caused by an internal browser error. If so then use of the internal browser within BiglyBT is automatically disabled. 
+
+To re-enable the internal browser when BiglyBT  is running do the following:
+
+Ensure your user 'Mode' is set to 'Advanced': Tools->Options->Mode
+Go to Tools->Options->Interface->Display, look for the 'Internal Browser' section towards the bottom and deselect the 'disable internal browser' checkbox and restart.
+
+## Debug Procedure
+If you want to file a bug report then please include the hs_err_pid<nnn>.log file.
+
+Check hs_err_pid<nnn>.log files, these may be in the BiglyBT program directory or in %user%\local\temp. These files are created by java system as java crash logs. It is possible that it will help you identifying the cause of the crash.
+The key part is looking for the java/DLL call stack thread leading to the crash. There should be something like:
+
+    JRE version: OpenJDK Runtime Environment (8.0_382-b05)
+    Java VM: OpenJDK 64-Bit Server VM (25.382-b05 mixed mode linux-amd64 compressed oops)
+    Problematic frame:
+    C Flash.ocx+0x54377
+
+In the example's case the crash is caused by Adobe Flash player (used for displaying BiglyBT media browsing experienece through embedded IE components.)
+Identify the failing DLL. Consider removing the problematic application to see if that would help.
