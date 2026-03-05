@@ -78,3 +78,7 @@ https://en.wikipedia.org/wiki/Carrier-grade_NAT
 
 https://en.wikipedia.org/wiki/Hole_punching_(networking)
 
+
+## Advanced Network Settings
+
+here we are!
