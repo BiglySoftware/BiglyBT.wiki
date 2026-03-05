@@ -81,4 +81,21 @@ https://en.wikipedia.org/wiki/Hole_punching_(networking)
 
 ## Advanced Network Settings
 
-here we are!
+* Max simultaneous outbound connections attemptsThis options set limits how many connection attempts can be "half-open" simultaneously.
+* Bind to local IP This option allows you to bind BiglyBT to a specfic IP address and thus a (virtual) network device. This may be useful if you have multiple internet connections. It can be used with the [multi-instance](Commandline_options) flag and the LAN peer finder plugin to run multiple BiglyBT instances to use more than one line for downloading. VPN clients can be used to create a separate virtual network device, such as VyprVPN which creates a new Local Area Connection with the Device Name: TAP-Windows Adapter V9 (as of this writing). Using the local IP address from or the name of this adapter with the bind setting will force traffic through that adapter; when the adapter is later disabled, traffic will cease. Using the network name is more effective as many VPN clients have dynamic IPs assigned each time you connect, however, a quirk has been found in that the name should be made all lower case to work properly. This section needs more details and examples.
+* Bind to local Port This sets outgoing connections to a fixed source port. This can be used with [full cone NAT](#Different_types_of_NAT) routers to reduce the number of NAT table entries and thus prevent crashes on some router models. When the outgoing port is bound to the same as the incoming port that might even solve [NAT problems](NAT_problem) on full cone NAT routers.
+Note: Binding to the same port as the incoming port works under Windows 2k and greater only. Unix users should use a different port. It's not working at all under Mac OS X.
+* Line maximum transmission Unit The greatest amount of data or "packet" size that can be transferred in one physical frame on a network.
+* Socket SO_SNDBUF size The TCP window size is implemented by send and receive buffers on each end of the connection. To set these buffers, the SO_SNDBUF and SO_RCVBUF fields need so be changed (KB).
+* Socket SO_RCVBUF size see Socket SO_SNDBUF size
+* Outgoing packet type-of-service Sets traffic class / type-of-service (TOS) field in the IP header for outgoing packets.
+BiglyBT leaves this unset by default, meaning the defaults for the underlying OS are used.
+Example values are:
+0x02 for IPTOS_LOWCOST
+0x04 for IPTOS_RELIABILITY
+0x08 for IPTOS_THROUGHPUT
+0x10 for IPTOS_LOWDELAY
+Underlying network implementations may ignore this value, so this option is highly dependent on OS and JRE versions.
+On Windows 95/98/NT for TCP sockets the IP_TOS socket option is ignored and all packets are sent with the TOS set to 0.
+On Mac OS X setting TOS does not work yet, due to a bug in Apple's JRE.
+On Windows 2000 and XP IP TOS needs to be enabled via the registry setting HKEY\LOCAL MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters\DisableUserTOSSetting as a REG DWORD type set to the value 0.
