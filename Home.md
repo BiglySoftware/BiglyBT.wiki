@@ -38,3 +38,10 @@ There are some pages listed on the right and below, for example [Getting Started
 [User Interface](User-Interface)<br>
 [Version Check Data Retention](Version-Check-Data-Retention)<br>
 [WebTorrent](WebTorrent)<br>
+
+
+There are also some pages specifically for wiki links within the client (their content should be migrated into the main pages eventually):
+
+[Options Links](Options-Links)<br>
+[Terminology](Terminology)<br>
+[Vocabulary](Vocabulary)<br>
