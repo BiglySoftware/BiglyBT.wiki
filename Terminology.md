@@ -63,6 +63,13 @@ The algorithm uses DHT ping times to decided if it needs to adjust the current r
 The application uses three ping sources as monitors. If it determine one of the ping sources is significantly slower than the others it will replace it.
 
 
+## Backup and Restore
+
+The backup-and-restore feature is for configuration data (everything that BiglyBT uses internally to manage configuration settings, subscriptions, devices etc). This does not include anything external such as the downloaded data itself, torrents stored outside of the standard BiglyBT configuration directory, transcoded files etc. as these are in general large and require specialist backup.
+
+As such it provides a good mechanism to recover from configuration data corruption (a rare occurrence but very annoying when it happens) and it can also be used to migrate configuration data from one location to another as the restore action will update any absolute paths in the configuration data.
+
+
 ## Good Seettings
 
 Downloading as fast as your connection allows requires good settings based on the upload speed of your Internet connection. First, fix your [NAT problem](Terminology#nat-problem) if you never see the green smiley as torrent health. Also, running another P2P program while BiglyBT is running may stall your downloads badly as they will fight for the same bandwidth. 
