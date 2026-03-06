@@ -70,7 +70,7 @@ The backup-and-restore feature is for configuration data (everything that BiglyB
 As such it provides a good mechanism to recover from configuration data corruption (a rare occurrence but very annoying when it happens) and it can also be used to migrate configuration data from one location to another as the restore action will update any absolute paths in the configuration data.
 
 
-## Good Seettings
+## Good Settings
 
 Downloading as fast as your connection allows requires good settings based on the upload speed of your Internet connection. First, fix your [NAT problem](Terminology#nat-problem) if you never see the green smiley as torrent health. Also, running another P2P program while BiglyBT is running may stall your downloads badly as they will fight for the same bandwidth. 
 
