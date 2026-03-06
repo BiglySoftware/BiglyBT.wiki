@@ -32,7 +32,9 @@ To filter by the names of files within a download, as opposed to the download ti
 
 ## Auto Speed
 
-BiglyBT contains two built-in Auto-speed algorithms: 'Classic' and 'Beta'
+BiglyBT contains two built-in Auto-speed algorithms: 'Classic' and 'Beta'. They both attempt to automatically select an upload speed limit to maximize upload while avoiding network congestion impacting on your download speeds.
+
+If you know your network's upload capacity then it is recommended that you explicitly set your upload limit to 80% of this. The automatic algorithms work reasonably well for casual users.
 
 #### Auto-Speed Classic
 
