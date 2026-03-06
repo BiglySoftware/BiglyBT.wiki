@@ -198,6 +198,21 @@ Please note that the total number of seeds and peers in the swarm is just the tr
 # This can let you have some control over which peers you do ''not'' want to send data to.
 
 ==UPnP==
-See '''UPnP'''
+UPnP is short for '''Universal Plug and Play''' - it is a feature that works with some compatible routers to open the required ports automatically. '''If BiglyBT is crashing often, you should try to disable UPnP in the options!'''
+
+BiglyBT needs to open a connection for the outside world, through a port in your router. Currently BiglyBT randomly selects a port at initial setup (in any case, do not use the port 6881 any more). Let us use port 55321.
+
+We need to tell your router that all that arrives on port 55321 has to be directed to your machine. UPnP in BiglyBT can do that for you, unless:
+* your router doesn't support UPnP. Some routers, even if they are compatible with UPnP, have problems with this. In that case you need to dive into your router's manual and look up "port forwarding".
+* someone else on your LAN is already using the port you want to use
+*# UPnP: Mapping 'Incoming Peer Data Port (TCP/55321)' failed
+*# UPnP: Mapping 'incoming peer data port (TCP/55321)' has been reserved by 192.168.0.50" - please select a different port. Choose '''another port''' in "Options->Connection: Incoming TCP listen port" and save.
+
+'''If your ISP disconnects you''' every 24 hours so that you have to reconnect (like German Telekom/T-Online) you should '''not use UPnP''' but set up port forwarding yourself.
+
+
+The Universal Plug and Play plugin produces various informative messages. By default these are all enabled. To disable them go to "Options->Plugins" and select the UPnP plugin. You can now configure the plugin as you required. To disable the popups you disable the 3 "report ..." checkboxes.
+
+The informative messages are on by default so that users know that UPnP is in action.
 
 
