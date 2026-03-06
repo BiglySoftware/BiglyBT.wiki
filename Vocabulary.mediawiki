@@ -37,7 +37,45 @@ It's perfectly normal not to connect to all seeds and peers in a swarm - more im
 *'''Choking:''' This is something that is part of the BitTorrent protocol, in the network. '''Choking is a signal that a peer is not intending to send you any data, until you are unchoked.''' This could be because the peer is not ready, or not willing to fulfill your requests. When you are connected to a peer, the connection contains information on 2 situations, one is choked or unchoked, the other is interested or not interested. '''Interested means, that peer has data that you do not have, and wish to acquire.''' New connections to peers always begin as choked and not interested. Peers will unchoke connected peers who upload fast but are not interested. If the fast uploading peers subsequently become interested, then the worst uploader gets choked. If you are interested in what the peer has, then that peer's client will calculate whether to send you the data, using information such as how fast you are uploading to other peers. When you are connected to many peers, you are never going to receive data from all of them at once. Sometimes data are sent to you from a particular peer, sometimes that peer sends to another peer instead, who may then upload to you. '''It is not possible for every peer to share data with every other connected peer at the same time'''. The [http://en.wikipedia.org/wiki/Transmission_Control_Protocol TCP-Protocol] used in unchoking.
 
 ==Data units==
-*'''Bandwidth/Site Units''': Confused about Kib/sec, KiB/sec, kB, kb and so on? Have a look at the Data units page.
+
+*'''Bandwidth/Site Units''': Confused about Kib/sec, KiB/sec, kB, kb and so on? 
+Confused about kilo vs kibi ? Or b vs B? Learn about units on [https://en.wikipedia.org/wiki/Binary_prefix|wikipedia] and [http://physics.nist.gov/cuu/Units/binary.html this NIST site].
+
+<pre>
+IEC/SI-Units	bits		Bytes       Meaning/purpose
+------------    ----------      ----------  -------------------------------------
+kb		1000		125         thousand bits (kilo bits)
+Kib		1024		128         2^10 bits (Kilo bits or Kibi bits)
+kB		8000		1000        thousand Bytes (kilo Bytes)
+KiB		8192		1024        2^10 Bytes (Kilo Bytes or Kibi Bytes)
+Mb		1000000		125000      million bits (mega bits)
+Mib		1048576		131072      2^20 bits (Mega bits or Mebi bits)
+MB		8000000		1000000     million Bytes (mega Bytes)
+MiB		8388608		1048576     2^20 Bytes (Mega Bytes or Mebi Bytes)
+Gb		1000000000	125000000   billion bits (giga bits)
+Gib		1073741824	134217728   2^30 bits (Giga bits or Gibi bits)
+GB		8000000000	1000000000  billion Bytes (giga Bytes)
+GiB		8589934592	1073741824  2^30 Bytes (Giga Bytes or Gibi Bytes)
+and so on ...
+</pre>
+
+There is a big difference between b for bits and B for Bytes -- by a factor of 8 (since there's 8 bits in 1 byte). For a while, k and K were used interchangeably to mean 1024. Technically, it should have been the lower case; it is not a proper noun. It could have meant 1000 because kilo means 1000. Hence the KiloBinary ("kibi") unit was introduced to give "kilo" prefix its proper 10^3 meaning.
+
+Storage devices like hard drives as well as communications speeds (like modem, ADSL, cable, Ethernet, etc) usually use units like kb, Mb, kB or MB.
+
+''Note:'' You should always use the correct unit and capitalisation to minimize confusion.
+
+===Speed vs. Amount of data===
+
+Internet transfer speeds are commonly denoted in bits and powers of 10 per second.
+E.g. 0.1Mb/s = 100kbps = 100kb/s = 12,5kB/s = 100 kilobits per second.
+
+However, '''BiglyBT defaults to KibiBytes per second,''' this behavior can be changed under Options->Interface->Display.
+
+Powers of 2 are mostly used for data storage (e.g. filesizes, free space on a hard drive, amount of transfered data etc.). People often mean the file is 15MiB big if they say it's 15MB in size.
+Amounts of data are almost always noted in bytes, not in bits, thus you should use a capital B for sizes.
+
+
 
 
 ==DHT==
@@ -59,7 +97,11 @@ It's perfectly normal not to connect to all seeds and peers in a swarm - more im
 However, there is another interpretation of the term "leech" as being any user who has not completed the torrent download (ie anybody who has a percentage complete lower than 100% on a given torrent). Although BiglyBT chooses to refer to these users as "peers" in their client, there are official places (such as Demonoid) that still use "leech" in this manner.
 
 ==Magnet Link==
-*'''Magnet Link'''
+*BiglyBT supports magnet links like '''magnet:?xt=urn:btih:IJBDPDSBT4QZLBIJ6NX7LITSZHZQ7F5I''' for downloads, which means you don't even need the .torrent file to start a download, instead BiglyBT  will fetch the torrent from other peers on the Distributed Database.
+*The magnet link consists of the prefix ''magnet:?xt=urn:btih:'' and the base32() encoded SHA1 of the torrent's info dictionary (known as torrent-hash or infohash). Please note that's the base32-encoding of the torrent-hash's binary (20byte) representation, not the hexadecimal representation.
+*BiglyBT also supports the newer 40-byte HEX-encoding style of the hash in the magnet link.
+
+The official documentation of magnet-URIs can be found here: http://magnet-uri.sourceforge.net/
 
 ==Multiple Hash Scrapes==
 *'''Multiple Hash Scrapes:''' This is when, instead of BiglyBT scraping a tracker (from which you are running several torrents) separate times for each and every loaded torrent, BiglyBT can connect to that tracker one single time for ''all'' the loaded .torrents hosted on it. This is a tracker feature. This is a feature that is useful if you have more than one active .torrent which is hosted on the same tracker. BiglyBT can keep the connection to the tracker alive and do multiple scrapes during that single connection. This saves bandwidth, both for the tracker, and for you, since not so many connections need to be made. However, not all trackers support this feature. This is why, you may sometimes see a message in the tracker column in the "My Torrents" view, saying '''Multiple hash scrapes not supported'''. There is nothing you can do about this, nor is it something to get alarmed about. It simply means that BiglyBT will continue to scrape the tracker in the way it always has before, separate times for each torrent.
@@ -90,12 +132,13 @@ Originally bittorrent implementations (like BiglyBT/BiglyBT) used the port 6881,
 
 Information about ports that BiglyBT reserves by default.
 
-
-Category:Definitions
-
-
 ==Scrape==
-See Scrape
+
+*A scrape, aka "Tracker Scrape", is a request sent to a tracker. A request is sent, connection to the tracker is established, information is exchanged, then the connection is closed. A scrape is what every BitTorrent client (such as BiglyBT) does, to any tracker that is hosting a .torrent which is loaded into the client. The request does something like a "wipe" or a "pass" over the tracker, and then the tracker sends information back to the client.
+
+*Please note that some trackers don't respond to scrape requests, but you will still be able to download the torrent. The returned information can contain such information as, whether the tracker is OK or offline, the reason it is offline (unknown host exception, hash missing, etc), the numbers of peers and seeds, etc.
+
+*Every BitTorrent client scrapes the tracker many times during the course of a download to update the swarm information. So you can imagine that the tracker is scraped many thousands of times for that torrent alone, even if the swarm is not very big. The tracker can usually handle this number of requests. However, if there are more requests than strictly necessary, this can destabilize the tracker and put it offline.
 
 ==Seed==
 *'''Seed:''' a peer who has 100% of the torrent and is only uploading to other peers. Seed is also used as a verb, as in "I'm going to be seeding this file overnight", meaning leave open and available for other users to download. Usually, a person with the whole file is a 'seed', while someone with a partial amount is a peer. Remember that '''a seed is not a file server'''. We're not talking about "magic seeds" here, so get any idea like that out of your mind.  Connecting to more seeds does not necessarily mean that you'll finish downloading any faster. If you don't connect to all the seeds in a swarm, or even if you don't connect to any seeds, it does not mean BiglyBT is doing anything wrong. For any random torrent, you might download faster when connected only to 5 other peers and no seeds than you might with some other random torrent while connected to 50 seeds and no other peers. Seeding torrents improves your Share ratio.
@@ -104,7 +147,12 @@ See Scrape
 * Seeding rank is a measurement of how urgent seeding of one torrent is against others. The higher the number, the more important it is for a given torrent to have more seeds, and the higher position it gets in the seeding queue. This is a useful metric for deciding when to terminate seeding activity for a particular torrent. Or just use the Ignore Rules to do that automatically.
 
 ==Share ratio==
-See Share ratio
+
+* When people refer to share ratio, they normally mean one of four different things. Hence, there can be confusion when comparing two figures together. This page tries to clarify the difference between them.
+
+* In general, Share ratio is a measure of your sharing activity. The ratio is calculated by dividing the amount of uploaded data by the amount of downloaded data. If the ratio is over 1.0, you have uploaded more than downloaded. If it is below 1.0, you have downloaded more than uploaded.
+
+* You should aim for a Share Ratio greater than 1 because otherwise, trackers could ban you because you are leeching, and there will be fewer good torrents out there.
 
 ==Snubbing==
 *'''Snubbing:''' This is something that any BitTorrent client does to a peer, when that peer tells you he will send you a requested block of data, but then fails to do so within a reasonable period of time (60 seconds for BiglyBT). '''Snubbing is a way to indicate that a peer is not trusted to fulfill requests for data.''' Whereas choking is done from the network, snubbing is done from the BitTorrent client. '''Snubbing happens when a peer promises to send data by unchoking us, but then does not send the promised and requested block within 1 minute.'''  Usually BiglyBT makes multiple requests to any one peer, and queues them up, waiting for them to be fulfilled.  When a peer is snubbed, only one request is queued to the snubbed peer at any one time.  A peer is unsnubbed if they fulfill the one request they're given within 60 seconds.  In some conditions, requests are not made from snubbed peers at all, such as when a torrent is almost complete and there are other unsnubbed peers available to make the requests from. The most likely reason for the offending peer is a misconfigured client. It may be uploading to too many peers without enough upload capacity.
