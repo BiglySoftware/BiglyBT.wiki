@@ -99,7 +99,7 @@ Generally this feature will not help you with any kind of download speed or othe
 
 Please note: You should make sure that you don't violate any rules (e.g. 'reasonable use' clauses) that are associated with your internet connection such as the contract with your ISP.
 
-So before you turn this feature on you should verify you have [good settings](Terminology#good-setting) and no [NAT problem](Terminology#nat-problem).
+So before you turn this feature on you should verify you have [Good Settings](Terminology#good-settings) and no [NAT problem](Terminology#nat-problem).
 
 You might also test with the built-in Mlab speed test in BiglyBT for your effective speeds and also for possible traffic shaping/throttling/blocking activity. Go to Help->Speed test...
 
