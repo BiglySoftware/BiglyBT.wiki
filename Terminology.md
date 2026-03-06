@@ -63,6 +63,33 @@ The algorithm uses DHT ping times to decided if it needs to adjust the current r
 The application uses three ping sources as monitors. If it determine one of the ping sources is significantly slower than the others it will replace it.
 
 
+## Transport Obfuscation
+
+#### General info for endusers
+Since more and more users are affected by overly aggressive traffic shaping BiglyBT implements this traffic obfuscation feature to allow users to use their bandwidth properly. Since this only works when a shaped peer can connect to any peer in the swarm with the crypto header it is currently not possible to turn this feature off.
+
+This feature does NOT provide anonymity and only very limited confidentiality, i.e. if somebody is in possession of the correct infohash they can obtain your IP/Port combination from public sources like a tracker or from other clients via Peer Exchange and they will be able to connect to you as usual. Only a passive listener can't determine what you're downloading.
+
+#### When to turn it on
+Generally this feature will not help you with any kind of download speed or other problems unless
+
+* you're affected by P2P/BitTorrent traffic shaping or it is completely blocked
+* you're on torrents with a large fraction of traffic shaped users
+* you want to hide what protocol you're using from passive surveillance (it is not for those who seek anonymity)
+
+Please note: You should make sure that you don't violate any rules (e.g. 'reasonable use' clauses) that are associated with your internet connection such as the contract with your ISP.
+
+So before you turn this feature on you should verify you have [good settings](Terminology#good-setting) and no [NAT problem](Terminology#nat-problem).
+
+You might also test with the built-in Mlab speed test in BiglyBT for your effective speeds and also for possible traffic shaping/throttling/blocking activity. Go to Help->Speed test...
+
+#### The settings
+To enable the encryption you have to switch to intermediate user mode and go to Options->Connection->Transport Encryption and enable the Require encrypted transport checkbox.
+
+
+Enabling this feature instructs to establish connections with the crypto handshake, which will consume more CPU time due to the DH key exchange. If it is disabled BiglyBT will only use the obfuscation header for peers that either require that via PEX/DHT or when a remote peer initiates a crypto connection.
+
+
 ## User Mode
 
 The Mode setting controls
