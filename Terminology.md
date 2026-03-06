@@ -4,34 +4,61 @@ Once you have seeded a download to the best of your ability you may want to stop
 Archiving a download makes it simple to re-activate a download later whilst consuming minimal resources. It also provides you with a convenient list of things you have downloaded so you can quickly locate the downloads on disk when needed.
 
 
-### Archiving a Download
+#### Archiving a Download
 Only completed and stopped downloads can be archived - right-click on them and select 'Archive'
 
 
-### Archive View
+#### Archive View
 A separate view is available to manage archived downloads - go to the View menu and select 'Archived Downloads'. The view has a simple list of the downloads that have been archived and sub-tab that will show the files belonging to a selected download.
 
 When the size of a download's file is shown in () this means that the file is a 'do not download' file and the content is unavailable - if required then restore the download, switch the file priority and wait for it to complete.
 
-### Restoring a Download
+#### Restoring a Download
 To restore a download locate it in the Archived Downloads, right-click on it and select 'Restore' or hit the start button in the toolbar to both restore it and start it running.
 
 
 Restored downloads are automatically added to a Tag named 'Restored' to make them simple to find in your Library.
 
-### Searching the Archive
+#### Searching the Archive
 As with Library views there is a filter box top-right that can be used to filter the downloads - it supports the same kind of operations as the Library view including regular expression mode.
 
 To filter by the names of files within a download, as opposed to the download title, prefix the search expression with "f:". For example, to find all downloads with files that contain the word "sock" you would enter `f:sock` as the expression.
 
-### Other
+#### Other
 [Tag constraints](Tags#constraints) can be used to assign downloads that are ready for archive to a Tag for easy identification. For example, to assign those that are ready and have a share ratio of at least 0.5 you would use a constraint of
 
 `canArchive() && isGE( shareratio, 0.5 );`
 
 
+## Auto Speed
 
+BiglyBT contains two built-in Auto-speed algorithms: 'Classic' and 'Beta'
 
+#### Auto-Speed Classic
+
+It works by selecting a number of other BiglyBT instances from the Distributed Database as ping targets. It then periodically pings these to obtain an average latency for your connection. In order to baseline these pings BiglyBT needs a period during which little network activity occurs. If this doesn't happen naturally within a period after startup it will temporarily force the upload limit to a very low value to obtain the baseline (it may repeat this at other times when the ping targets change)
+
+Once a baseline ping time is available, auto-speed adjusts the upload speed based on the observed difference between the current ping time and the baseline.
+
+There are many different types of connection with very different characteristics. Unfortunately auto-speed is currently not clever enough to optimise its behaviour for all scenarios automatically so you may need to adjust its parameters to maximise its effectiveness. To do this you need to change the 'Mode' to 'Advanced' in the options.
+
+The three main parameters of interest are the increase/decrease amounts and the 'choking ping'. The first two affect how quickly auto-speed changes BiglyBT' upload setting in response to ping latency changes. The third is the latency that BiglyBT will consider as an absolute indicator of choking (although it also considers an additional factor based on the measured baseline ping time). By setting a rather low latency limit, you can make BiglyBT very responsive to network congestion.
+
+#### Auto-Speed Beta
+
+This has been "Beta" for a very long time and probably deserves a better name!
+
+It has the following goals:
+
+* Allow the client to download in the background without interfering too much with normal web surfing
+* Automatically determine line speed limits used by the control algorithm
+* When download, maximize download rate over uploading.
+
+The main setting is to set how big portion of your upload capacity is used by BiglyBT. It is limited to be 80% of the known/estimated capacity.
+
+The algorithm uses DHT ping times to decided if it needs to adjust the current rates. Lower ping times responses indicate the network is not congested, high ping rates indicates that it is.
+
+The application uses three ping sources as monitors. If it determine one of the ping sources is significantly slower than the others it will replace it.
 
 
 ## User Mode
@@ -46,10 +73,10 @@ The Mode setting controls
 
 The sections below give an indication of the kinds of features available at each level and are far from exhaustive lists!
 
-### Beginner
+#### Beginner
 A good starting point for new users to learning about the client and become familiar with the torrent downloading process.
 
-### Intermediate
+#### Intermediate
 This level is for users wanting to move beyond basic downloading and explore features such as
 
 * running a tracker
@@ -59,7 +86,7 @@ This level is for users wanting to move beyond basic downloading and explore fea
 * tag specific share ratios and upload management
 * controls for Java memory usage
 
-### Advanced
+#### Advanced
 
 All features are available in this mode, for example
 
