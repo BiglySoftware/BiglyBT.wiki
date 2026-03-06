@@ -63,6 +63,26 @@ The algorithm uses DHT ping times to decided if it needs to adjust the current r
 The application uses three ping sources as monitors. If it determine one of the ping sources is significantly slower than the others it will replace it.
 
 
+## Good Seettings
+
+Downloading as fast as your connection allows requires good settings based on the upload speed of your Internet connection. First, fix your [NAT problem](Terminology#nat-problem) if you never see the green smiley as torrent health. Also, running another P2P program while BiglyBT is running may stall your downloads badly as they will fight for the same bandwidth. 
+
+Do not let BiglyBT (or any other program for that matter) take up the whole upload bandwidth. There needs to be room for overhead such as acknowledgement signals (ACKs) and resend requests. Downloads will suffer if these signals cannot be sent.
+
+Set your upload limit to about 80% of the maximum possible. Setting your upload too low may result in your torrents downloading slower, so it is about finding a balance between the maximum speed and maintaining a low enough latency for smooth internet usage.
+
+If you do not know your network upload limit then use the speed test - Help->Speed Test...
+
+## NAT Problem
+
+In the context of peer-to-peer applications such as BiglyBT the term "NAT Problem" is generally used to descibe the problems caused by other peers not being able to connect to you. While this rarely completely prevents uploading/downloading (you can after all still connect to other peers, unless they themselves have NAT issues, even then "hole punching" can often work around this) it can slow down the process.
+
+Such connectivity issues are caused by such things as firewalls/anti-virus software on your computer, your router that connects to your ISP's network or ISPs themselves. They can also occur when you use a VPN as by default they often don't support incoming connections, or require configuration to do so.
+
+Now you know the what the issue is you need to consult the large amount of resources on the internet regarding this, it doesn't make sense to try and reproduce it all here.
+
+
+
 ## Transport Obfuscation
 
 #### General info for endusers
@@ -122,5 +142,5 @@ All features are available in this mode, for example
 * advanced network settings such as MTU and TOS
 * non-strict file locking controls
 * proxy settings
-*  editing trackers and specifying peers sources when adding torrents
+* editing trackers and specifying peers sources when adding torrents
 
