@@ -1,0 +1,67 @@
+BiglyBT supports the ability to browse the contents of a download in a web browser. If the download contains an 'index.html' file then this will be shown in the browser, otherwise a directory listing of the top level files in the download will be displayed.
+
+==Browsing==
+
+There are two ways of browsing a download in this way:
+* Double clicking in a Library view - if the download contains an 'index.html' file then this becomes the default action for it
+* Right-clicking on the download - select the 'Open in Browser' menu item (under 'Content' tab in the new context menu)
+
+The 'double click' action can be configured to always use a browser via Tools->Options->Interface->Tables: Library. Likewise the default action for downloads containing 'index.html' can be turned off and also the default browser type changed.
+
+The 'Files View' also supports a right-click menu to browse specific files.
+
+Two types of browser are supported:
+*Public - this is your default internet browser
+*Anonymous - when installed via the Tor Browser plugin this allows you to open the download in the Tor Browser
+
+The download contents is made available to the browser via a local address - the browser will display 
+::<pre>http://127.0.0.1:<port>/...</pre>
+in the address area.
+
+For both types of browser, if the website contained within the download access external resources (for example, java script) then the browser will fetch these as required. For the public browser these requests will be routed over your internet connection as usual. For the anonymous browser these will be routed via the Tor (or I2P) networks and thus offer the privacy features associated with these networks.
+
+===Supported Downloads===
+
+Any torrent can be browsed in this way - there are no requirements on torrent format or contents. If the download doesn't contain HTML it can still be useful to view it within the browser - for example some browsers will allow direct playback of audio/video files. If you have a Chromecast device then this will allow you to play the content on your devices directly.
+
+===Sequential Downloading===
+
+Open a browser to display the download as detailed above. When you click on a file in the browser either to play it back in the browser or to save it to disk (right-click menu, 'save target as...') then this will sequentially download the required file. Alternatively, copy the file's URL and paste it into an application such as VLC to play it.
+
+==Static Content==
+
+Place all of your web resources into a folder (and sub-folders as required), ensure that there is an appropriate 'index.html' and create a torrent as usual (either use the built in BiglyBT torrent creation wizard under File->New Torrent... or your favorite torrent creation software). 
+
+Ensure that all URL references within your content are relative URLs.
+
+Publish the torrent and seed it.
+
+Any external absolute references from your static content to other resources will be loaded by the browser as required when the browser opens the locally hosted pages.
+
+If you have an existing website you may find that a 'website copier' such as HTTrack (http://www.httrack.com/) can make a copy of it for distribution.
+
+==Dynamic Content==
+
+Whilst efficient distribution of static website content is in itself a useful feature it is often the case that some kind of dynamic behavior is also needed. 
+
+A good example would be a search feature. Whilst it is possible to encode the metadata required for searching into JavaScript, or other resources bundled with the distribution, and interpret this with JavaScript to produce the required results within the browser, this technique is rather limited. For example, when viewing the site anonymously with the Tor Browser, JavaScript is disabled by default.
+
+Absolute URLs from the static content will however be handled by the browser as usual - so, following the search example, it is possible for the search operation to be carried out by an external website from the local pages. There are a few things to bear in mind with this though:
+
+* for efficiency the search results should link back to the static content in the torrent
+* the search results would need to be relative to the snapshot of the content at the time of capture for distribution (assuming that the content evolves over time)
+
+Of course the usage scenario may make some of these concerns less significant. If the content consisted of a periodically updated catalog of items and the external linking from the static content were to a secure, anonymous payment system then it may well suffice to produce a new website snapshot each week and link off to a completely separate payment system.
+
+Handling the evolution of website content more naturally is a separate area of investigation. One possible approach is to use a read-only chat channel to post periodic updates and to configure BiglyBT to use that channel as an RSS feed with auto-download enabled.
+
+==Incomplete Downloads==
+
+BiglyBT will dynamically prioritize the files being requested by the browser so it is possible to start browsing the download as soon as you have added it to BiglyBT . This includes playback of video content that may be contained within the download.
+
+==Website Subscriptions==
+
+Decentralized websites often change over time - each significant update will result in a new version of the website being generated. To automate the delivery of these updates the author may create a 'website subscription' - these operate in the same way as an RSS feed with new website versions being equivalent to new RSS items.
+
+When you download an item that is associated with such a subscription BiglyBT will detect this and create a notification to inform you. The notification has an 'action' to allow you to subscribe - this does more than just subscribe to the updates, it also creates a Tag with which to organize the website versions and sets it up to automatically download and retain the most recent few versions of the website. Thus you can always get to the most recent version by going to the Tag and double clicking the most recent download.
+
