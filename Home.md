@@ -24,6 +24,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Performance Tweaks](Performance-Tweaks)<br>
 [Plugins](Plugins)<br>
 [Regular Expressions](Regular-Expressions)<br>
+[Remote Pairing](Remote-Pairing)<br>
 [Search Templates](Search-Templates)<br>
 [Seeding](Seeding)<br>
 [Speed Limit Scheduler](Speed-Limit-Scheduler)<br>
