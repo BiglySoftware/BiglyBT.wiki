@@ -88,6 +88,22 @@ Set your upload limit to about 80% of the maximum possible. Setting your upload 
 
 If you do not know your network upload limit then use the speed test - Help->Speed Test...
 
+## Multiple Copies Of BiglyBT Running
+
+Having more than one copy of BiglyBT running in a given user, both reading from/writing to the same set of configuration files is not going to end happily-ever-after, so detection of this situation is attempted and secondary instances of BiglyBT will refuse to start.
+
+Detection is via a 'lock file' that exists in the BiglyBT configuration folder named '.azlock'. When BiglyBT starts it attempts to gain exclusive access to this file and locks it while BiglyBT is running. Subsequent launches of BiglyBT will fail to obtain this lock and refuse to start.
+
+If you are getting this error and believe that no other instance of BiglyBT is running (check for processes that may still be running but not visible) then you can attempt to manually remove the lock file.
+
+If you really want to disable this behaviour then there is a startup argument you can supply to do so:
+
+
+    azureus.instance.lock.disable=1
+
+See [[Command-Line-Options]]
+
+
 ## NAT Problem
 
 In the context of peer-to-peer applications such as BiglyBT the term "NAT Problem" is generally used to descibe the problems caused by other peers not being able to connect to you. While this rarely completely prevents uploading/downloading (you can after all still connect to other peers, unless they themselves have NAT issues, even then "hole punching" can often work around this) it can slow down the process.
