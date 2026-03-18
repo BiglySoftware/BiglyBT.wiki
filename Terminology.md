@@ -153,6 +153,16 @@ Make sure you have rights to run this program.
 When you last restarted or quit BiglyBT, you should have received a UAC (User Account Control) dialog box prompting you to enter an administrative password. If you clicked cancel, or the program did not run properly, you will see the above message. If you never receive this dialog box, try installing BiglyBT from https://www.biglybt.com/
 * '**BiglyBTUpdater.exe' not found in '[BiglyBT application dir]'**. For some reason, BiglyBTUpdater was not in your BiglyBT application directory (usually C:\Program Files\BiglyBT). The best remedy for this is to re-install BiglyBT from https://www.biglybt.com/
 
+## Secure Remote Password
+
+The [Secure Remote Password Protocol](http://web.archive.org/web/20130503051434/http://en.wikipedia.org/wiki/Secure_Remote_Password_protocol) is a great mechanism for securing remote access to BiglyBT - it has many desirable characteristics as detailed in the Wikipedia article.
+
+* It is a 'zero knowledge password proof' - meaning that someone eavesdropping (or capable of doing so) on the messages passing between your remote client and BiglyBT (e.g. your ISP, the BiglyBT proxy servers used to establish connectivity when BiglyBT is fire-walled) can not gain any knowledge about your password.
+* Your password is not stored in any plain-text equivalent within BiglyBT , so even if your local machine is compromised the attacker can not obtain the password without a costly brute-force approach.
+* The protocol also has perfect forward-secrecy. This means that if in the future your password is compromised, this knowledge, along with records from eavesdropping on messages, can't be used to decrypt previous messages.
+
+
+
 ## Transport Obfuscation
 
 #### General info for endusers
