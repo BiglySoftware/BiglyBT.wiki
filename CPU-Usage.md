@@ -35,3 +35,21 @@ The above example was from a user with the ESET induced CPU usage issue.
 If you are running I2P then you will see threads with names like 'YK Precalc' and 'Job Queue n/m' as active, this is normal.
 
 If a thread is using a very large amount of CPU (in the case of a bug perhaps) then the log file will also contain a stack trace of the offending thread. This can be very useful to the developers so please report this.
+
+
+
+# Reducing CPU Usage
+
+A few tips on how to reduce BiglyBT CPU usage
+* Upgrade to the latest Java version, uninstall any old Java before doing so.
+* Read about Good Settings and follow the advice. For example:
+1. Stay with downloading 1 or 2 torrents at the same time. Downloading tons of torrents at the same time is normally just a waste of cpu as BiglyBT in most cases can max out your download speed with just a few active torrents downloading. Setup config to queue max downloads to 1 or 2 and BiglyBT will start queued downloads automatically when you have finished one torrent.
+2. Under Tools->Options->Transfer: change the value in the field "Maximum number of connections per torrent" from 0 (unlimited) to the result of 300 divided by the number of active downloads you have. For example: If you have 3 downloads running at the same time (300/3=100) change the value to 100. The value of 300 in this formula can vary from 100 to 1000, depending on the Windows version and the kind of connection (dsl&router/ISDN/cable/...). Start with 300/numberofdownloads and reduce the value (300) in 10th steps until you have a stable internet connection. At the end, BiglyBT will run smoother and you won't get disconnected by too many socket connections.
+* Decrease update frequency of the user interface. Under Tools->Options->Interface->Display: change "Update GUI every" from 250ms to a higher value (for example 2sec). This can make a big difference under Mac OS X. Also adjust the other updating frequency options there e.g. (table sorting, graphical bars).
+* Select a low-activity window... Torrent 'General' window makes the cpu load medium/low. Torrent 'Details' window makes cpu load high/medium. 'Library' / 'My torrents' window makes cpu load low. This is just cpu load from GUI. Mac OS X is most affected by this GUI loads. On Mac OS X, minimise to dock or * Hide BiglyBT will ease cpu load caused by the GUI.
+* Close the console window.
+* Turn off logging.
+* Turn off IP Filters. If this solves the problem, try reducing the number of IP's you're blocking.
+* Uninstall Safepeer, as it is incompatible.
+* Try removing all your plugins by moving them out of the plugins directory, both under Program Files/BiglyBT/plugins and Documents and Settings/~username/Application Data/BiglyBT/plugins. If it makes a difference, move each plugin back one by one, restarting BiglyBT each time to see which gives you the problem.
+* Try disabling any program that is limiting the upload speed of jawaw.exe (e.g. NetLimiter)
