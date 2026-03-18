@@ -16,6 +16,46 @@ The column-specific date format is capable of supporting multiple formats based 
 
 If the date is older than 3 months then only the year is shown, if older than 4 weeks (and less than 3 months) then month/year otherwise day/month/year.
 
+# Format Overrides
+
+Custom formatting is available for some user interface components such as rate display.
+
+To allow flexibility and extensibility the format overrides are specified using a series of lines of the form
+
+    <component name> : <format specification>
+
+Component names currently defined are
+
+    title.rate    Rate format for the main Vuze window title (when enabled)
+    column.size   Column size formatting in library views
+
+Format specifications define how the component's value is displayed. They are made up of a number of parameters separated by commas:
+
+    format_specification: <format_parameters> (, <format_parameters>)*
+    format_parameters: <format_parameter> (; <format_parameter>)*
+    format_parameter: 
+
+        units=<unit> (&<unit>)+
+            [;hide=(y|n)] [;short=(y|n)] [;rate=(y|n)]
+        format=<format_pattern>
+            [;round=(up|down|halfup|halfdown)]
+
+`format_pattern`: see link below
+
+`unit: b|k|m|g|t`
+
+Format patters are described here: [http://java.sun.com/docs/books/tutorial/i18n/format/decimalFormat.html](https://web.archive.org/web/20230315105617/http://java.sun.com/docs/books/tutorial/i18n/format/decimalFormat.html)
+
+For example, to change the rate display used for the main Vuze window (and hence task-bar information) to just use kilobytes, hide the rate unit and show two decimal places
+
+`title.rate: units=k;hide=y, format=0.00`
+
+To show column sizes in MB with 3 decimal places and rounded up
+
+`column.size: units=m, format=0.000;round=up`
+
+
+
 # Searching
 
 ## View Filters
