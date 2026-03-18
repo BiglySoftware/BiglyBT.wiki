@@ -225,6 +225,33 @@ To enable the encryption you have to switch to intermediate user mode and go to 
 Enabling this feature instructs to establish connections with the crypto handshake, which will consume more CPU time due to the DH key exchange. If it is disabled BiglyBT will only use the obfuscation header for peers that either require that via PEX/DHT or when a remote peer initiates a crypto connection.
 
 
+
+## Unix Startup Script
+
+### Introduction
+
+From time to time the BiglyBT startup script will need to be changed to handle new features or to fix existing bugs. Since we can't just overwrite your old ./biglybt script (especially if you modified it or installed BiglyBT via a distro), this page is meant to walk you through what you need to do.
+
+### Manually updating your start script
+
+If you downloaded and installed BiglyBT from https://www.biglybt.com/, AND you have made no modifications to the startup script, you can safely replace the new one with the old one. When there is a new startup script available, you will be informed via a message box. Simply copy the new one over the old one and re-run BiglyBT.
+
+If you manually edited your BiglyBT script only to set the JAVA_PROGRAM_DIR or PROGRAM_DIR variables, or to set java runtime settings, copy or make note of those lines from your edited script. Then, copy in the new script, edit it and paste those lines back in.
+
+If you've done major changes to the script, the first thing you need to do is find your existing startup script version. Search the script for "SCRIPT_VERSION=". If there are no matches, you have version 0. Read the sections describing the changes between your version and the latest version to get and idea of what you need to change (and why).
+
+### Note to distros
+
+Please keep your script up to date. While you may not need all the directory scanning and version verification script code, you may need to know if you have to set new variables or pass in new parameters. (For example, Version 1 adds an entry LD_LIBRARY_PATH so that BiglyBT can display a browser window)
+
+### The latest script
+
+    https://github.com/BiglySoftware/BiglyBT/blob/master/core/src/com/biglybt/platform/unix/startupScript
+
+
+
+
+
 ## User Mode
 
 The Mode setting controls
