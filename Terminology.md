@@ -69,6 +69,8 @@ The backup-and-restore feature is for configuration data (everything that BiglyB
 
 As such it provides a good mechanism to recover from configuration data corruption (a rare occurrence but very annoying when it happens) and it can also be used to migrate configuration data from one location to another as the restore action will update any absolute paths in the configuration data.
 
+## Hosting Files
+
 
 ## Good Settings
 
