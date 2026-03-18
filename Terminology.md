@@ -69,15 +69,6 @@ The backup-and-restore feature is for configuration data (everything that BiglyB
 
 As such it provides a good mechanism to recover from configuration data corruption (a rare occurrence but very annoying when it happens) and it can also be used to migrate configuration data from one location to another as the restore action will update any absolute paths in the configuration data.
 
-## Hosting Files
-
-Hosting a torrent means making your machine act as a Tracker for this torrent. BiglyBT can host torrents through its built-in tracker.
-
-* hosting in passive mode will only track the torrent
-* normal hosting will be able to seed the torrent as well
-
-Your tracker needs to be configured for you to host (or Publish) torrents.
-
 ## Good Settings
 
 Downloading as fast as your connection allows requires good settings based on the upload speed of your Internet connection. First, fix your [NAT problem](Terminology#nat-problem) if you never see the green smiley as torrent health. Also, running another P2P program while BiglyBT is running may stall your downloads badly as they will fight for the same bandwidth. 
@@ -87,6 +78,33 @@ Do not let BiglyBT (or any other program for that matter) take up the whole uplo
 Set your upload limit to about 80% of the maximum possible. Setting your upload too low may result in your torrents downloading slower, so it is about finding a balance between the maximum speed and maintaining a low enough latency for smooth internet usage.
 
 If you do not know your network upload limit then use the speed test - Help->Speed Test...
+
+## Hosting Files
+
+Hosting a torrent means making your machine act as a Tracker for this torrent. BiglyBT can host torrents through its built-in tracker.
+
+* hosting in passive mode will only track the torrent
+* normal hosting will be able to seed the torrent as well
+
+Your tracker needs to be configured for you to host (or Publish) torrents.
+
+## Keys
+
+Each BiglyBT install has a separate key pair - a public key and a private key.
+
+The private key is only ever stored on the local disk of your machine.
+
+The public key can be communicated to the world at large to allow people to securely communicate with you.
+
+It is important that the private key is kept securely. To this end it is stored in an encrypted form itself using a password. The management of this password can be by the user themselves or automatically by the client (the default). In both cases the private key never leaves your machine, it is purely the management of the password required to unlock it for use that differs.
+
+### I keep getting a pop up box asking for an encryption key password
+
+Somehow you've managed to set a password for your private key... Short of remembering the actual password, you can regenerate a new one:
+
+    Options->Mode: select Advanced
+
+Then go to the ``Security ``section, and you should see a Reset (keys) button. Click it and confirm the warning. You might be prompted for a new password. Once you've recreated the Public/Private keys, exit out of the client and restart it.
 
 ## Multiple Copies Of BiglyBT Running
 
