@@ -71,6 +71,12 @@ As such it provides a good mechanism to recover from configuration data corrupti
 
 ## Hosting Files
 
+Hosting a torrent means making your machine act as a Tracker for this torrent. BiglyBT can host torrents through its built-in tracker.
+
+* hosting in passive mode will only track the torrent
+* normal hosting will be able to seed the torrent as well
+
+Your tracker needs to be configured for you to host (or Publish) torrents.
 
 ## Good Settings
 
