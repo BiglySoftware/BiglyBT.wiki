@@ -130,7 +130,18 @@ Such connectivity issues are caused by such things as firewalls/anti-virus softw
 
 Now you know the what the issue is you need to consult the large amount of resources on the internet regarding this, it doesn't make sense to try and reproduce it all here.
 
+## Publishing Files
 
+* When you publish a torrent, you list a torrent on the tracker's web page; the .torrent file is published on the site without you Hosting it. Users of the file will rely on the torrent's existing tracker.
+* Your tracker must be configured correctly for you to publish (or Host) torrents.
+
+### Publish torrents
+Right-click on the torrent in BiglyBT and choose Publish.
+
+### Comments
+The difference between hosting and publishing is this
+* When you host a torrent, peers connect to you -- the tracker -- to obtain information about other peers;
+* When you publish a torrent, you only put the .torrent file that you found elsewhere on your tracker webpage.
 
 ## Transport Obfuscation
 
