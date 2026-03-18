@@ -143,6 +143,16 @@ The difference between hosting and publishing is this
 * When you host a torrent, peers connect to you -- the tracker -- to obtain information about other peers;
 * When you publish a torrent, you only put the .torrent file that you found elsewhere on your tracker webpage.
 
+## Restarting Issues
+
+When BiglyBT has updates to install, it does them when you quit the BiglyBT application (such as through File->Exit, File->Restart, or one of the restart prompts). This process first does various checks to see if you have privileges to change files in BiglyBT's program directory. If you do, it simply copies the new files in, and exits or restarts. If you don't have enough privileges, it will try to elevate your privileges so that you can write. This usually results in asking you for an administrative password.
+
+### Restart Errors
+* **Access was denied when trying to run 'BiglyBTUpdater.exe'**. 
+Make sure you have rights to run this program.
+When you last restarted or quit BiglyBT, you should have received a UAC (User Account Control) dialog box prompting you to enter an administrative password. If you clicked cancel, or the program did not run properly, you will see the above message. If you never receive this dialog box, try installing BiglyBT from https://www.biglybt.com/
+* '**BiglyBTUpdater.exe' not found in '[BiglyBT application dir]'**. For some reason, BiglyBTUpdater was not in your BiglyBT application directory (usually C:\Program Files\BiglyBT). The best remedy for this is to re-install BiglyBT from https://www.biglybt.com/
+
 ## Transport Obfuscation
 
 #### General info for endusers
