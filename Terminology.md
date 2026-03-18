@@ -163,6 +163,25 @@ The [Secure Remote Password Protocol](http://web.archive.org/web/20130503051434/
 
 
 
+## SWT Cant Auto Update
+
+**If you have arrived at this page due to BiglyBT reporting an SWT update problem then you need to fix it! Not doing so will prevent ALL future updates (core and plugins) from occurring.**
+
+
+SWT (the Standard Widget Toolkit) is the graphical library used by BiglyBT and is normally installed into the BiglyBT installation directory. It is created by Eclipse and can be downloaded from their site.
+
+Some packaged distributions however use a shared SWT installation that can't be automatically updated. In this case you will need to obtain a newer packaged distribution from your supplier or alternatively install BiglyBT yourself by downloading it from https://www.biglybt.com/
+
+In order for BiglyBT to function correctly it is important that it runs with the latest version of this library. In particular, if the library is not updated as required, this will prevent the automatic updating of other BiglyBT components such as plugins and future core versions.
+
+If you are a BiglyBT port builder, a distro that includes their own customized SWT, or someone who has built their own BiglyBT, and you wish to continue to receive BiglyBT updates (SWT, Core, and Plugin), you must place your SWT files in the following location:
+
+Unix types & Windows: The BiglyBT program directory
+
+OS X: In BiglyBT.app (or the name of the BiglyBT .app file), under /Contents/Resources/Java/
+
+
+
 
 ## Torrent Info Order Bad
 
