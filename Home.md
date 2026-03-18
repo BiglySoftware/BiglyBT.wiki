@@ -28,6 +28,7 @@ There are some pages listed on the right and below, for example [Getting Started
 [Search Templates](Search-Templates)<br>
 [Seeding](Seeding)<br>
 [Speed Limit Scheduler](Speed-Limit-Scheduler)<br>
+[Subscriptions](Subscriptions)<br>
 [Swarm Discoveries](Swarm-Discoveries)<br>
 [Swarm Merging](Swarm-Merging)<br>
 [Tags](Tags)<br>
