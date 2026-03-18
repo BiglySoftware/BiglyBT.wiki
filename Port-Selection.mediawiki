@@ -1,0 +1,71 @@
+==Which port should I use for BiglyBT?==
+
+Ports are just logical addresses inside your computer's [http://en.wikipedia.org/wiki/Internet_Protocol_Suite TCP/IP] networking functionality. From technological perspective there is no difference between ports, so you can select any port '''which is not already used by something else''' and then you need to configure your firewall and router accordingly.
+
+#BiglyBT needs only one port for the main data transfer functionality. Choose a port from the '''49160&ndash;65534''' range. If you really need to choose a port within the range '''1024&ndash;49151''' make sure you pick an "unassigned" port listed at the [http://www.iana.org/assignments/port-numbers IANA port list] and which is not already in use by some other application in your computer.
+#:*'''Go to Options->Connection''' and input the new TCP and UDP listening port that you have chosen.
+#:*Save the changed options.
+#Go into your software firewall configuration and make sure that BiglyBT is allowed ''outgoing'' and ''incoming'' connections (and if there is such an option, enable BiglyBT to ''act as a server''). Possibly the firewall is only configured for applications, but it might also require port-specific configuration.
+#'''Go into your router configuration''', if any, and forward the port you have chosen using the methods as described in "NAT Problem" and "Port Forwarding". Remember to '''forward that port''' not only for TCP but '''also for UDP protocol''', DHT needs that! (If your router is using UPnP, it should update automatically.
+
+Note: When using a port above 49152, you always run to a risk that some other program has randomly grabbed that port before you start BiglyBT. For example, with Vista and Windows7 the operating system itself usually grabs ports 49152-49158 at boot, so you can't use those ports.
+
+In Windows environment, you can check which ports are currently in use (already reserved by some program) from CMD commandline prompt with the command '''NETSTAT -A''' . Select randomly some port number, which '''is not shown''' in the list. The command should output the currently used ports with results like:
+: C:\Users\myusername>'''netstat -a'''
+: ''Proto Local Address Foreign Address State''
+: ''TCP 0.0.0.0:135 P35HN:0 LISTENING''
+: ''TCP 0.0.0.0:445 P35HN:0 LISTENING''
+: ''TCP 0.0.0.0:5357 P35HN:0 LISTENING''
+: ''TCP 0.0.0.0:12110 P35HN:0 LISTENING''
+: ''TCP 0.0.0.0:49152 P35HN:0 LISTENING''
+So, lots of free ports to choose from as only a few ports are already taken...
+
+Once again, the '''NETSTAT -A''' command shows ports that '''you can't use'''. Select randomly a port, '''which is not shown''' in the list.
+
+===Which ports does BiglyBT use by default?===
+
+When you first install BiglyBT, it selects the "main port" for torrent downloading/uploding usage by random. As described previously, you can change that to something else if you like.
+
+BiglyBT also uses some ports for internal use and/or as defaults for some functionality:
+
+* 1900 UDP: Used for UPnP?
+* 6880 TCP: BiglyBT uses this port for internal communication. When you launch BiglyBT, it always checks that port for an older instance of BiglyBT being already active. If there is an active BiglyBT, then the new BiglyBT instance passes the possible torrent name as parameter to the old instance already running and then dies. (This happens e.g. when you click a "download torrent" link on a web page. A new second BiglyBT instance gets launched by the browser, but it dies after passing the argument to the old BiglyBT.) If there was no active old BiglyBT, then the new BiglyBT reserves that TCP port and starts "listening" there.
+* 6969 TCP: If you enable internal HTTP tracker, this is the default port used. You need to port-forward this port in router for full connectivity.
+* 7000 TCP: Default port for HTTPS tracker. (usually not in use)
+* 16680 UDP: Used for the 'LAN peer finder' functionality.
+* 45100 TCP: Used for magnet URI handling.
+* 49001 UDP: Used for Mainline DHT (if that plugin is installed). You need to port-forward this port in router for full connectivity.
+
+==Why are ports blocked/blacklisted and what can I do about it?==
+
+[http://en.wikipedia.org/wiki/Internet_service_provider ISPs] have been increasingly reducing the available bandwidth for P2P users on the standard file-sharing port ranges. You may find you need to keep changing your port on a regular basis. This is normal, and a port change should sort you out if this is indeed what is happening. And please keep in mind that after any port change, and stopping and restarting any torrent, it may take up to half an hour or more for the benefits to become noticeable. So please try not to panic when things do not improve '''immediately'''. This is normal. :)
+
+If you suspect that your ISP is blocking/throttling bittorrent traffic, you might check if you have a Bad ISP and consider ways to avoid traffic shaping e.g. by encryption.
+
+===Why is port 6881 (or whatever) blocked/blacklisted?===
+
+To avoid a decreasing Average Swarm Speeds, some Tracker administrators are banning these often throttled standard Ports. This includes the standard port range of 6881&ndash;6999, which ports were used by the "original" Bittorrent client program a few years ago.
+
+So what happens is, those trackers reject connections from bittorrent clients who are listening on any of the ports within those ranges, and some of those trackers may blacklist those IPs for 48 hours. So the torrents will show bad health, and even if you change your listening port, you are unable to connect because of the 48 hour ban. This kind of ban will often be reported under the "Tracker Status" of a torrent in its Details screen, with the blacklisted information.
+
+The same goes for ISPs, who recognize the port 6881 to be used mostly for bittorrent traffic, and it might be the first port to be blocked if the ISP starts to block/throttle/shape bittorrent traffic. If you mostly receive "no tracker" health, you might suspect that to be the reason.
+
+The best advice is to never use ports from the range 6881-6999.
+
+===So what can I do about it if I'm already blacklisted?===
+
+#'''Choose a new TCP listening port for BiglyBT.''' The best range to choose a new port from is: '''49160&ndash;65534''' If you really need to choose a port within the range '''1024&ndash;49151''' make sure you pick an "unassigned" port listed at the [http://www.iana.org/assignments/port-numbers IANA port list]. Remember that BiglyBT needs '''one''' listening port '''only''', so please choose one port from the above range.
+#:*'''Go to Options->Connection''' and input the new TCP and UDP listening port that you have chosen.
+#:*'''Click "Save"''' at the bottom left side of the screen.
+#'''Go into your router and/or firewall''', if any, and forward the port you have chosen using the methods as described in "Port Forwarding" and "NAT Problem". Remember to '''forward that port''' not only for TCP but '''also for UDP protocol''', DHT needs that! (If your router is using UPnP, it should update automatically.) The "Port xxxx is blacklisted" message from the Tracker should disappear and the torrent will start. If not, check your router and firewall, then go on to step 5.
+#'''Stop all your actively running torrents.''' (This is <i>temporary</i>, just until you get the port sorted out. BiglyBT will remember all the peers you were connected to when you start the torrents up again, even if the tracker is offline. No need to panic. Please ring a friend if you need any extra support during this trying experience.) :-)
+#'''Quit BiglyBT.'''
+#'''Wait a few minutes.'''
+#'''Run BiglyBT'''
+#'''Go to Help -> NAT/Firewall Test''' and do the port test. You will see a port tester with your selected port entered in it by default. Change the port number, if necessary, and click "test". You will then get any one of three results from this:
+##'''"This port can not be tested because it is already in use"''' If you get this message, repeat steps 4&ndash;8
+##'''"NAT Error"''' If you get this message, please see "Port Forwarding" and "NAT Problem".
+##'''"OK!"''' If you get this message, then you have just done everything right, all is groovy, and the world should appear a much rosier place to live in. :-)
+
+
+
