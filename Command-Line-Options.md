@@ -1,3 +1,19 @@
+## Key locations
+
+BiglyBT has two main folders, the installation-folder and the user-folder. The defaults for these are generally as follows:
+
+### Windows
+    installation-folder:  C:\Program Files\BiglyBT
+    user-folder: %APPDATA%\BiglyBT
+### Linux
+    installation-folder:  /home/<user>/biglybt (may differ for packaged installations)
+    user-folder: /home/<user>/.biglybt
+### OSX
+    installation-folder:  /Applications/BiglyBT/.biglybt
+    user-folder: /Users/<user>/Library/Application Support/BiglyBT
+
+If you want to check these when running BiglyBT then go to Options->Plugins. At the top of the page it lists the two plugin folders; user and shared. If you remove the "/plugins" from the end of this path this gives you the user-folder and installation-folder.
+
 ## Running BiglyBT from the command line
 
 ### Windows
@@ -88,6 +104,29 @@ Configurations passed via the command-line arguments are only valid until you ex
 -DMULTI_INSTANCE=true
 ```
 
+## Configuration Presets
+
+If you want to set some internal BiglyBT configuration values (e.g. TCP Listen Port) then you can do so via a "configuration presets" file. This should be placed in a folder named "custom" in the BiglyBT user-folder (see above) - you may need to create this. The file must end in ".config", for example "mysettings.config". After applying the settings on startup BiglyBT will rename the file to .settings.applied.
+
+Each line in the file contains a single option setting and is the form
+
+    <name>=<type>:<value>
+
+For example
+
+    TCP.Listen.Port=long:1234
+
+Valid types are:
+
+    bool - boolean value, true or false
+    long - long numeric value
+    float - floating point number
+    string - string value, no quotes required
+    byte[] - array of bytes as a hex string. e.g. A1B2C3
+    list - hex encoded bencoded list
+    map - hex encoded bencoded map
+
+You will need to figure out the option names yourself as there is no public list available (although https://github.com/BiglySoftware/BiglyBT/blob/master/core/src/com/biglybt/core/config/ConfigKeys.java is a starting point)
 ## Java VM options
 
 These can be added to the command line as well to specify such things as maximum JVM memory size. Here's an example that set the maximum memory to 800MB:
