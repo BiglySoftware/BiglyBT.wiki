@@ -106,7 +106,7 @@ Configurations passed via the command-line arguments are only valid until you ex
 
 ## Configuration Presets
 
-If you want to set some internal BiglyBT configuration values (e.g. TCP Listen Port) then you can do so via a "configuration presets" file. This should be placed in a folder named "custom" in the BiglyBT user-folder (see above) - you may need to create this. The file must end in ".config", for example "mysettings.config". After applying the settings on startup BiglyBT will rename the file to .settings.applied.
+If you want to set some internal BiglyBT configuration values (e.g. TCP Listen Port) then you can do so via a "configuration presets" file. This should be placed in a folder named "custom" in the BiglyBT user-folder (see above) - you may need to create this. The file must end in `.config`, for example `mysettings.config`. After applying the settings on startup BiglyBT will rename the file to `<name>.config.applied`.
 
 Each line in the file contains a single option setting and is the form
 
