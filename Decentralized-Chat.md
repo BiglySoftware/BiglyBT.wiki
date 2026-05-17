@@ -15,6 +15,10 @@ Tools-\>Plugins-\>Friends (and Tools-\>Options-\>Plugins-\>Friends (to
 There is a lot of information below - for the first time user some
 'top-tips' have been collected here to get them started\!
 
+### Where's the channel list?
+
+There is no channel list, there is no way of listing channels.
+
 ### How to ignore messages
 
 If a user is sending messages that you would rather not see then you can
