@@ -70,7 +70,7 @@ Selecting other data to match on is done by using a ":" prefix. There are two ty
 1) View specific prefixes. These are indicated in the tooltip, for example `c:` is available in the Library view to search comments
 2) Column name prefixes. When available the tooltip indicates this. For these use a `<column name>:` prefix, e.g. "Description:" to search the "Description" column. The column name used is exactly as it appears in the column heading. Note that you can rename a column if this is more convenient.
 
-Column prefix matching also supports numeric comparison, where available. To filter the "Size" column to values larger than 1GB use `size:>1G`. Beware that this requires the column to support numeric matching - not all are currently configured to do so, if it appears not to work please raise an issue.
+Column prefix matching also supports numeric comparison, where available. To filter the "Size" column to values larger than 1GB use `size:>1G`. Be aware that this requires the column to support numeric matching - not all are currently configured to do so, if it appears not to work please raise an issue.
 
 For equality testing column (and view specific prefixes) can be combined by using `<c1>:+<c2>+...<cn>:` as the prefix. For example, to filter the Library view on "name" or "comments" use `name:+comment:`
 
