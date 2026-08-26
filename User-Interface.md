@@ -60,7 +60,21 @@ To show column sizes in MB with 3 decimal places and rounded up
 
 ## View Filters
 
-The various filter boxes in BiglyBT can be switched into and out-of '[regular expression](Regular-Expressions) mode' with the use of CTRL+x
+View filters are used to select which rows are shown in a tabular view by means of matching the filter against the row contents. 
+
+At their most basic they will match a string against the default useful column. For example, in the Library view it will match against download name. In the Peers view it matches against client name.
+
+Beyond basic matching most filter boxes have a tooltip that shows additional match capabilities. Hover your mouse over the search icon to activate this.
+
+Selecting other data to match on is done by using a ":" prefix. There are two types of this
+1) View specific prefixes. These are indicated in the tooltip, for example `c:` is available in the Library view to search comments
+2) Column name prefixes. When available the tooltip indicates this. For these use a `<column name>:` prefix, e.g. "Description:" to search the "Description" column. The column name used is exactly as it appears in the column heading. Note that you can rename a column if this is more convenient.
+
+Column prefix matching also supports numeric comparison, where available. To filter the "Size" column to values larger than 1GB use `size:>1G`. Beware that this requires the column to support numeric matching - not all are currently configured to do so, if it appears not to work please raise an issue.
+
+For equality testing column (and view specific prefixes) can be combined by using `<c1>:+<c2>+...<cn>:` as the prefix. For example, to filter the Library view on "name" or "comments" use `name:+comment:`
+
+The various filter boxes can be switched into and out-of '[regular expression](Regular-Expressions) mode' with the use of CTRL+x
 
 ## <a name=searching-swarm-discoveries>Swarm Discoveries</a>
 
