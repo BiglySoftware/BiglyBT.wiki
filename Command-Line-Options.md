@@ -162,6 +162,8 @@ See the above regarding configuring BiglyBT, in particular the setting of the co
 -Dazureus.instance.port=<nnnn>
 ```
 
+If you are here because you followed the link in the "**There appears to be another process already listering on socket...**" error message when starting BiglyBT then also check https://github.com/BiglySoftware/BiglyBT/issues/3774 for solutions.
+
 ## Console UI
 
 By default launching from the command line enables the SWT graphical user interface. Power users, however, may wish to use the command-line interface (CLI), also known as the console UI.
