@@ -76,6 +76,10 @@ For equality testing column (and view specific prefixes) can be combined by usin
 
 The various filter boxes can be switched into and out-of '[regular expression](Regular-Expressions) mode' with the use of CTRL+x
 
+### Library view
+
+In addition to the above the Library view supports [Tag Constraints](Tags#user-content-Constraints) as filters. For example `isStopped()&&size>1G` will filter on stopped downloads larger than 1G.
+
 ## <a name=searching-swarm-discoveries>Swarm Discoveries</a>
 
 Swarm Discoveries has a 'discover by search' menu item and a 'search icon' in the header area that both result in a popup dialog to enter a search expression. This expression can consist of one or more components separated by spaces, results must match all of the components (i.e. the combination logic is 'and', not 'or') in any order. Each of these components can be one of the following:
