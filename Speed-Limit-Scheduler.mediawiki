@@ -225,6 +225,8 @@ peer_set AllPeers=All,peer_up=250k
 
 Similarly you could create Peer Sets to control torrents so that download occurs from one network and upload only occurs to another.
 
+A Peer Set can be used to specify which peers should not use a SOCKS data proxy, see Connection->Proxy for details (4101_B19+)
+
 ===Upload/Download Priority===
 
 There is experimental support for prioritising upload (or download) across both tags and peer sets. The syntax for this is
@@ -335,3 +337,13 @@ enable=yes
 priority_up 1=HiPriority,2=MediumPriority,3=LowPriority
 </pre>
 
+===SOCKS Data Proxy Control===
+
+If you are using a SOCKS Data proxy to route peer data connections via a SOCKS server but want some peers to connect directly then you can configure a Peer Set to identify the required set of peers. For example, say you want to directly connect to peers in the US and Canada:
+
+<pre>
+enable=yes
+peer_set us_ca=US;CA
+</pre>
+
+Then go to "Options->Connection->Proxy [Peer Communications]: Disable Data Proxies for members of this Peer Set" and enter "us_ca" as the Peer Set.
