@@ -10,6 +10,8 @@ You can actually make the Standard UI look similar to the Classic by configuring
 * Hide the Search Bar (View->Search Bar)
 * Minimize the sub-tabs at the bottom of the Library (or disable altogether via Options->Interface->Tables [Library]: Show sub-tabs in Library views)
 
+* Make any other configuration changes to align behaviour, e.g. "Options->Interface->Tables [Library]: Double click in torrent views"
+
 If you want to open new views then show the Side Bar (F7), right-click on the view and select "Add To->Dashboard" and hide it again. Alternatively, since 4101_B22, you can enable the "Options->Interface->Display [Side Bar]: If the Side Bar is hidden and the Dashboard is active then add new entries to the Dashboard" option.
 
 # Table Columns
