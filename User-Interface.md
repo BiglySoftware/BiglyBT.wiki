@@ -1,3 +1,17 @@
+# Standard UI -vs- Classic UI
+
+The "Classic UI" is the original user interface with tabs along the top for the main components such as "My Torrents", "Options" and "Subscriptions". It is maintained but no longer developed.
+
+The "Standard  UI" has a Side Bar on the left to select the main components rather than along the top. The Side Bar also has various top level categories to group views. It supports more options such as Devices and transcoding.
+
+You can actually make the Standard UI look similar to the Classic by configuring the [[Dashboard]] to show a Tab view (If you right-click on the Dashboard in the sidebar and select Examples->Classic Tab View this will set one up for you) and then
+
+* Hide the Side Bar (F7 or View->Side Bar)
+* Hide the Search Bar (View->Search Bar)
+* Minimize the sub-tabs at the bottom of the Library (or disable altogether via Options->Interface->Tables [Library]: Show sub-tabs in Library views)
+
+If you want to open new views then show the Side Bar (F7), right-click on the view and select "Add To->Dashboard" and hide it again.
+
 # Table Columns
 
 Many tables in the interface (for example the Library views) have additional columns that are not visible by default. To add, remove and configure the table's columns right-click on one of the existing column headers and select 'Column Setup' to show the configuration dialog.
