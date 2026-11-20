@@ -1,6 +1,6 @@
 # Standard UI -vs- Classic UI
 
-The "Classic UI" is the original user interface with tabs along the top for the main components such as "My Torrents", "Options" and "Subscriptions". It is maintained but no longer developed.
+The "Classic UI" is the original user interface with tabs along the top for the main components such as "My Torrents", "Options" and "Subscriptions". It is maintained but no longer developed. Some features aren't available such as Device support, if you want this you need to switch to the Standard UI.
 
 The "Standard  UI" has a Side Bar on the left to select the main components rather than along the top. The Side Bar also has various top level categories to group views. It supports more options such as Devices and transcoding.
 
