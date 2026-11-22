@@ -143,7 +143,7 @@ start /D "C:\BiglyBT 2" javaw.exe -cp "BiglyBT.jar;commons-cli.jar;swt.jar" -Dja
 
 Run this new batch file every time you wish to start this new instance.
 
-An alternative (and better) way to achieve this that doesn't use the command line is to use the "BiglyBT.exe.vmoptions" file to specify specify the necessary overrides to separate the instances. Duplicate the install folder as above (let's say to C:\Program Files\BiglyBT2) and then modify the vmoptions file in C:\Program Files\BiglyBT to contain (for example)
+An alternative (and better) way to achieve this that doesn't use the command line is to use the "BiglyBT.exe.vmoptions" file to specify specify the necessary overrides to separate the instances. Duplicate the install folder as above (let's say to C:\Program Files\BiglyBT2) and then modify the vmoptions file in C:\Program Files\BiglyBT2 to contain (for example)
 
 ```
 -include-options ${APPDATA}\BiglyBT2\java.vmoptions
